@@ -1,6 +1,53 @@
 {
   "metas": [
     {
+      "id": "tt31170389",
+      "type": "movie",
+      "name": "Kötü Ruh: Cehennem Ateşi",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Korku"
+      ],
+      "description": "Kocasını kaybetmesinin ardından teselli arayan genç bir kadın, eşinin ailesiyle birlikte onların şehirden izole, ıssız evine sığınır. Ancak bu sığınak, karanlık güçlerin devreye girmesiyle kısa sürede kanlı bir kapana dönüşür. Aile üyeleri birer birer dehşet verici Deadite'lara dönüşüp bu buluşmayı bir cehennem toplantısına çevirirken; genç kadın, yaşarken edilen yeminlerin ölümden sonra bile nefes almaya devam ettiğini en kanlı şekilde öğrenecektir.",
+      "poster": "https://image.tmdb.org/t/p/w500/iViNADqAm9NNfVeOsPUmF44ND35.jpg",
+      "background": "https://image.tmdb.org/t/p/original/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+      "runtime": "110 dk"
+    },
+    {
+      "id": "tt37232950",
+      "type": "movie",
+      "name": "Dasher",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Animasyon",
+        "Macera",
+        "Komedi",
+        "Aile",
+        "Fantastik"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+      "runtime": "44 dk"
+    },
+    {
+      "id": "tt17717416",
+      "type": "movie",
+      "name": "Bad Genius",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Gerilim",
+        "Dram"
+      ],
+      "description": "Girişimci bir lise ekibinin bir grup son sınıf öğrencisi, hileli bir üniversite kabul sistemini çökertmek için bir araya gelirler.",
+      "poster": "https://image.tmdb.org/t/p/w500/h5hONXZ4hPgniv1DXMB1IZohhpO.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xAGRv8tyai7iXfvJhCTtpJpXFvZ.jpg",
+      "runtime": "96 dk"
+    },
+    {
       "id": "tt36823912",
       "type": "movie",
       "name": "Oğlumuz",
