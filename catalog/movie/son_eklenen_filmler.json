@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt33852162",
+      "type": "movie",
+      "name": "Özel Hayat",
+      "releaseInfo": "2025",
+      "imdbRating": "5.5",
+      "genres": [
+        "Gizem",
+        "Suç",
+        "Dram"
+      ],
+      "description": "Psikiyatrist Lilian Steiner, uzun süredir hastalarından biri olan Paula öldüğünden beri amatör dedektif olarak ek iş yapmaktadır. Paula'nın intihar ettiği varsayılan ölümünün aslında çözülememiş bir cinayet olduğuna ikna olan Lilian, Paula'nın içini kemiren şüphelerin peşine düşer.",
+      "poster": "https://image.tmdb.org/t/p/w500/dFdjppzbLDh07A2ecQEYTRUG2gP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3fZ5HvkrjaS34sZERshWm9koXdF.jpg",
+      "runtime": "108 dk"
+    },
+    {
       "id": "tt31170389",
       "type": "movie",
       "name": "Kötü Ruh: Cehennem Ateşi",
