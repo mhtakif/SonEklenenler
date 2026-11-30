@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt41743360",
+      "type": "series",
+      "name": "Dokuzdan Altıya",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "Yanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
+      "poster": "https://image.tmdb.org/t/p/w500/kttRQIbmWu1OHfMzidwMxWLWn7J.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+    },
+    {
       "id": "tt36951910",
       "type": "series",
       "name": "Burası Acil Servis",

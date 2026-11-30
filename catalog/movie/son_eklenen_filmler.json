@@ -1,6 +1,98 @@
 {
   "metas": [
     {
+      "id": "tt35995947",
+      "type": "movie",
+      "name": "Double Trouble",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "genres": [
+        "Aksiyon",
+        "Komedi"
+      ],
+      "description": "İki zeki kız kardeş, kendilerini aniden Las Vegas'ta tam teşekküllü bir mücevher soygununun içinde bulurlar.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
+      "background": "https://image.tmdb.org/t/p/original/Aar97k3eDCtrzWWx9RJJQqegWUi.jpg",
+      "runtime": "88 dk"
+    },
+    {
+      "id": "tt11281220",
+      "type": "movie",
+      "name": "Mevlana: Mest-i Aşk",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dram",
+        "Tarih",
+        "Romantik"
+      ],
+      "description": "Mevlana’nın yakın dostu/gönül yoldaşı Şems-i Tebrizi’nin, geride hiçbir ipucu bırakmadan esrarengiz biçimde kayıplara karışması, başta Mevlana olmak üzere yakın çevresini oluşturan insanlarda yoğun bir endişeye yol açar. Talihsiz bir kaza mı gelmiştir Şems’in başına?",
+      "poster": "https://image.tmdb.org/t/p/w500/fc2QoGEXEvMgVbFVEP8TIiehefX.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5nyXTZ1upvFdFmM6LVvHBTqTdr1.jpg",
+      "runtime": "118 dk"
+    },
+    {
+      "id": "tt32095441",
+      "type": "movie",
+      "name": "Soğuk Soygun",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Aksiyon",
+        "Gerilim",
+        "Macera"
+      ],
+      "description": "Bayram arifesinde İspanya'da aniden bastıran şiddetli kar fırtınasının ulaşımı felç etmesiyle otoyolda mahsur kalan bir zırhlı banka aracına düzenlenen soygunu ve bu kaos ortamında yaşanan hayatta kalma mücadelesini konu alır",
+      "poster": "https://image.tmdb.org/t/p/w500/3KygHwNuOlCrU0SiDZtaGXh1FrB.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wOZvsn941QaQEIZWkeqJLXWPBcD.jpg",
+      "runtime": "90 dk"
+    },
+    {
+      "id": "tt4401330",
+      "type": "movie",
+      "name": "La vita accanto",
+      "releaseInfo": "2024",
+      "imdbRating": "5.8",
+      "genres": [
+        "Dram",
+        "Müzik"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/3Ll7ODwVvNSusauWb4ysI6r3hcR.jpg",
+      "background": "https://image.tmdb.org/t/p/original/f3gQMTexpoSTKydzf1r9NMXdruV.jpg",
+      "runtime": "100 dk"
+    },
+    {
+      "id": "tt33052222",
+      "type": "movie",
+      "name": "Маша и Медведи",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Macera",
+        "Fantastik"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/8bIrHHzOizxWHzgzmXXp2UnOjWI.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5XRiNrDJtwJriCZ19WpLpRW4biF.jpg",
+      "runtime": "80 dk"
+    },
+    {
+      "id": "tt50307351",
+      "type": "movie",
+      "name": "Tyson Fury",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Belgesel",
+        "Dram"
+      ],
+      "description": "Tyson Fury ağır sıklet şampiyonuydu. Ta ki hayat onu neredeyse nakavt edene kadar. Efsanevi boksör bu belgeselde yükselişini, düşüşünü ve geri dönüş öyküsünü anlatıyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
+      "runtime": "90 dk"
+    },
+    {
       "id": "tt33852162",
       "type": "movie",
       "name": "Özel Hayat",
