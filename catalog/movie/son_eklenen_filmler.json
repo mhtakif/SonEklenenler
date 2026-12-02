@@ -1,6 +1,67 @@
 {
   "metas": [
     {
+      "id": "tt38492571",
+      "type": "movie",
+      "name": "Açık Arazi: Kazanın Ardından",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Belgesel"
+      ],
+      "description": "Bu ödüllü kısa belgeselde, Etiyopya'daki küçük bir köyün yakınında yaşanan Boeing 737 kazasından yıllar sonra köy halkı ve yaslı bir aile yaralarını sarıyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/3oTOyyrrgOWLNpjbKXnAm0guqk8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/imyuMDaaB7lUw8OO2t8PjIP4xGq.jpg",
+      "runtime": "38 dk"
+    },
+    {
+      "id": "tt31195136",
+      "type": "movie",
+      "name": "Normal",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Aksiyon",
+        "Suç",
+        "Gerilim"
+      ],
+      "description": "Küçük bir kasabada geçici olarak şeriflik yapan bir adamın, yerel bir banka soygununun ardından kasabadaki karanlık gizemleri gün yüzüne çıkarmasını konu alıyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/cIv0OKYpzqloeNCSOdXQGmimGJd.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg",
+      "runtime": "91 dk"
+    },
+    {
+      "id": "tt29721947",
+      "type": "movie",
+      "name": "Dona Lurdes Filmi",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedi",
+        "Dram"
+      ],
+      "description": "Hayat dolu bir kadın olan Dona Lurdes, çocukları bir bir yuvadan uçunca içine düştüğü ani yalnızlığa çare bulup anneliğin ötesindeki hayatı keşfedeceği kişisel bir yolculuğa çıkar.",
+      "poster": "https://image.tmdb.org/t/p/w500/dyCnZk6TXDd8MFAPxWMcj397CLE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rYVmuw7LP0hkWOUUxsT6iHWUdlY.jpg",
+      "runtime": "87 dk"
+    },
+    {
+      "id": "tt32090596",
+      "type": "movie",
+      "name": "Günün Kurbanları",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dram",
+        "Suç",
+        "Gerilim"
+      ],
+      "description": "Elder ve hamile partneri Daiane, şehirde amansız bir çatışma devam ederken ilk çocuklarının güvenle dünyaya gelmesi için hayatta kalma mücadelesi verir.",
+      "poster": "https://image.tmdb.org/t/p/w500/uZhJKnQNaYcLhxOxoEqgPfvGdyW.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6ImfTFosCO4Z1iqJpOo1yk2Kmaz.jpg",
+      "runtime": "77 dk"
+    },
+    {
       "id": "tt35995947",
       "type": "movie",
       "name": "Double Trouble",

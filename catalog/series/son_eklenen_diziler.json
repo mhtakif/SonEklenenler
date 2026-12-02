@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt37433759",
+      "type": "series",
+      "name": "Trinity",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Dram",
+        "Savaş & Politik",
+        "Suç"
+      ],
+      "description": "Savunma Bakanı ile özel bir bağ kuran kahraman bir deniz subayı, onu küresel boyutta bir komployla ilişkilendiren sırları gün yüzüne çıkarmaya başlar.",
+      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg"
+    },
+    {
       "id": "tt41743360",
       "type": "series",
       "name": "Dokuzdan Altıya",
