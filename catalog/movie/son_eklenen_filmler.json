@@ -1,6 +1,69 @@
 {
   "metas": [
     {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "Sihirli Torba",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "genres": [
+        "Aile",
+        "Komedi",
+        "Aksiyon",
+        "Fantastik"
+      ],
+      "description": "Noel Baba'nın simgesi olan kırmızı torbası, kin güden asi bir elf tarafından çalınınca, Noel birdenbire tehlikeye girer. Yılın en önemli gecesi hızla yaklaşırken Noel Baba, \"Yaramazlar Listesi\"nden bir hırsız seçer. Bu hırsız, elflerin ve ren geyiğinin de yardımıyla, suç işleme konusunda yetenekli bir ekip kurar ve hayatlarının en beklenmedik soygununu gerçekleştirir.",
+      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "runtime": "111 dk"
+    },
+    {
+      "id": "tt34691287",
+      "type": "movie",
+      "name": "En Uzun Noel",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Romantik",
+        "Komedi",
+        "Fantastik"
+      ],
+      "description": "Aşk konusunda çok büyük bir hata yapan 20'li yaşlardaki amaçsız bir kadın, ailesinin dağ evinde aynı Noel'i tekrar tekrar yaşadığı ve onu gerçekten neyin mutlu ettiğini keşfetmeden içinden çıkamayacağı bir zaman döngüsünün içine hapsolur.",
+      "poster": "https://image.tmdb.org/t/p/w500/jWxy9RrCGo6e61sY1w6fLUi0jdP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "runtime": "107 dk"
+    },
+    {
+      "id": "tt15532464",
+      "type": "movie",
+      "name": "Strung",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Gizem",
+        "Gerilim"
+      ],
+      "description": "Yetenekli bir kemancının seçkin bir aileye özel ders verme işi, geçmişte ailenin reisiyle bağlantıları olduğunu fark etmesiyle akıl sağlığını koruma ve ardından hayatta kalma mücadelesine dönüşür.",
+      "poster": "https://image.tmdb.org/t/p/w500/exO0gvoZUXERxUaejyDchobOvjD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3yQV8aUxMYeSCVF6R5Q6xcaMZsl.jpg",
+      "runtime": "119 dk"
+    },
+    {
+      "id": "tt28334938",
+      "type": "movie",
+      "name": "Clika: Şöhretin Bedeli",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Müzik",
+        "Dram"
+      ],
+      "description": "Gelecek vadeden taşralı müzisyen Chito, büyük başarılar yakalamaya kararlıdır. Şarkılarından birini seslendirdiği bir video klibi viral olunca bu fırsatı kaçırmaz ve Meksika-Amerika müziğinin yeni dalgasında kendine bir yer edinmek için harekete geçer...",
+      "poster": "https://image.tmdb.org/t/p/w500/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/juj498fB0FRZHRKrirHL61gMqUs.jpg",
+      "runtime": "79 dk"
+    },
+    {
       "id": "tt38492571",
       "type": "movie",
       "name": "Açık Arazi: Kazanın Ardından",

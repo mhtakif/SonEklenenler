@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt50986405",
+      "type": "series",
+      "name": "II. Dünya Savaşı: Düşman Hatlarının Arkasında",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Belgesel",
+        "Savaş & Politik"
+      ],
+      "description": "ABD Ordusu'na bağlı bir birliğin 2. Dünya Savaşı'ndaki muharebeleri, cesareti ve gizli operasyonları ilk kez yayınlanan yenilenmiş görüntüler ve ilk ağızdan ifadelerle anlatılıyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/790sa3LighFRoFXH1Au7CG3aKF9.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eVRhqeZmZwcauTfCKjjISp2ziKw.jpg"
+    },
+    {
       "id": "tt37433759",
       "type": "series",
       "name": "Trinity",
