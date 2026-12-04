@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedi",
+        "Dram"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+      "runtime": "94 dk"
+    },
+    {
+      "id": "tt39370903",
+      "type": "movie",
+      "name": "Sırlar",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Gerilim",
+        "Dram"
+      ],
+      "description": "Seks işçiliğini bırakan Parni, kızı için huzurlu bir hayat kurar. Ancak istismarcı eski sevgilisinin yeniden ortaya çıkması, korumak için savaştığı her şeyi tehlikeye atacaktır.",
+      "poster": "https://image.tmdb.org/t/p/w500/v39bSfArdbaE3cnHByrC78afbiz.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+      "runtime": "129 dk"
+    },
+    {
       "id": "tt16995302",
       "type": "movie",
       "name": "Sihirli Torba",
