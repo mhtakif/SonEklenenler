@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt35715953",
+      "type": "movie",
+      "name": "Serseri",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dram"
+      ],
+      "description": "Londra sokaklarında yaşayan genç bir bağımlıya, kendini kurtarması için bir şans verilir; ancak iyileşme yolu, asla kaçamayabileceği tuhaf bir yolculuğa dönüşür.",
+      "poster": "https://image.tmdb.org/t/p/w500/9Tvsidvcb112wcIvSdaqMlcQxls.jpg",
+      "background": "https://image.tmdb.org/t/p/original/jBPsLFv6J2VDOOLyBGBYfOjOrS7.jpg",
+      "runtime": "99 dk"
+    },
+    {
       "id": "tt48503221",
       "type": "movie",
       "name": "Saftirik Greg’in Günlüğü: Tam Bir Felaket!",
