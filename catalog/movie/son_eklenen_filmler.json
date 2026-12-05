@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt48503221",
+      "type": "movie",
+      "name": "Saftirik Greg’in Günlüğü: Tam Bir Felaket!",
+      "releaseInfo": "2026",
+      "imdbRating": "4.8",
+      "genres": [
+        "Animasyon",
+        "Komedi",
+        "Aile"
+      ],
+      "description": "Noel telaşı kapıya dayanırken Heffley ailesi, Greg’in hiç hoşuna gitmese de son anda her şey dâhil bir ada tatil köyüne kaçıp biraz olsun dinlenmeye karar verir. Ancak komik aksilikler birbirini kovalayınca bu cennet köşesinin anlatıldığı kadar harika bir yer olmadığını fark ederler. Tatillerini kurtarabilecekler mi, yoksa bu ada kaçamağı felaketle mi sonuçlanacak?",
+      "poster": "https://image.tmdb.org/t/p/w500/nFUiYHvaC7uOCK6oNKQdhQs9eEo.jpg",
+      "background": "https://image.tmdb.org/t/p/original/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "runtime": "74 dk"
+    },
+    {
       "id": "tt34382912",
       "type": "movie",
       "name": "The Gallerist",
