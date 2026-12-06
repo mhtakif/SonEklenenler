@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt15097144",
+      "type": "movie",
+      "name": "Bir Kedinin Hayatı",
+      "releaseInfo": "2023",
+      "imdbRating": "6.5",
+      "genres": [
+        "Macera",
+        "Aile",
+        "Dram",
+        "Fantastik"
+      ],
+      "description": "Clémence, Paris'teki tavan arasında Lou adında bir kedi yavrusunu kurtarır ve aralarında kopmaz bir bağ oluşur. Ailesinin tatili için kırsal bölgeye giden ikili, Lou'nun merakı sayesinde ormanda heyecan verici maceralara atılır. Yeni arkadaşlıklar ve tehlikeler arasında Lou'nun yolculuğu, meraklı bir yavru kediden cesur ve maceracı bir kediye dönüşümü işaret eder.",
+      "poster": "https://image.tmdb.org/t/p/w500/8bQ581KVZbCTEg9axyfS9ca8AnJ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sZlczcTX9jtjsnXysaiwtBSRWf9.jpg",
+      "runtime": "83 dk"
+    },
+    {
       "id": "tt35715953",
       "type": "movie",
       "name": "Serseri",
