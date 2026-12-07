@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt41939482",
+      "type": "series",
+      "name": "Kutsal Mücevher",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dram",
+        "Aksiyon & Macera"
+      ],
+      "description": "1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
+      "poster": "https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg"
+    },
+    {
       "id": "tt36475261",
       "type": "series",
       "name": "Aşk ve Gurur",
