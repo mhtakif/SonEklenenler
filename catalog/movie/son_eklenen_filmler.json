@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt8008948",
+      "type": "movie",
+      "name": "Suç Takımı 2: Pantera",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "genres": [
+        "Aksiyon",
+        "Suç",
+        "Gerilim"
+      ],
+      "description": "Film, Big Nick'in Avrupa'ya geri dönüp elmas hırsızlarının ve Pantera mafyasının tehlikeli dünyasına karışan Donnie’nin peşine düşmesini konu ediniyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/zTEXh1FGTn2FvfouBO8v8JMR5ak.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1mCEzHxDcJdkM3Ye7CTeZ04HVBB.jpg",
+      "runtime": "144 dk"
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "Bir Banka Nasıl Soyulur",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Aksiyon",
+        "Suç",
+        "Gerilim"
+      ],
+      "description": "Sosyal medyayı ustalıkla kullanan bir grup banka soyguncusu, gerçekleştirdikleri planlı soygunları internet üzerinden canlı yayınlamaya başlar. Ancak giderek artan viral şöhretlerinin, onları deneyimli bir FBI ajanı ile yetenekli bir yazılım mühendisinin açık hedefi haline getirdiğinden habersizdirler. Bu beklenmedik ikilinin çemberi giderek daraltmasına rağmen sınırları zorlamaktan vazgeçmeyen suç örgütü hem kendi inançları hem de şimdiye kadarki en iddialı soygunları için her şeyi riske atacaktır.",
+      "poster": "https://image.tmdb.org/t/p/w500/weIxIAPibAFqBoqYmJWMNowPQM1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "runtime": "122 dk"
+    },
+    {
       "id": "tt22084616",
       "type": "movie",
       "name": "Örümcek-Adam: Yepyeni Bir Gün",
