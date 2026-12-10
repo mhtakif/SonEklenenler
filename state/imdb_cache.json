@@ -458,5 +458,53 @@
   "series|small prophets|2026": {
     "id": "tt38504111",
     "tmdb_id": 312693
+  },
+  "movie|sing holiday dance off|2026": {
+    "id": "tt53142050",
+    "tmdb_id": 1866031
+  },
+  "movie|şarkını söyle dans yarışması|2026": {
+    "id": "tt53142050",
+    "tmdb_id": 1866031
+  },
+  "movie|permafrost|2026": {
+    "id": "tt39396318",
+    "tmdb_id": 1625106
+  },
+  "movie|klara and the sun|2025": {
+    "id": "tt14371256",
+    "tmdb_id": 858035
+  },
+  "movie|klara ile güneş|2025": {
+    "id": "tt14371256",
+    "tmdb_id": 858035
+  },
+  "movie|snoopy presents there s no place like home snoopy|2026": {
+    "id": "tt42839367",
+    "tmdb_id": 1698575
+  },
+  "movie|snoopy presents 12 days of snoopy|2026": {
+    "id": "tt47791876",
+    "tmdb_id": 1780407
+  },
+  "movie|fraggle rock a holiday gift|2026": {
+    "id": "tt50901529",
+    "tmdb_id": 1801852
+  },
+  "movie|stop that train|2026": {
+    "id": "tt38128726",
+    "tmdb_id": 1541560
+  },
+  "movie|durdur şu treni|2026": {
+    "id": "tt38128726",
+    "tmdb_id": 1541560
+  },
+  "movie|mr k|2024": {
+    "id": "tt7972570",
+    "tmdb_id": 1242669
+  },
+  "movie|girls like girls|2026": {
+    "id": "tt32432654",
+    "tmdb_id": 1397485
   }
 }

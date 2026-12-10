@@ -1,6 +1,86 @@
 {
   "metas": [
     {
+      "id": "tt53142050",
+      "type": "movie",
+      "name": "Sing: Holiday Dance-Off",
+      "releaseInfo": "2026",
+      "imdbRating": "4.0",
+      "genres": [
+        "Animasyon",
+        "Komedi",
+        "Aile",
+        "Müzik",
+        "Romantik"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+      "runtime": "15 dk"
+    },
+    {
+      "id": "tt39396318",
+      "type": "movie",
+      "name": "Permafrost",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Dram",
+        "Komedi",
+        "Aksiyon"
+      ],
+      "description": "Ölümcül bir virüs yanlış kişilerin eline geçince iki uyumsuz polis, Stockholm'deki Nobel Ödül Töreni sırasında bir saldırıyı durdurmak için iş birliği yapmalıdır.",
+      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vEboPaZRDTD8wUGev1GX37Gy0Kt.jpg",
+      "runtime": "105 dk"
+    },
+    {
+      "id": "tt42839367",
+      "type": "movie",
+      "name": "Snoopy Presents: There's No Place Like Home, Snoopy",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animasyon",
+        "Aile"
+      ],
+      "description": "Snoopy’nin çok sevdiği köpek kulübesi kaybolunca bulmaya çalışır ve bir evi aslında neyin yuva yaptığını öğrenir.",
+      "poster": "https://image.tmdb.org/t/p/w500/YbC4SlzE030BgxWdKDdlatMh5W.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kpq5o3WbnTos5fQwtyfyOHwSMdm.jpg",
+      "runtime": "32 dk"
+    },
+    {
+      "id": "tt47791876",
+      "type": "movie",
+      "name": "Snoopy Presents: 12 Days of Snoopy",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animasyon",
+        "Aile"
+      ],
+      "description": "Noel Baba’nın yaramaz çocuklar listesinden çıkmak isteyen Snoopy şehrin en iyi köpeği olmak için her şeyi yapar.",
+      "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "runtime": "33 dk"
+    },
+    {
+      "id": "tt50901529",
+      "type": "movie",
+      "name": "Fraggle Rock: A Holiday Gift",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedi",
+        "Aile",
+        "Müzik"
+      ],
+      "description": "Fraggle Kayası’nda tatil sezonudur ve Wembley, Ruh Kaptanı olarak neşe dağıtmak için sabırsızlanıyordur ama neşeli ruh hâli azalmaya başlayınca Wembley, bu dönemi neyin gerçekten bu kadar özel kıldığını keşfetmek için harekete geçer.",
+      "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+      "background": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "runtime": "35 dk"
+    },
+    {
       "id": "tt21860836",
       "type": "movie",
       "name": "Obi-Wan Kenobi: A Jedi's Return",
