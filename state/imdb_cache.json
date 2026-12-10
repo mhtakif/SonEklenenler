@@ -390,5 +390,73 @@
   "series|dokuzdan altıya|2026": {
     "id": "tt41743360",
     "tmdb_id": 310209
+  },
+  "series|rauls|2026": {
+    "id": "tt52075430",
+    "tmdb_id": 336108
+  },
+  "series|sacred jewel|2026": {
+    "id": "tt41939482",
+    "tmdb_id": 258862
+  },
+  "series|nine to six|2026": {
+    "id": "tt41743360",
+    "tmdb_id": 310209
+  },
+  "series|the december breeze|2026": {
+    "id": "tt39444596",
+    "tmdb_id": 340516
+  },
+  "series|pride and prejudice|2026": {
+    "id": "tt36475261",
+    "tmdb_id": 288672
+  },
+  "series|trinity|2026": {
+    "id": "tt37433759",
+    "tmdb_id": 294607
+  },
+  "series|blade runner 2099|2026": {
+    "id": "tt18224594",
+    "tmdb_id": 171802
+  },
+  "series|the blue road|2026": {
+    "id": "tt38336631",
+    "tmdb_id": 300523
+  },
+  "series|devil s crest|2026": {
+    "id": "tt41054228",
+    "tmdb_id": 328010
+  },
+  "series|love in disguise|2026": {
+    "id": "tt45246384",
+    "tmdb_id": 303745
+  },
+  "series|campus drivers|2026": {
+    "id": "tt39943756",
+    "tmdb_id": 303044
+  },
+  "series|dead end job|2026": {
+    "id": "tt36458668",
+    "tmdb_id": 289517
+  },
+  "series|the falcon and the winter soldier|2021": {
+    "id": "tt9208876",
+    "tmdb_id": 88396
+  },
+  "series|crystal lake|2026": {
+    "id": "tt23148340",
+    "tmdb_id": 213562
+  },
+  "series|visionquest|2026": {
+    "id": "tt23112594",
+    "tmdb_id": 213375
+  },
+  "series|sterling point|2026": {
+    "id": "tt35618070",
+    "tmdb_id": 283297
+  },
+  "series|small prophets|2026": {
+    "id": "tt38504111",
+    "tmdb_id": 312693
   }
 }
