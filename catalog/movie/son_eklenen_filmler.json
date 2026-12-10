@@ -1,24 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt53142050",
-      "type": "movie",
-      "name": "Sing: Holiday Dance-Off",
-      "releaseInfo": "2026",
-      "imdbRating": "4.0",
-      "genres": [
-        "Animasyon",
-        "Komedi",
-        "Aile",
-        "Müzik",
-        "Romantik"
-      ],
-      "description": "",
-      "poster": "https://image.tmdb.org/t/p/w500/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5tjugOHNlHX3JHew207GG044nsJ.jpg",
-      "runtime": "15 dk"
-    },
-    {
       "id": "tt39396318",
       "type": "movie",
       "name": "Permafrost",
@@ -33,112 +15,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
       "background": "https://image.tmdb.org/t/p/original/vEboPaZRDTD8wUGev1GX37Gy0Kt.jpg",
       "runtime": "105 dk"
-    },
-    {
-      "id": "tt42839367",
-      "type": "movie",
-      "name": "Snoopy Presents: There's No Place Like Home, Snoopy",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animasyon",
-        "Aile"
-      ],
-      "description": "Snoopy’nin çok sevdiği köpek kulübesi kaybolunca bulmaya çalışır ve bir evi aslında neyin yuva yaptığını öğrenir.",
-      "poster": "https://image.tmdb.org/t/p/w500/YbC4SlzE030BgxWdKDdlatMh5W.jpg",
-      "background": "https://image.tmdb.org/t/p/original/kpq5o3WbnTos5fQwtyfyOHwSMdm.jpg",
-      "runtime": "32 dk"
-    },
-    {
-      "id": "tt47791876",
-      "type": "movie",
-      "name": "Snoopy Presents: 12 Days of Snoopy",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animasyon",
-        "Aile"
-      ],
-      "description": "Noel Baba’nın yaramaz çocuklar listesinden çıkmak isteyen Snoopy şehrin en iyi köpeği olmak için her şeyi yapar.",
-      "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-      "runtime": "33 dk"
-    },
-    {
-      "id": "tt50901529",
-      "type": "movie",
-      "name": "Fraggle Rock: A Holiday Gift",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Komedi",
-        "Aile",
-        "Müzik"
-      ],
-      "description": "Fraggle Kayası’nda tatil sezonudur ve Wembley, Ruh Kaptanı olarak neşe dağıtmak için sabırsızlanıyordur ama neşeli ruh hâli azalmaya başlayınca Wembley, bu dönemi neyin gerçekten bu kadar özel kıldığını keşfetmek için harekete geçer.",
-      "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
-      "background": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg",
-      "runtime": "35 dk"
-    },
-    {
-      "id": "tt21860836",
-      "type": "movie",
-      "name": "Obi-Wan Kenobi: A Jedi's Return",
-      "releaseInfo": "2022",
-      "imdbRating": "6.8",
-      "genres": [
-        "Belgesel"
-      ],
-      "description": "Bu özel bölüm, Obi-Wan Kenobi ve Anakin Skywalker'ın ekrana dönüşünün yanı sıra Ewan McGregor ve Hayden Christensen'ın klasik rollerine dönüşlerini de inceliyor. Yönetmen Deborah Chow, hem sevilen Star Wars karakterlerinin yeniden canlandırılmasına hem de yeni kahramanların ve kötü adamların yaratılmasına liderlik ederken, aynı zamanda klasik filmleri dramatik bir şekilde birbirine bağlayan destansı bir hikaye yaratan oyuncu kadrosuna ve ekibe yön gösteriyor.",
-      "poster": "https://image.tmdb.org/t/p/w500/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
-      "background": "https://image.tmdb.org/t/p/original/c8jqJ502BzvkCXy2enrao1PuQEE.jpg",
-      "runtime": "60 dk"
-    },
-    {
-      "id": "tt12042730",
-      "type": "movie",
-      "name": "Kurtuluş Projesi",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6",
-      "genres": [
-        "Bilim-Kurgu",
-        "Macera"
-      ],
-      "description": "Fen bilgisi öğretmeni Ryland Grace, evinden ışık yılları uzakta bir uzay gemisinde uyanır, kim olduğuna ya da oraya nasıl geldiğine dair hiçbir şey hatırlamaz. Hafızası yavaş yavaş yerine gelirken görevini de çözmeye başlar: Güneşin sönmesine neden olan gizemli maddenin sırrını çözmek. Dünyadaki her şeyi yok olmaktan kurtarmak için tüm bilimsel bilgisine ve sıra dışı fikirlerine başvurmak zorundadır. Ancak beklenmedik bir dostluk, bu görevi tek başına yapmak zorunda kalmayacağı anlamına gelecektir.",
-      "poster": "https://image.tmdb.org/t/p/w500/suFNqtGOi0BsBI3uJPKkDXCwgVI.jpg",
-      "background": "https://image.tmdb.org/t/p/original/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-      "runtime": "157 dk"
-    },
-    {
-      "id": "tt17351924",
-      "type": "movie",
-      "name": "Saltburn",
-      "releaseInfo": "2023",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dram",
-        "Komedi",
-        "Gerilim"
-      ],
-      "description": "Oliver Quick, Oxford Üniversitesi'ndeki yerini bulmakta zorlanan bir öğrencidir. Bu süreçte Oliver, kendisini büyüleyici ve aristokrat Felix Catton'ın dünyasının içine çekilmiş bulur. Felix onu, eksantrik ailesinin genişleyen malikanesi Saltburn'e asla unutulmayacak bir yaz için davet eder.",
-      "poster": "https://image.tmdb.org/t/p/w500/zGTfMwG112BC66mpaveVxoWPOaB.jpg",
-      "background": "https://image.tmdb.org/t/p/original/bAtFhmRHp0f6aHqj1UGTZoPcmQo.jpg",
-      "runtime": "131 dk"
-    },
-    {
-      "id": "tt24818230",
-      "type": "movie",
-      "name": "Madden",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "description": "Amerika'nın sevilen isimlerinden John Madden'ın hayatından esinlenen MADDEN, Al Davis ve Raiders'la kazandığı Super Bowl'dan, Amerikan futbolunun unutulmaz sesi oluşuna ve ünlü Madden NFL oyununu yaratmasına uzanan hikâyesini konu alıyor. Film, eşi Virginia'yla omuz omuza yürüdüğü hayatı ile insanlara ve futbola duyduğu büyük sevgiyle sporun sınırlarını aşan sıra dışı bir ismi onurlandırıyor.",
-      "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "background": "https://image.tmdb.org/t/p/original/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "runtime": "112 dk"
     },
     {
       "id": "tt14371256",
@@ -295,6 +171,70 @@
       "poster": "https://image.tmdb.org/t/p/w500/nFUiYHvaC7uOCK6oNKQdhQs9eEo.jpg",
       "background": "https://image.tmdb.org/t/p/original/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
       "runtime": "74 dk"
+    },
+    {
+      "id": "tt53142050",
+      "type": "movie",
+      "name": "Sing: Holiday Dance-Off",
+      "releaseInfo": "2026",
+      "imdbRating": "4.0",
+      "genres": [
+        "Animasyon",
+        "Komedi",
+        "Aile",
+        "Müzik",
+        "Romantik"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+      "runtime": "15 dk"
+    },
+    {
+      "id": "tt42839367",
+      "type": "movie",
+      "name": "Snoopy Presents: There's No Place Like Home, Snoopy",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animasyon",
+        "Aile"
+      ],
+      "description": "Snoopy’nin çok sevdiği köpek kulübesi kaybolunca bulmaya çalışır ve bir evi aslında neyin yuva yaptığını öğrenir.",
+      "poster": "https://image.tmdb.org/t/p/w500/YbC4SlzE030BgxWdKDdlatMh5W.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kpq5o3WbnTos5fQwtyfyOHwSMdm.jpg",
+      "runtime": "32 dk"
+    },
+    {
+      "id": "tt47791876",
+      "type": "movie",
+      "name": "Snoopy Presents: 12 Days of Snoopy",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animasyon",
+        "Aile"
+      ],
+      "description": "Noel Baba’nın yaramaz çocuklar listesinden çıkmak isteyen Snoopy şehrin en iyi köpeği olmak için her şeyi yapar.",
+      "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "runtime": "33 dk"
+    },
+    {
+      "id": "tt50901529",
+      "type": "movie",
+      "name": "Fraggle Rock: A Holiday Gift",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedi",
+        "Aile",
+        "Müzik"
+      ],
+      "description": "Fraggle Kayası’nda tatil sezonudur ve Wembley, Ruh Kaptanı olarak neşe dağıtmak için sabırsızlanıyordur ama neşeli ruh hâli azalmaya başlayınca Wembley, bu dönemi neyin gerçekten bu kadar özel kıldığını keşfetmek için harekete geçer.",
+      "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+      "background": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "runtime": "35 dk"
     },
     {
       "id": "tt34382912",
@@ -526,6 +466,66 @@
       "poster": "https://image.tmdb.org/t/p/w500/8bIrHHzOizxWHzgzmXXp2UnOjWI.jpg",
       "background": "https://image.tmdb.org/t/p/original/5XRiNrDJtwJriCZ19WpLpRW4biF.jpg",
       "runtime": "80 dk"
+    },
+    {
+      "id": "tt24818230",
+      "type": "movie",
+      "name": "Madden",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "Amerika'nın sevilen isimlerinden John Madden'ın hayatından esinlenen MADDEN, Al Davis ve Raiders'la kazandığı Super Bowl'dan, Amerikan futbolunun unutulmaz sesi oluşuna ve ünlü Madden NFL oyununu yaratmasına uzanan hikâyesini konu alıyor. Film, eşi Virginia'yla omuz omuza yürüdüğü hayatı ile insanlara ve futbola duyduğu büyük sevgiyle sporun sınırlarını aşan sıra dışı bir ismi onurlandırıyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+      "runtime": "112 dk"
+    },
+    {
+      "id": "tt17351924",
+      "type": "movie",
+      "name": "Saltburn",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dram",
+        "Komedi",
+        "Gerilim"
+      ],
+      "description": "Oliver Quick, Oxford Üniversitesi'ndeki yerini bulmakta zorlanan bir öğrencidir. Bu süreçte Oliver, kendisini büyüleyici ve aristokrat Felix Catton'ın dünyasının içine çekilmiş bulur. Felix onu, eksantrik ailesinin genişleyen malikanesi Saltburn'e asla unutulmayacak bir yaz için davet eder.",
+      "poster": "https://image.tmdb.org/t/p/w500/zGTfMwG112BC66mpaveVxoWPOaB.jpg",
+      "background": "https://image.tmdb.org/t/p/original/bAtFhmRHp0f6aHqj1UGTZoPcmQo.jpg",
+      "runtime": "131 dk"
+    },
+    {
+      "id": "tt12042730",
+      "type": "movie",
+      "name": "Kurtuluş Projesi",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
+      "genres": [
+        "Bilim-Kurgu",
+        "Macera"
+      ],
+      "description": "Fen bilgisi öğretmeni Ryland Grace, evinden ışık yılları uzakta bir uzay gemisinde uyanır, kim olduğuna ya da oraya nasıl geldiğine dair hiçbir şey hatırlamaz. Hafızası yavaş yavaş yerine gelirken görevini de çözmeye başlar: Güneşin sönmesine neden olan gizemli maddenin sırrını çözmek. Dünyadaki her şeyi yok olmaktan kurtarmak için tüm bilimsel bilgisine ve sıra dışı fikirlerine başvurmak zorundadır. Ancak beklenmedik bir dostluk, bu görevi tek başına yapmak zorunda kalmayacağı anlamına gelecektir.",
+      "poster": "https://image.tmdb.org/t/p/w500/suFNqtGOi0BsBI3uJPKkDXCwgVI.jpg",
+      "background": "https://image.tmdb.org/t/p/original/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "runtime": "157 dk"
+    },
+    {
+      "id": "tt21860836",
+      "type": "movie",
+      "name": "Obi-Wan Kenobi: A Jedi's Return",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Belgesel"
+      ],
+      "description": "Bu özel bölüm, Obi-Wan Kenobi ve Anakin Skywalker'ın ekrana dönüşünün yanı sıra Ewan McGregor ve Hayden Christensen'ın klasik rollerine dönüşlerini de inceliyor. Yönetmen Deborah Chow, hem sevilen Star Wars karakterlerinin yeniden canlandırılmasına hem de yeni kahramanların ve kötü adamların yaratılmasına liderlik ederken, aynı zamanda klasik filmleri dramatik bir şekilde birbirine bağlayan destansı bir hikaye yaratan oyuncu kadrosuna ve ekibe yön gösteriyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+      "background": "https://image.tmdb.org/t/p/original/c8jqJ502BzvkCXy2enrao1PuQEE.jpg",
+      "runtime": "60 dk"
     },
     {
       "id": "tt50307351",
