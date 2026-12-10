@@ -2,8 +2,12 @@ name: Katalog Guncelle
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
+
+concurrency:
+  group: update-catalog
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -21,8 +25,14 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Font kontrolü
+        run: |
+          if [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
+            sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+          fi
+
       - name: Kütüphaneleri yükle
-        run: pip install curl_cffi beautifulsoup4
+        run: pip install curl_cffi beautifulsoup4 pillow
 
       - name: Film kataloğunu güncelle
         env:
@@ -38,6 +48,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add catalog/
-          git commit -m "Katalog guncellendi" || exit 0
+          mkdir -p catalog state posters
+          git add -A catalog/ state/ posters/
+          git diff --cached --quiet && exit 0
+          git commit -m "Katalog guncellendi"
           git push
