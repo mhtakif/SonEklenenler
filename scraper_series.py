@@ -18,7 +18,6 @@ from catalog_utils import (
     load_json,
     normalize_title,
     parse_season_episode,
-    parse_short_date_tr,
     prepend_episode_description,
     save_json,
     tmdb_get,
@@ -30,7 +29,6 @@ SERIES_STATE_PATH = "state/series_state.json"
 MIN_YEAR = 2021
 MAX_ITEMS = 500
 FILMMODU_PAGES = 3  # 1. sayfa + 2 kez "Daha Fazla Göster"
-DIZILLA_MAX_SERIES = 30
 
 
 def _merge_scraped_series(results, by_key, item):
@@ -198,172 +196,6 @@ def scrape_hdfilmcehennemi_series():
     print(f"HDFilmCehennemi (Dizi - Dublaj): {len(results)} benzersiz dizi bulundu")
     if not results:
         warn_source_empty("HDFilmCehennemi (Dizi)")
-    return results
-
-
-def scrape_dizilla_series():
-    """Scrape latest dubbed series episodes from Dizilla /takvim."""
-    headers = {
-        "Accept-Language": "tr-TR,tr;q=0.9",
-        "Referer": "https://dizilla.la/",
-    }
-    results, by_key = [], {}
-    try:
-        r = requests.get(
-            "https://dizilla.la/takvim",
-            impersonate="chrome124",
-            headers=headers,
-            timeout=25,
-        )
-        if r.status_code != 200:
-            print(f"[UYARI] Dizilla Dizi -> HTTP {r.status_code}")
-            warn_source_empty("Dizilla (Dizi)")
-            return []
-
-        chunks = re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', r.text, re.DOTALL)
-        decoded_parts = []
-        for c in chunks:
-            try:
-                decoded_parts.append(json.loads(f'"{c}"'))
-            except Exception:
-                pass
-        joined = "".join(decoded_parts)
-
-        dec = json.JSONDecoder()
-        pos = 0
-        raw_eps = []
-        while True:
-            i = joined.find('{"key":"episode:', pos)
-            if i < 0:
-                break
-            try:
-                obj, end = dec.raw_decode(joined, i)
-                pos = end
-                if (
-                    obj.get("dub") is True
-                    and not obj.get("draft")
-                    and obj.get("origin") != "turkiye"
-                ):
-                    raw_eps.append(obj)
-            except Exception:
-                pos = i + 10
-
-        raw_eps.sort(
-            key=lambda o: str(o.get("orderAt") or o.get("releaseAt") or ""),
-            reverse=True,
-        )
-
-        # Count distinct episodes dropped on the same day per (title, season, day)
-        day_ep_counts = {}
-        for obj in raw_eps:
-            t = (obj.get("title") or "").strip()
-            s = _to_int(obj.get("season"))
-            e = _to_int(obj.get("episode"))
-            dt_raw = str(obj.get("orderAt") or obj.get("releaseAt") or "")[:10]
-            if t and s and e and dt_raw:
-                k = (normalize_title(t), s, dt_raw)
-                day_ep_counts.setdefault(k, set()).add(e)
-
-        for obj in raw_eps:
-            title = (obj.get("title") or "").strip()
-            if not title:
-                continue
-            key = normalize_title(title)
-            if key not in by_key and len(results) >= DIZILLA_MAX_SERIES:
-                continue
-
-            season = _to_int(obj.get("season"))
-            episode = _to_int(obj.get("episode"))
-            ts = str(obj.get("orderAt") or obj.get("releaseAt") or "")
-            added_date = format_date_tr(ts)
-            bc = len(day_ep_counts.get((key, season, ts[:10]), ())) or 1
-            imdb_m = re.search(r"(tt\d{7,})", obj.get("poster") or "")
-
-            item = {
-                "title": title,
-                "year": None,
-                "season": season,
-                "episode": episode,
-                "batch_count": bc,
-                "added_date": added_date,
-                "imdb_hint": imdb_m.group(1) if imdb_m else "",
-                "source": "dizilla",
-            }
-            _merge_scraped_series(results, by_key, item)
-    except Exception as e:
-        print(f"[HATA] Dizilla Dizi -> {e}")
-
-    print(f"Dizilla (Dizi - Dublaj): {len(results)} benzersiz dizi bulundu")
-    if not results:
-        warn_source_empty("Dizilla (Dizi)")
-    return results
-
-
-def scrape_diziyou_series():
-    """Scrape latest dubbed series episodes from Diziyou /son-eklenenler/."""
-    headers = {
-        "Accept-Language": "tr-TR,tr;q=0.9",
-        "Referer": "https://www.google.com/",
-    }
-    results, by_key = [], {}
-    try:
-        r = requests.get(
-            "https://www.diziyou.love/son-eklenenler/",
-            impersonate="chrome124",
-            headers=headers,
-            timeout=25,
-        )
-        if r.status_code != 200:
-            print(f"[UYARI] Diziyou Dizi -> HTTP {r.status_code}")
-            warn_source_empty("Diziyou (Dizi)")
-            return []
-
-        soup = BeautifulSoup(r.text, "html.parser")
-        for card in soup.select("div.listepisodes"):
-            dil_imgs = card.select(".dil-afis img")
-            is_dub = any(
-                "dublaj" in (img.get("alt") or "").lower()
-                or "dub" in (img.get("src") or "").lower()
-                for img in dil_imgs
-            )
-            if not is_dub:
-                continue
-
-            a = card.find("a", href=True)
-            if not a:
-                continue
-
-            name_el = card.select_one("#dizi-ismi")
-            title = name_el.get_text(" ", strip=True) if name_el else ""
-            if not title:
-                raw_attr = a.get("title") or a.get("aria-label") or ""
-                title = re.sub(r"\s+\d+\.\s*Sezon.*$", "", raw_attr).strip()
-            if not title:
-                continue
-
-            ep_text = a.get("title") or card.get_text(" ", strip=True)
-            ep = parse_season_episode(ep_text, a.get("href", ""))
-            date_el = card.select_one(".bolum-ust")
-            added_date = parse_short_date_tr(
-                date_el.get_text(" ", strip=True) if date_el else ""
-            )
-
-            item = {
-                "title": title,
-                "year": None,
-                "season": ep[0] if ep else None,
-                "episode": ep[1] if ep else None,
-                "batch_count": 1,
-                "added_date": added_date,
-                "source": "diziyou",
-            }
-            _merge_scraped_series(results, by_key, item)
-    except Exception as e:
-        print(f"[HATA] Diziyou Dizi -> {e}")
-
-    print(f"Diziyou (Dizi - Dublaj): {len(results)} benzersiz dizi bulundu")
-    if not results:
-        warn_source_empty("Diziyou (Dizi)")
     return results
 
 
@@ -834,9 +666,7 @@ def main():
 
     site_lists = [
         scrape_filmmodu_series(),
-        scrape_dizilla_series(),
         scrape_hdfilmcehennemi_series(),
-        scrape_diziyou_series(),
         scrape_setfilmizle_series(),
     ]
 

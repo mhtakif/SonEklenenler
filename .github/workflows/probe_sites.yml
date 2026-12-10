@@ -1,0 +1,54 @@
+name: Probe Candidate Sites
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: pip install curl_cffi beautifulsoup4
+
+      - name: Probe candidate Turkish sites from GitHub Actions
+        run: |
+          python - << 'EOF'
+          from curl_cffi import requests
+          from bs4 import BeautifulSoup
+
+          hdr = {
+              "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
+              "Referer": "https://www.google.com/",
+          }
+
+          candidates = [
+              ("hdfilmdelisi_dizi", "https://hdfilmdelisi1.com/diziler"),
+              ("roketdizi_home", "https://roketdizi.life/"),
+              ("roketdizi_dizi", "https://roketdizi.life/dizi-izle"),
+              ("ybncidizi_home", "https://ybncidizi.com/"),
+              ("ybncidizi_dizi", "https://ybncidizi.com/dizi-izle"),
+              ("diziboxizle", "https://diziboxizle.com/"),
+              ("fullhdfilmizlesene", "https://www.fullhdfilmizlesene.now/filmizle/turkce-dublaj-filmler-1"),
+              ("webteizle", "https://webteizle.info/"),
+              ("hdfilmizle_film", "https://www.hdfilmizle.to/turkce-dublaj-filmler-hd-2/"),
+              ("hdfilmizle_dizi", "https://www.hdfilmizle.to/yabanci-dizi-izle-2/"),
+              ("hdfilmizle_live", "https://www.hdfilmizle.live/"),
+          ]
+
+          for name, url in candidates:
+              try:
+                  r = requests.get(url, impersonate="chrome124", headers=hdr, timeout=20)
+                  soup = BeautifulSoup(r.text, "html.parser")
+                  title = soup.title.get_text(strip=True)[:60] if soup.title else ""
+                  srv = r.headers.get("server", "")
+                  dub_cnt = r.text.lower().count("dublaj")
+                  print(f"{name:20s} | HTTP {r.status_code:3d} | len={len(r.text):7d} | srv={srv:12s} | dub={dub_cnt:3d} | title={title} | final={r.url}")
+              except Exception as e:
+                  print(f"{name:20s} | ERR: {str(e)[:120]}")
+          EOF
