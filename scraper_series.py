@@ -18,6 +18,7 @@ from catalog_utils import (
     load_json,
     normalize_title,
     parse_season_episode,
+    parse_short_date_tr,
     prepend_episode_description,
     save_json,
     tmdb_get,
@@ -29,6 +30,7 @@ SERIES_STATE_PATH = "state/series_state.json"
 MIN_YEAR = 2021
 MAX_ITEMS = 500
 FILMMODU_PAGES = 3  # 1. sayfa + 2 kez "Daha Fazla Göster"
+DIZILLA_MAX_SERIES = 30
 
 
 def _merge_scraped_series(results, by_key, item):
@@ -55,6 +57,8 @@ def _merge_scraped_series(results, by_key, item):
         existing["batch_count"] = max(existing.get("batch_count") or 1, bc)
     if not existing.get("year") and item.get("year"):
         existing["year"] = item["year"]
+    if not existing.get("imdb_hint") and item.get("imdb_hint"):
+        existing["imdb_hint"] = item["imdb_hint"]
 
 
 def scrape_filmmodu_series():
@@ -197,6 +201,253 @@ def scrape_hdfilmcehennemi_series():
     return results
 
 
+def scrape_dizilla_series():
+    """Scrape latest dubbed series episodes from Dizilla /takvim."""
+    headers = {
+        "Accept-Language": "tr-TR,tr;q=0.9",
+        "Referer": "https://dizilla.la/",
+    }
+    results, by_key = [], {}
+    try:
+        r = requests.get(
+            "https://dizilla.la/takvim",
+            impersonate="chrome124",
+            headers=headers,
+            timeout=25,
+        )
+        if r.status_code != 200:
+            print(f"[UYARI] Dizilla Dizi -> HTTP {r.status_code}")
+            warn_source_empty("Dizilla (Dizi)")
+            return []
+
+        chunks = re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', r.text, re.DOTALL)
+        decoded_parts = []
+        for c in chunks:
+            try:
+                decoded_parts.append(json.loads(f'"{c}"'))
+            except Exception:
+                pass
+        joined = "".join(decoded_parts)
+
+        dec = json.JSONDecoder()
+        pos = 0
+        raw_eps = []
+        while True:
+            i = joined.find('{"key":"episode:', pos)
+            if i < 0:
+                break
+            try:
+                obj, end = dec.raw_decode(joined, i)
+                pos = end
+                if (
+                    obj.get("dub") is True
+                    and not obj.get("draft")
+                    and obj.get("origin") != "turkiye"
+                ):
+                    raw_eps.append(obj)
+            except Exception:
+                pos = i + 10
+
+        raw_eps.sort(
+            key=lambda o: str(o.get("orderAt") or o.get("releaseAt") or ""),
+            reverse=True,
+        )
+
+        # Count distinct episodes dropped on the same day per (title, season, day)
+        day_ep_counts = {}
+        for obj in raw_eps:
+            t = (obj.get("title") or "").strip()
+            s = _to_int(obj.get("season"))
+            e = _to_int(obj.get("episode"))
+            dt_raw = str(obj.get("orderAt") or obj.get("releaseAt") or "")[:10]
+            if t and s and e and dt_raw:
+                k = (normalize_title(t), s, dt_raw)
+                day_ep_counts.setdefault(k, set()).add(e)
+
+        for obj in raw_eps:
+            title = (obj.get("title") or "").strip()
+            if not title:
+                continue
+            key = normalize_title(title)
+            if key not in by_key and len(results) >= DIZILLA_MAX_SERIES:
+                continue
+
+            season = _to_int(obj.get("season"))
+            episode = _to_int(obj.get("episode"))
+            ts = str(obj.get("orderAt") or obj.get("releaseAt") or "")
+            added_date = format_date_tr(ts)
+            bc = len(day_ep_counts.get((key, season, ts[:10]), ())) or 1
+            imdb_m = re.search(r"(tt\d{7,})", obj.get("poster") or "")
+
+            item = {
+                "title": title,
+                "year": None,
+                "season": season,
+                "episode": episode,
+                "batch_count": bc,
+                "added_date": added_date,
+                "imdb_hint": imdb_m.group(1) if imdb_m else "",
+                "source": "dizilla",
+            }
+            _merge_scraped_series(results, by_key, item)
+    except Exception as e:
+        print(f"[HATA] Dizilla Dizi -> {e}")
+
+    print(f"Dizilla (Dizi - Dublaj): {len(results)} benzersiz dizi bulundu")
+    if not results:
+        warn_source_empty("Dizilla (Dizi)")
+    return results
+
+
+def scrape_diziyou_series():
+    """Scrape latest dubbed series episodes from Diziyou /son-eklenenler/."""
+    headers = {
+        "Accept-Language": "tr-TR,tr;q=0.9",
+        "Referer": "https://www.google.com/",
+    }
+    results, by_key = [], {}
+    try:
+        r = requests.get(
+            "https://www.diziyou.love/son-eklenenler/",
+            impersonate="chrome124",
+            headers=headers,
+            timeout=25,
+        )
+        if r.status_code != 200:
+            print(f"[UYARI] Diziyou Dizi -> HTTP {r.status_code}")
+            warn_source_empty("Diziyou (Dizi)")
+            return []
+
+        soup = BeautifulSoup(r.text, "html.parser")
+        for card in soup.select("div.listepisodes"):
+            dil_imgs = card.select(".dil-afis img")
+            is_dub = any(
+                "dublaj" in (img.get("alt") or "").lower()
+                or "dub" in (img.get("src") or "").lower()
+                for img in dil_imgs
+            )
+            if not is_dub:
+                continue
+
+            a = card.find("a", href=True)
+            if not a:
+                continue
+
+            name_el = card.select_one("#dizi-ismi")
+            title = name_el.get_text(" ", strip=True) if name_el else ""
+            if not title:
+                raw_attr = a.get("title") or a.get("aria-label") or ""
+                title = re.sub(r"\s+\d+\.\s*Sezon.*$", "", raw_attr).strip()
+            if not title:
+                continue
+
+            ep_text = a.get("title") or card.get_text(" ", strip=True)
+            ep = parse_season_episode(ep_text, a.get("href", ""))
+            date_el = card.select_one(".bolum-ust")
+            added_date = parse_short_date_tr(
+                date_el.get_text(" ", strip=True) if date_el else ""
+            )
+
+            item = {
+                "title": title,
+                "year": None,
+                "season": ep[0] if ep else None,
+                "episode": ep[1] if ep else None,
+                "batch_count": 1,
+                "added_date": added_date,
+                "source": "diziyou",
+            }
+            _merge_scraped_series(results, by_key, item)
+    except Exception as e:
+        print(f"[HATA] Diziyou Dizi -> {e}")
+
+    print(f"Diziyou (Dizi - Dublaj): {len(results)} benzersiz dizi bulundu")
+    if not results:
+        warn_source_empty("Diziyou (Dizi)")
+    return results
+
+
+def scrape_setfilmizle_series():
+    """Scrape latest dubbed series from Setfilmizle (multi-season count safeguarded)."""
+    headers = {
+        "Accept-Language": "tr-TR,tr;q=0.9",
+        "Referer": "https://www.google.com/",
+    }
+    results, by_key = [], {}
+    seen_hrefs = set()
+    try:
+        r = requests.get(
+            "https://www.setfilmizle.ltd/turkce-dublaj-diziler/",
+            impersonate="chrome124",
+            headers=headers,
+            timeout=25,
+        )
+        if r.status_code != 200:
+            print(f"[UYARI] Setfilmizle Dizi -> HTTP {r.status_code}")
+            warn_source_empty("Setfilmizle (Dizi)")
+            return []
+
+        soup = BeautifulSoup(r.text, "html.parser")
+        for a in soup.find_all("a", href=True):
+            href = a["href"]
+            if (
+                href in seen_hrefs
+                or "/dizi/" not in href
+                or href.rstrip("/").endswith("/dizi")
+            ):
+                continue
+            text = " ".join(a.get_text(" | ", strip=True).split())
+            if "Yıl" not in text:
+                continue
+            seen_hrefs.add(href)
+
+            parts = [p.strip() for p in text.split("|")]
+            title = ""
+            if "IMDb" in parts:
+                idx = parts.index("IMDb")
+                if idx >= 1:
+                    title = parts[idx - 1]
+            if not title:
+                continue
+
+            def _int_after(label):
+                if label in parts:
+                    i = parts.index(label)
+                    if i + 1 < len(parts) and parts[i + 1].isdigit():
+                        return int(parts[i + 1])
+                return None
+
+            year = _int_after("Yıl")
+            if year and year < MIN_YEAR:
+                continue
+
+            raw_season = _int_after("Sezon")
+            raw_bolum = _int_after("Bölüm")
+            # Setfilmizle lists total series episodes when Sezon > 1, so only trust Sezon == 1
+            if raw_season == 1 and raw_bolum:
+                season, episode = 1, raw_bolum
+            else:
+                season, episode = None, None
+
+            item = {
+                "title": title,
+                "year": year,
+                "season": season,
+                "episode": episode,
+                "batch_count": 1,
+                "added_date": "",
+                "source": "setfilmizle",
+            }
+            _merge_scraped_series(results, by_key, item)
+    except Exception as e:
+        print(f"[HATA] Setfilmizle Dizi -> {e}")
+
+    print(f"Setfilmizle (Dizi - Dublaj): {len(results)} benzersiz dizi bulundu")
+    if not results:
+        warn_source_empty("Setfilmizle (Dizi)")
+    return results
+
+
 def _to_int(val):
     try:
         return int(val) if val is not None else None
@@ -319,10 +570,27 @@ def resolve_tmdb_series(item, token, imdb_cache, existing_by_id):
             tmdb_poster = poster if poster.startswith("https://image.tmdb.org/") else ""
             return meta, tmdb_poster, cached_tmdb_id, None
 
+    imdb_hint = item.get("imdb_hint") or ""
+    if imdb_hint and imdb_hint in existing_by_id:
+        meta = dict(existing_by_id[imdb_hint])
+        poster = meta.get("poster", "")
+        tmdb_poster = poster if poster.startswith("https://image.tmdb.org/") else ""
+        return meta, tmdb_poster, cached_tmdb_id, None
+
     if not token:
         return None, "", None, None
 
     tmdb_id = cached_tmdb_id
+    if not tmdb_id and imdb_hint:
+        find_data = tmdb_get(
+            f"/find/{imdb_hint}",
+            token,
+            {"external_source": "imdb_id", "language": "tr-TR"},
+        )
+        tv_results = (find_data or {}).get("tv_results") or []
+        if tv_results:
+            tmdb_id = tv_results[0].get("id")
+
     if not tmdb_id:
         params = {"query": item["title"], "language": "tr-TR"}
         if year:
@@ -566,7 +834,10 @@ def main():
 
     site_lists = [
         scrape_filmmodu_series(),
+        scrape_dizilla_series(),
         scrape_hdfilmcehennemi_series(),
+        scrape_diziyou_series(),
+        scrape_setfilmizle_series(),
     ]
 
     if args.dry_run:

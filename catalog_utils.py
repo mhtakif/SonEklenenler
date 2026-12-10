@@ -1,6 +1,7 @@
 import json
 import os
 import re
+from datetime import date, datetime, timezone
 from io import BytesIO
 
 from curl_cffi import requests
@@ -76,7 +77,43 @@ def parse_season_episode(text: str = "", href: str = ""):
         m = re.search(r"/sezon-(\d+)/bolum-(\d+)", href, re.IGNORECASE)
         if m:
             return int(m.group(1)), int(m.group(2))
+        m = re.search(r"-(\d+)-sezon-(\d+)-bolum", href, re.IGNORECASE)
+        if m:
+            return int(m.group(1)), int(m.group(2))
     return None
+
+
+_TR_MONTHS = {
+    "oca": 1,
+    "şub": 2,
+    "mar": 3,
+    "nis": 4,
+    "may": 5,
+    "haz": 6,
+    "tem": 7,
+    "ağu": 8,
+    "eyl": 9,
+    "eki": 10,
+    "kas": 11,
+    "ara": 12,
+}
+
+
+def parse_short_date_tr(text: str, today: date | None = None) -> str:
+    """Parse short Turkish dates like '6 Ara' into DD.MM.YYYY, inferring year."""
+    if not text or not isinstance(text, str):
+        return ""
+    m = re.search(r"(\d{1,2})\s+([A-Za-zÇĞİÖŞÜçğıöşü]+)", text.strip())
+    if not m:
+        return ""
+    day = int(m.group(1))
+    mon_key = m.group(2).replace("İ", "i").replace("I", "ı").lower()[:3]
+    month = _TR_MONTHS.get(mon_key)
+    if not month or not (1 <= day <= 31):
+        return ""
+    ref = today or datetime.now(timezone.utc).date()
+    year = ref.year - 1 if (month, day) > (ref.month, ref.day) else ref.year
+    return f"{day:02d}.{month:02d}.{year}"
 
 
 def format_date_tr(iso_str) -> str:
