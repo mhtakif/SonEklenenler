@@ -182,6 +182,104 @@ def scrape_hdfilmcehennemi():
     return results
 
 
+def scrape_fullhdfilmizlesene():
+    """Scrape latest dubbed movies from FullHDFilmizlesene."""
+    html = fetch_html("https://www.fullhdfilmizlesene.now/filmizle/turkce-dublaj-filmler-1")
+    if not html:
+        warn_source_empty("FullHDFilmizlesene (Film)")
+        return []
+    soup = BeautifulSoup(html, "html.parser")
+    results, seen = [], set()
+    for card in soup.select("li.film"):
+        a = card.select_one("a.tt[href]") or card.find("a", href=True)
+        if not a:
+            continue
+        href = a["href"]
+        if href in seen:
+            continue
+        tr_el = card.select_one(".film-title")
+        orig_el = card.select_one(".kt")
+        yil_el = card.select_one(".film-yil")
+        tr_title = tr_el.get_text(" ", strip=True) if tr_el else ""
+        orig_title = orig_el.get_text(" ", strip=True) if orig_el else ""
+        yil_raw = yil_el.get_text(strip=True) if yil_el else ""
+        m = re.search(r"(19\d{2}|20\d{2})", yil_raw)
+        year = int(m.group(1)) if m else None
+        if tr_title and year:
+            seen.add(href)
+            results.append(
+                {
+                    "tr_title": tr_title,
+                    "orig_title": orig_title,
+                    "year": year,
+                    "source": "fullhdfilmizlesene",
+                }
+            )
+    print(f"FullHDFilmizlesene (Film): {len(results)} bulundu")
+    if not results:
+        warn_source_empty("FullHDFilmizlesene (Film)")
+    return results
+
+
+def scrape_webteizle():
+    """Scrape latest dubbed movies from Webteizle /yeni-filmler (strictly filtered to /izle/dublaj/)."""
+    urls = [
+        "https://webteizle.info/yeni-filmler",
+        "https://webteizle.info/yeni-filmler/2",
+    ]
+    results, seen = [], set()
+    for idx, url in enumerate(urls):
+        if idx > 0:
+            time.sleep(0.3)
+        html = fetch_html(url)
+        if not html:
+            continue
+        soup = BeautifulSoup(html, "html.parser")
+        for card in soup.select("div.card.golgever"):
+            dub_a = card.select_one('a[href*="/izle/dublaj/"]')
+            if not dub_a:
+                continue
+            href = dub_a["href"]
+            if href in seen:
+                continue
+            name_el = card.select_one(".filmname")
+            year_el = card.select_one(".year")
+            tr_title = name_el.get_text(" ", strip=True) if name_el else ""
+            year_raw = year_el.get_text(strip=True) if year_el else ""
+            m = re.search(r"(19\d{2}|20\d{2})", year_raw)
+            year = int(m.group(1)) if m else None
+
+            orig_title = ""
+            a_img = card.select_one("a.image")
+            if a_img:
+                raw_title = (a_img.get("title") or "").replace("\xa0", " ").strip()
+                cleaned = re.sub(
+                    r"\s*(?:1080p|720p|4K)?\s*izle\s*$",
+                    "",
+                    raw_title,
+                    flags=re.IGNORECASE,
+                ).strip()
+                if " - " in cleaned:
+                    candidate_orig = cleaned.split(" - ", 1)[1].strip()
+                    if candidate_orig and candidate_orig.lower() != tr_title.lower():
+                        orig_title = candidate_orig
+
+            if tr_title and year:
+                seen.add(href)
+                results.append(
+                    {
+                        "tr_title": tr_title,
+                        "orig_title": orig_title,
+                        "year": year,
+                        "source": "webteizle",
+                    }
+                )
+    print(f"Webteizle (Film): {len(results)} bulundu")
+    if not results:
+        warn_source_empty("Webteizle (Film)")
+    return results
+
+
 def _movie_cache_keys(item):
     keys = []
     year = item["year"]
@@ -414,6 +512,8 @@ def main():
 
     site_lists = [
         scrape_filmmodu(),
+        scrape_fullhdfilmizlesene(),
+        scrape_webteizle(),
         scrape_setfilmizle(),
         scrape_hdfilmdelisi(),
         scrape_hdfilmcehennemi(),
