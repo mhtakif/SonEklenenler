@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt27681354",
+      "type": "movie",
+      "name": "In the Grey",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Aksiyon",
+        "Suç"
+      ],
+      "description": "Acımasız bir despot milyar dolarlık serveti çaldığında, gizli bir ajan ekibi onu geri çalmak için görevlendirilir. İmkansız bir soygun olarak başlayan bu görev, işlerin daha da sarpa sarmasıyla strateji, aldatmaca ve hayatta kalma savaşının yaşandığı amansız bir savaşa dönüşür.",
+      "poster": "https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
+      "runtime": "97 dk"
+    },
+    {
       "id": "tt39396318",
       "type": "movie",
       "name": "Permafrost",

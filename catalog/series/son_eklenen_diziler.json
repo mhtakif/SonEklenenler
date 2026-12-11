@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "description": "🆕 1. Sezon 8. Bölüm Türkçe Dublaj · 04.12.2026\n\nNam salmış seri katil Jurek Walter'ın kurbanlarından biri beklenmedik şekilde sağ bulununca, dedektif Jonah Lynn hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer cevaplar almak için gizlice katilin yanına sızar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt26598805_S01E08.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg"
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Aksiyon & Macera",
+        "Suç",
+        "Dram"
+      ],
+      "description": "🆕 1. Sezon 6. Bölüm Türkçe Dublaj · 04.12.2026\n\nBir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt32375763_S01E06.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg"
+    },
+    {
       "id": "tt52075430",
       "type": "series",
       "name": "Rauls",
@@ -210,21 +240,6 @@
       "background": "https://image.tmdb.org/t/p/original/muPKymUvvBqjLCyGSacxKgjrhxN.jpg"
     },
     {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Gizem"
-      ],
-      "description": "🆕 1. Sezon 7. Bölüm Türkçe Dublaj · 04.12.2026\n\nNam salmış seri katil Jurek Walter'ın kurbanlarından biri beklenmedik şekilde sağ bulununca, dedektif Jonah Lynn hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer cevaplar almak için gizlice katilin yanına sızar.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt26598805_S01E07.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg"
-    },
-    {
       "id": "tt31510819",
       "type": "series",
       "name": "MobLand",
@@ -237,21 +252,6 @@
       "description": "🆕 2. Sezon 10. Bölüm Türkçe Dublaj · 20.11.2026\n\nİki düşman Londra suç ailesi olan Harrigan’lar ve Stevenson’lar arasında, imparatorlukları yıkma ve hayatları mahvetme tehdidi oluşturan öl ya da öldür savaşında güç ele geçirilmeyi bekliyor. Çatışmanın ortasında kalan ve tehlikeli olduğu kadar yakışıklı da olan ’çözümleyici’ Harry Da Souza, karşıt güçler çarpıştığında sadakatin nerede yattığını çok iyi biliyor. Krallıklar karşı karşıya gelirken, sınırlar aşılacak ve tek kurtuluş garantisi var: Her şeyin üstünde aile.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt31510819_S02E10.jpg",
       "background": "https://image.tmdb.org/t/p/original/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Aksiyon & Macera",
-        "Suç",
-        "Dram"
-      ],
-      "description": "🆕 1. Sezon 5. Bölüm Türkçe Dublaj · 04.12.2026\n\nBir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt32375763_S01E05.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg"
     },
     {
       "id": "tt30796986",
