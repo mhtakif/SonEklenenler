@@ -1,6 +1,50 @@
 {
   "metas": [
     {
+      "id": "tt49892305",
+      "type": "movie",
+      "name": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedi"
+      ],
+      "description": "Nurullah’ın kahvehanesi, biriken ödenmemiş veresiye borçları yüzünden kapanma tehlikesiyle karşı karşıyadır. Recep, kahvehaneye en çok borcu olan kişilerden biri olan Hulusi’nin işten çıkarıldığını ve emeklilik ödemesinin kendisine verilmediğini öğrenince duruma el koymaya karar verir. Hulusi’nin yerine geçen Recep, ilk kez güvenlik görevlisi olarak çalışmaya başlar. Bu yeni işi, onu üstlendiği her yeni rolle birlikte bir dizi komik, beklenmedik ve giderek karmaşıklaşan maceranın içine sürükler.",
+      "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "runtime": "88 dk"
+    },
+    {
+      "id": "tt15042300",
+      "type": "movie",
+      "name": "Dörtnala",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Romantik",
+        "Dram"
+      ],
+      "description": "Muriel, Kore Savaşı'ndan dönen kocası Lee ile California'da umut dolu, yeni bir hayata başlar. Ama bu yeni istikrarlı hayatları, Lee'nin karizmatik kardeşi Julius'un gelişiyle altüst olur ve tehlikeli bir aşk üçgeni şekillenir. Julius bir üçkâğıtçının peşine düşünce Muriel de kendi gizli hayatına başlar, at yarışı oynar ve hiç hayal bile edemediği bir aşkı keşfeder.",
+      "poster": "https://image.tmdb.org/t/p/w500/erNSrD16bS43QwMO164Y0lqBiLO.jpg",
+      "background": "https://image.tmdb.org/t/p/original/jKMbP0rwEkJYxkNRFQXFkVIIzGP.jpg",
+      "runtime": "119 dk"
+    },
+    {
+      "id": "tt38934788",
+      "type": "movie",
+      "name": "Keçi501",
+      "releaseInfo": "2025",
+      "imdbRating": "0.0",
+      "genres": [
+        "Belgesel",
+        "Dram"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/mOlO3sqBsaM1e4Tnu54p90a65dT.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rGbuxP73ywtpaucwq3lzc5uAukd.jpg",
+      "runtime": "71 dk"
+    },
+    {
       "id": "tt38973703",
       "type": "movie",
       "name": "Başkalarının Adına",

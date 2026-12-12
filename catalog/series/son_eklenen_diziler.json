@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "description": "🆕 2. Sezon 7. Bölüm Türkçe Dublaj · 13.12.2026\n\nDexter Morgan komadan uyandığında oğlu Harrison'ın iz bırakmadan kaybolduğunu görür. Oğluna yaşattıklarının ağırlığını anlayan Dexter, onu bulmaya ve her şeyi düzeltmeye kararlı bir şekilde New York'a gider. Ancak bunu sağlamak hiç de kolay olmayacaktır. Miami Metro'dan Angel Batista sorularıyla çıkageldiğinde Dexter, geçmişinin hızla peşine düştüğünü fark eder. Baba ve oğul, hiç uyumayan bu şehirde kendi karanlıklarında yol alırken kendilerini hiç beklemedikleri kadar derin bir çıkmazın içinde bulurlar ve bu durumdan kurtulmanın tek yolu birlikte hareket etmektir.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33043892_S02E07.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg"
+    },
+    {
       "id": "tt35685457",
       "type": "series",
       "name": "Tantara",
@@ -226,21 +241,6 @@
       "description": "🆕 2. Sezon 9. Bölüm Türkçe Dublaj · 07.12.2026\n\nYellowstone Çiftliği'ni geride bırakan Dutton, kovboy ve Deniz Komandosu becerilerini birleştirerek Montana'da mera adaletini sağlamak için ABD Polis Teşkilatı'nın seçkin bir birliğine katılır. Kayce ve takım arkadaşları Pete Calvin, Belle Skinner, Andrea Cruz ve Miles Kittle, bu durumun yüksek psikolojik bedeliyle başa çıkmak zorundadır. Bölgedeki şiddete karşı savaşta son savunma hattı olarak görev yapanlar, ailelerine karşı sorumluluklarını yerine getiriyorlar.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt36849871_S02E09.jpg",
       "background": "https://image.tmdb.org/t/p/original/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg"
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "releaseInfo": "2025",
-      "imdbRating": "8.5",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Gizem"
-      ],
-      "description": "🆕 2. Sezon 6. Bölüm Türkçe Dublaj · 06.12.2026\n\nDexter Morgan komadan uyandığında oğlu Harrison'ın iz bırakmadan kaybolduğunu görür. Oğluna yaşattıklarının ağırlığını anlayan Dexter, onu bulmaya ve her şeyi düzeltmeye kararlı bir şekilde New York'a gider. Ancak bunu sağlamak hiç de kolay olmayacaktır. Miami Metro'dan Angel Batista sorularıyla çıkageldiğinde Dexter, geçmişinin hızla peşine düştüğünü fark eder. Baba ve oğul, hiç uyumayan bu şehirde kendi karanlıklarında yol alırken kendilerini hiç beklemedikleri kadar derin bir çıkmazın içinde bulurlar ve bu durumdan kurtulmanın tek yolu birlikte hareket etmektir.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33043892_S02E06.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg"
     },
     {
       "id": "tt27535062",

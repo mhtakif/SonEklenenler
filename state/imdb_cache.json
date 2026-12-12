@@ -582,5 +582,29 @@
   "series|oyuna devam|2025": {
     "id": "tt31710249",
     "tmdb_id": 248830
+  },
+  "movie|recep ivedik 8 veresiye|2026": {
+    "id": "tt49892305",
+    "tmdb_id": 1584720
+  },
+  "movie|recep ivedik 8|2026": {
+    "id": "tt49892305",
+    "tmdb_id": 1584720
+  },
+  "movie|dörtnala|2025": {
+    "id": "tt15042300",
+    "tmdb_id": 1092506
+  },
+  "movie|en nombre de otro|2026": {
+    "id": "tt38973703",
+    "tmdb_id": 1623160
+  },
+  "movie|başkaları adına|2026": {
+    "id": "tt38973703",
+    "tmdb_id": 1623160
+  },
+  "movie|keçi501|2025": {
+    "id": "tt38934788",
+    "tmdb_id": 1532910
   }
 }
