@@ -510,5 +510,77 @@
   "movie|ın the grey|2026": {
     "id": "tt27681354",
     "tmdb_id": 1122573
+  },
+  "movie|proxies|2026": {
+    "id": "tt38973703",
+    "tmdb_id": 1623160
+  },
+  "movie|başkalarının adına|2026": {
+    "id": "tt38973703",
+    "tmdb_id": 1623160
+  },
+  "movie|bad day|2026": {
+    "id": "tt37593192",
+    "tmdb_id": 1515392
+  },
+  "movie|hayatımın en kötü günü|2026": {
+    "id": "tt37593192",
+    "tmdb_id": 1515392
+  },
+  "series|tantara|": {
+    "id": "tt35685457",
+    "tmdb_id": 256726
+  },
+  "series|tantara|2026": {
+    "id": "tt35685457",
+    "tmdb_id": 256726
+  },
+  "series|jonben t ramsey cinayeti|": {
+    "id": "tt31614143",
+    "tmdb_id": 270596
+  },
+  "series|jonben t ramsey cinayeti|2026": {
+    "id": "tt31614143",
+    "tmdb_id": 270596
+  },
+  "series|maxton hall aramızdaki dünya|": {
+    "id": "tt27792190",
+    "tmdb_id": 250670
+  },
+  "series|maxton hall aramızdaki dünya|2024": {
+    "id": "tt27792190",
+    "tmdb_id": 250670
+  },
+  "series|alicia nın kanunları|": {
+    "id": "tt39390491",
+    "tmdb_id": 338562
+  },
+  "series|alicia nın kanunları|2026": {
+    "id": "tt39390491",
+    "tmdb_id": 338562
+  },
+  "series|only murders in the building|": {
+    "id": "tt11691774",
+    "tmdb_id": 107113
+  },
+  "series|only murders in the building|2021": {
+    "id": "tt11691774",
+    "tmdb_id": 107113
+  },
+  "series|tracker|": {
+    "id": "tt13875494",
+    "tmdb_id": 211288
+  },
+  "series|tracker|2024": {
+    "id": "tt13875494",
+    "tmdb_id": 211288
+  },
+  "series|oyuna devam|": {
+    "id": "tt31710249",
+    "tmdb_id": 248830
+  },
+  "series|oyuna devam|2025": {
+    "id": "tt31710249",
+    "tmdb_id": 248830
   }
 }

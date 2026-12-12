@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Başkalarının Adına",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dram",
+        "Gerilim",
+        "Gizem"
+      ],
+      "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
+      "poster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "background": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "runtime": "126 dk"
+    },
+    {
+      "id": "tt37593192",
+      "type": "movie",
+      "name": "Hayatımın En Kötü Günü",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedi"
+      ],
+      "description": "Cameron Diaz'ın başrolde olduğu bu komedide kızına verdiği küçük bir sözü tutmak için mücadele eden bekâr anne Joy, hayatının en kötü ve en çılgın günlerinden birini geçiriyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "runtime": "103 dk"
+    },
+    {
       "id": "tt27681354",
       "type": "movie",
       "name": "In the Grey",

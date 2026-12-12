@@ -1,6 +1,147 @@
 {
   "metas": [
     {
+      "id": "tt35685457",
+      "type": "series",
+      "name": "Tantara",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dram",
+        "Savaş & Politik"
+      ],
+      "description": "🆕 1. Sezon 8. Bölüm Türkçe Dublaj · 11.12.2026\n\nMütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt35685457_S01E08.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg"
+    },
+    {
+      "id": "tt31614143",
+      "type": "series",
+      "name": "JonBenét Ramsey Cinayeti",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "description": "🆕 1. Sezon Tüm Bölümler (6 Bölüm) Türkçe Dublaj · 11.12.2026\n\nPatsy ve John Ramsey, kızlarının cinayetinden sonra yas ve üzerlerindeki yoğun ilgiyle baş etmeye çalışırken çatışma ve medya çılgınlığı ortasında kusurlu bir soruşturma yürütülür.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt31614143_S01E06_full.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+    },
+    {
+      "id": "tt12324366",
+      "type": "series",
+      "name": "Percy Jackson and the Olympians",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Aksiyon & Macera",
+        "Bilim Kurgu & Fantazi",
+        "Dram",
+        "Aile"
+      ],
+      "description": "🆕 3. Sezon 8. Bölüm Türkçe Dublaj · 11.12.2026\n\nPercy Jackson tehlikeli bir maceraya atılır. Zeus'un İlk Şimşeğini geri getirmek ve topyekûn bir savaşı engellemek için Amerika'yı boydan boya kat etmesi, bu esnada da peşindeki canavarlardan kurtulması ve kurnazlığıyla tanrıları alt etmesi gerekmektedir. Görev arkadaşları Annabeth ve Kıvırcık'ın da yardımıyla Percy'nin yolculuğu onu, aradığı cevaplara yaklaştıracaktır: Kendini yabancı hissettiği bir dünyaya nasıl uyum sağlayacağına ve aslen kim olduğunun cevabını bulmaya.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt12324366_S03E08.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
+    },
+    {
+      "id": "tt41743360",
+      "type": "series",
+      "name": "Dokuzdan Altıya",
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 1. Sezon 6. Bölüm Türkçe Dublaj · 11.12.2026\n\nYanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41743360_S01E06.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+    },
+    {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall - Aramızdaki Dünya",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 3. Sezon 2. Bölüm Türkçe Dublaj · 11.12.2026\n\nRuby istemeden de olsa Maxton Hall özel okulunda sansasyonel bir sırra şahit olur. Kibirli milyoner vâris James Beaufort bu talihsizlik sonucunda, burslu okuyan zeki öğrenciyle yüz yüze gelmek zorunda kalır. Ruby'yi susturmak ister. Ateşli tartışmalarından şaşırtıcı bir kıvılcım doğar...",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27792190_S03E02.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg"
+    },
+    {
+      "id": "tt39390491",
+      "type": "series",
+      "name": "Alicia'nın Kanunları",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 1. Sezon 20. Bölüm Türkçe Dublaj · 11.12.2026\n\nİlmek ilmek ördüğü hayatı darmadağın olunca avukatlığa geri dönen Alicia, kariyerini yeniden inşa etmenin aynı zamanda kendini de baştan yaratmak olduğunu keşfeder.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt39390491_S01E20.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lLe33xZHo18XofkJqyBtJbsypXO.jpg"
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Komedi",
+        "Gizem",
+        "Suç"
+      ],
+      "description": "🆕 6. Sezon 2. Bölüm Türkçe Dublaj · 11.12.2026\n\nAynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11691774_S06E02.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
+    },
+    {
+      "id": "tt48685065",
+      "type": "series",
+      "name": "Çiçekçi Kız",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 1. Sezon 9. Bölüm Türkçe Dublaj · 11.12.2026\n\nHelin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt48685065_S01E09.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg"
+    },
+    {
+      "id": "tt13875494",
+      "type": "series",
+      "name": "Tracker",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "description": "🆕 4. Sezon 5. Bölüm Türkçe Dublaj · 11.12.2026\n\nBir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt13875494_S04E05.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg"
+    },
+    {
+      "id": "tt31710249",
+      "type": "series",
+      "name": "Oyuna Devam",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Komedi",
+        "Dram"
+      ],
+      "description": "🆕 2. Sezon 7. Bölüm Türkçe Dublaj · 11.12.2026\n\nPryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt31710249_S02E07.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg"
+    },
+    {
       "id": "tt26598805",
       "type": "series",
       "name": "Nocturne",
@@ -114,22 +255,6 @@
       "description": "🆕 2. Sezon 5. Bölüm Türkçe Dublaj · 06.12.2026\n\n2000'li yılların başında genç bir uyuşturucu satıcısının hapishaneden çıktıktan sonra City of God’ın yeniden tartışmalı hale gelmesiyle bölge sakinleri kendilerini uyuşturucu kaçakçıları, milisler ve kamu yetkilileri arasında sıkışmış olarak bulurlar. Bu döngüden kurtulmak ve zalimlerle yüzleşmek için toplumun birleşmesi gerekir.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27535062_S02E05.jpg",
       "background": "https://image.tmdb.org/t/p/original/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg"
-    },
-    {
-      "id": "tt12324366",
-      "type": "series",
-      "name": "Percy Jackson and the Olympians",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
-      "genres": [
-        "Aksiyon & Macera",
-        "Bilim Kurgu & Fantazi",
-        "Dram",
-        "Aile"
-      ],
-      "description": "🆕 3. Sezon 6. Bölüm Türkçe Dublaj · 04.12.2026\n\nPercy Jackson tehlikeli bir maceraya atılır. Zeus'un İlk Şimşeğini geri getirmek ve topyekûn bir savaşı engellemek için Amerika'yı boydan boya kat etmesi, bu esnada da peşindeki canavarlardan kurtulması ve kurnazlığıyla tanrıları alt etmesi gerekmektedir. Görev arkadaşları Annabeth ve Kıvırcık'ın da yardımıyla Percy'nin yolculuğu onu, aradığı cevaplara yaklaştıracaktır: Kendini yabancı hissettiği bir dünyaya nasıl uyum sağlayacağına ve aslen kim olduğunun cevabını bulmaya.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt12324366_S03E06.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
     },
     {
       "id": "tt39444596",
@@ -268,20 +393,6 @@
       "background": "https://image.tmdb.org/t/p/original/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg"
     },
     {
-      "id": "tt48685065",
-      "type": "series",
-      "name": "Çiçekçi Kız",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "description": "🆕 1. Sezon 7. Bölüm Türkçe Dublaj · 04.12.2026\n\nHelin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt48685065_S01E07.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg"
-    },
-    {
       "id": "tt38811120",
       "type": "series",
       "name": "Patron Çıldırdı",
@@ -294,20 +405,6 @@
       "description": "🆕 1. Sezon Tüm Bölümler (6 Bölüm) Türkçe Dublaj · 04.12.2026\n\nGiulio Zagni, kurduğu direksiyon fabrikasının ve ailesinin tartışmasız ve sevilen lideri olarak tam anlamıyla bir \"iyi patron\"dur. Arkadaşları, akrabaları ve çalışanları zaman zaman yoldan çıksa da Giulio her ne pahasına olursa olsun işleri düzeltmek için daima oradadır. Ancak tıkır tıkır işleyen bu mekanizma bozulduğunda, örnek alınan Motor Valley girişimcisinin iş ve aile hayatı aniden kontrolden çıkar. Beklenmedik trajikomik olaylar ve dâhiyane hamleler birbirini izlerken acaba Giulio hayatını tekrar yoluna koyabilecek midir?",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt38811120_S01E06_full.jpg",
       "background": "https://image.tmdb.org/t/p/original/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
-    },
-    {
-      "id": "tt41743360",
-      "type": "series",
-      "name": "Dokuzdan Altıya",
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "description": "🆕 1. Sezon 4. Bölüm Türkçe Dublaj · 03.12.2026\n\nYanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41743360_S01E04.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
     },
     {
       "id": "tt41054228",
@@ -492,20 +589,6 @@
       "description": "🆕 1. Sezon Tüm Bölümler (8 Bölüm) Türkçe Dublaj\n\nKaçak durumdayken Blade Runner'a dönüşen Cora, ölmekte olan Replicant Olwen ile iş birliği yaparak, yeniden doğmuş Los Angeles'ta firari birini avlamaya girişir. İkili, kırılgan şehirlerini yok etmekle tehdit eden bir gerçeği gün yüzüne çıkarır.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt18224594_S01E08_full.jpg",
       "background": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
-    },
-    {
-      "id": "tt13875494",
-      "type": "series",
-      "name": "Tracker",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dram",
-        "Suç"
-      ],
-      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
-      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg"
     },
     {
       "id": "tt30051064",
@@ -718,20 +801,6 @@
       "description": "Kadın boşanma avukatlarından oluşan bir ekip, kendi güçlü pratiklerini açmak için erkek egemen bir şirketten ayrılıyor. Cesur, zeki ve duygusal açıdan karmaşık olan bu avukatlar, hem mahkeme salonunda hem de kendi aralarında, yüksek riskli ayrılıklar, skandal sırlarla ve değişen ittifaklarla başa çıkıyorlar. Paranın konuştuğu ve aşkın bir savaş alanı olduğu bir dünyada, bu kadınlar sadece oyunu oynamıyor, değiştiriyorlar.",
       "poster": "https://image.tmdb.org/t/p/w500/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg",
       "background": "https://image.tmdb.org/t/p/original/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg"
-    },
-    {
-      "id": "tt31710249",
-      "type": "series",
-      "name": "Oyuna Devam",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Komedi",
-        "Dram"
-      ],
-      "description": "Pryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
-      "poster": "https://image.tmdb.org/t/p/w500/zxNo7GKGz3ejzIAQMvFUsckyvec.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg"
     },
     {
       "id": "tt26748321",
