@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt7106686",
+      "type": "movie",
+      "name": "Сквозь время",
+      "releaseInfo": "2023",
+      "imdbRating": "4.8",
+      "genres": [
+        "Bilim-Kurgu"
+      ],
+      "description": "Bilim adamlarından oluşan bir ekiple birlikte genç, eksantrik mucit ve işadamı kendini zamanın kırıldığı gizemli bir anormal bölgede bulur. Şimdi geleceği kurtarmak için geçmişin sırlarını çözmeleri gerekiyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/9q4U1cguHdCus6OLpAViOsEp23d.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7KHn1zGZDiSr0Hh3nZlWdMhtHI1.jpg",
+      "runtime": "105 dk"
+    },
+    {
       "id": "tt30827810",
       "type": "movie",
       "name": "I Love Boosters",

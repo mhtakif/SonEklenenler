@@ -610,5 +610,21 @@
   "movie|ı love boosters|2026": {
     "id": "tt30827810",
     "tmdb_id": 1227877
+  },
+  "movie|forgotten experiment|2023": {
+    "id": "tt7106686",
+    "tmdb_id": 586373
+  },
+  "movie|kayıp deney|2023": {
+    "id": "tt7106686",
+    "tmdb_id": 586373
+  },
+  "movie|on swift horses|2024": {
+    "id": "tt15042300",
+    "tmdb_id": 1092506
+  },
+  "movie|dörtnala|2024": {
+    "id": "tt15042300",
+    "tmdb_id": 1092506
   }
 }
