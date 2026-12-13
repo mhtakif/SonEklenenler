@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt30827810",
+      "type": "movie",
+      "name": "I Love Boosters",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedi",
+        "Bilim-Kurgu",
+        "Suç"
+      ],
+      "description": "Bir grup hırsız, acımasız bir moda tutkununun mağazalarından ürün çalıp daha düşük fiyata yeniden satarak, bunu 'moda öncüsü hayırseverlik' olarak adlandırıyorlar.",
+      "poster": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+      "background": "https://image.tmdb.org/t/p/original/2fuXHiUrCMp100jC6e4k2H222Jn.jpg",
+      "runtime": "113 dk"
+    },
+    {
       "id": "tt49892305",
       "type": "movie",
       "name": "Recep İvedik 8 - Bölüm 1: Veresiye",
