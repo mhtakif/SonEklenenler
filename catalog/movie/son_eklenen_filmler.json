@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt53364251",
+      "type": "movie",
+      "name": "Soğuk Cüzdan",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Komedi",
+        "Macera",
+        "Aksiyon"
+      ],
+      "description": "Hayri, bir düğün davetinde lise aşkı Sedef'le karşılaşınca yıllar sonra şansın yüzüne güldüğünü sanır. Oysa Sedef'in tek amacı, mafya babası İsa'nın Soğuk Cüzdan olarak bilinen değerli varlığını çaldırmaktır. Hayri, hamamda çalışan Doğan ve gasilhanede görevli Burhan'ı da yanına alarak bu riskli plana girişir. Soygun sırasında çantalar karışınca işler bir anda kontrolden çıkar. Üç kafadar hem mafyanın hem polisin hedefi haline gelir. Peş peşe yaşadıkları aksilikler, onları hem tehlikeli hem de kahkahalarla dolu bir kaçışa sürükler. Sıradan insanların suç dünyasında ayakta kalma çabasını eğlenceli bir dille anlatan bu film, dostluğun ve umutsuzluğun sınırlarını test ediyor. Kaçırmayın.",
+      "poster": "https://image.tmdb.org/t/p/w500/dQM40Vh5eprVaDusPipD4idgdLN.jpg",
+      "runtime": "94 dk"
+    },
+    {
       "id": "tt7106686",
       "type": "movie",
       "name": "Сквозь время",

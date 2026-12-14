@@ -626,5 +626,9 @@
   "movie|dörtnala|2024": {
     "id": "tt15042300",
     "tmdb_id": 1092506
+  },
+  "movie|soğuk cüzdan|2026": {
+    "id": "tt53364251",
+    "tmdb_id": 1875997
   }
 }
