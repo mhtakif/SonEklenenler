@@ -630,5 +630,25 @@
   "movie|soğuk cüzdan|2026": {
     "id": "tt53364251",
     "tmdb_id": 1875997
+  },
+  "movie|clown in a cornfield|2025": {
+    "id": "tt23060698",
+    "tmdb_id": 713364
+  },
+  "movie|mısır tarlasındaki palyaço|2025": {
+    "id": "tt23060698",
+    "tmdb_id": 713364
+  },
+  "series|daisy jones the six|2023": {
+    "id": "tt8749198",
+    "tmdb_id": 95555
+  },
+  "series|tulsa king|": {
+    "id": "tt16358384",
+    "tmdb_id": 153312
+  },
+  "series|tulsa king|2022": {
+    "id": "tt16358384",
+    "tmdb_id": 153312
   }
 }

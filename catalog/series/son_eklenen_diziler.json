@@ -1,6 +1,75 @@
 {
   "metas": [
     {
+      "id": "tt4406178",
+      "type": "series",
+      "name": "The Gilded Age",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 4. Sezon 7. Bölüm Türkçe Dublaj · 14.12.2026\n\nYıl 1882. Marian Brook, babasının ölümünden sonra Peggy Scott ile birlikte aristokrat halaları Agnes van Rhijn ve Ada Brook ile birlikte yaşamak için New York'a gider. Bu arada, sosyeteye girmeye kararlı olan acımasız iş adamı George Russell ve hırslı karısı Bertha, ailelerini sokağın karşısındaki lüks bir malikaneye taşır ve ilk partilerini vermeye hazırlanır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt4406178_S04E07.jpg",
+      "background": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg"
+    },
+    {
+      "id": "tt8749198",
+      "type": "series",
+      "name": "Daisy Jones & the Six",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 1. Sezon 10. Bölüm Türkçe Dublaj\n\n1977'de Daisy Jones ve The Six dünyanın zirvesindeydi. Vokalistleri Daisy Jones ve Billy Dunne adında iki ateşli şarkıcıydı. Bir anda şöhret olmuşlardı. Ama Chicago'daki Soldier Field stadyumundaki konserlerinden sonra dağıldılar. Yıllar sonra, grup üyeleri gerçeği açıklamayı kabul ettiler. Bu hikaye, döneminin simgesi olmuş bir grubun şöhretin zirvesindeyken nasıl çöktüğünü anlatıyor.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt8749198_S01E10.jpg",
+      "background": "https://image.tmdb.org/t/p/original/37NYkXhZBGgRHCCXLbIQXoJZUYS.jpg"
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 4. Sezon 9. Bölüm Türkçe Dublaj · 14.12.2026\n\n25 yıl hapis cezasının ardından cezaevinden yeni çıkan, \"General\" olarak bilinen eski New York mafya babası Dwight Manfredi, bağlı olduğu suç lordu tarafından törensiz bir şekilde kovulur. Oklahoma, Tulsa'ya sürgüne gönderilen Dwight, renkli karakterlerle kendi takımını kurmaya karar verir.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt16358384_S04E09.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg"
+    },
+    {
+      "id": "tt27535062",
+      "type": "series",
+      "name": "City of God: Savaş Devam Ediyor",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Suç",
+        "Dram"
+      ],
+      "description": "🆕 2. Sezon 6. Bölüm Türkçe Dublaj · 14.12.2026\n\n2000'li yılların başında genç bir uyuşturucu satıcısının hapishaneden çıktıktan sonra City of God’ın yeniden tartışmalı hale gelmesiyle bölge sakinleri kendilerini uyuşturucu kaçakçıları, milisler ve kamu yetkilileri arasında sıkışmış olarak bulurlar. Bu döngüden kurtulmak ve zalimlerle yüzleşmek için toplumun birleşmesi gerekir.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27535062_S02E06.jpg",
+      "background": "https://image.tmdb.org/t/p/original/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dram",
+        "Gizem"
+      ],
+      "description": "🆕 4. Sezon 4. Bölüm Türkçe Dublaj · 14.12.2026\n\nDizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11041332_S04E04.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
+    },
+    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -201,19 +270,6 @@
       "background": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
     },
     {
-      "id": "tt4406178",
-      "type": "series",
-      "name": "The Gilded Age",
-      "releaseInfo": "2022",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dram"
-      ],
-      "description": "🆕 4. Sezon 6. Bölüm Türkçe Dublaj · 08.12.2026\n\nYıl 1882. Marian Brook, babasının ölümünden sonra Peggy Scott ile birlikte aristokrat halaları Agnes van Rhijn ve Ada Brook ile birlikte yaşamak için New York'a gider. Bu arada, sosyeteye girmeye kararlı olan acımasız iş adamı George Russell ve hırslı karısı Bertha, ailelerini sokağın karşısındaki lüks bir malikaneye taşır ve ilk partilerini vermeye hazırlanır.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt4406178_S04E06.jpg",
-      "background": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg"
-    },
-    {
       "id": "tt41939482",
       "type": "series",
       "name": "Kutsal Mücevher",
@@ -241,20 +297,6 @@
       "description": "🆕 2. Sezon 9. Bölüm Türkçe Dublaj · 07.12.2026\n\nYellowstone Çiftliği'ni geride bırakan Dutton, kovboy ve Deniz Komandosu becerilerini birleştirerek Montana'da mera adaletini sağlamak için ABD Polis Teşkilatı'nın seçkin bir birliğine katılır. Kayce ve takım arkadaşları Pete Calvin, Belle Skinner, Andrea Cruz ve Miles Kittle, bu durumun yüksek psikolojik bedeliyle başa çıkmak zorundadır. Bölgedeki şiddete karşı savaşta son savunma hattı olarak görev yapanlar, ailelerine karşı sorumluluklarını yerine getiriyorlar.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt36849871_S02E09.jpg",
       "background": "https://image.tmdb.org/t/p/original/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg"
-    },
-    {
-      "id": "tt27535062",
-      "type": "series",
-      "name": "City of God: Savaş Devam Ediyor",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Suç",
-        "Dram"
-      ],
-      "description": "🆕 2. Sezon 5. Bölüm Türkçe Dublaj · 06.12.2026\n\n2000'li yılların başında genç bir uyuşturucu satıcısının hapishaneden çıktıktan sonra City of God’ın yeniden tartışmalı hale gelmesiyle bölge sakinleri kendilerini uyuşturucu kaçakçıları, milisler ve kamu yetkilileri arasında sıkışmış olarak bulurlar. Bu döngüden kurtulmak ve zalimlerle yüzleşmek için toplumun birleşmesi gerekir.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27535062_S02E05.jpg",
-      "background": "https://image.tmdb.org/t/p/original/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg"
     },
     {
       "id": "tt39444596",
@@ -322,20 +364,6 @@
       "description": "🆕 1. Sezon 8. Bölüm Türkçe Dublaj · 28.11.2026\n\nM.I.A.'da, uyuşturucu ticareti Etta Tiger Jonze için bir aile meselesidir. Ancak ailesi gözlerinin önünde katledildiğinde, Etta sorumlulardan öz ailesinin intikamını almak için yola koyulur. Aynı zamanda, kendi seçtiği ailesini de kurar ve güçsüz bir yetimden Güney Florida'nın en güçlü suç kraliçesine dönüşme yolculuğuna başlar.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33253070_S01E08.jpg",
       "background": "https://image.tmdb.org/t/p/original/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg"
-    },
-    {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dram",
-        "Gizem"
-      ],
-      "description": "🆕 4. Sezon 3. Bölüm Türkçe Dublaj · 05.12.2026\n\nDizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11041332_S04E03.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
     },
     {
       "id": "tt7631058",
@@ -629,21 +657,6 @@
       "description": "1814. Napolyon, Elba Adası'ndaki hapishanede çürürken, Avrupa'nın hükümdarları, savaşın yıktığı kıtanın geleceği üzerine bahis oynamak için Viyana'ya akın eder. Şampanya, aşk maceraları ve iktidar oyunları arasında, usta bir entrikacı, kraliyet yanlısı ve Prens Metternich'in metresi olan Wilhelmine von Sagan, Bonapartist ve çapkın Baron Amor Łaski ile kader belirleyici bir karşılaşma yaşar. Fransız Dışişleri Bakanı Talleyrand, zafer kazanan güçler olan Avusturya, Prusya, Rusya ve İngiltere'yi birbirine düşürürken, Çar ve kız kardeşi ise Prusya kralıyla komplo kurmaktadır. Küçük bir bürokrat olan Seidl, rakibini itibarsızlaştırmak için sahte bir mektup yazdığında, tüm oyuncuları riskli kararlar almaya zorlayan bir dizi kader belirleyici sonucu tetikler. Şans, aşk ve iktidarın bu büyük oyununu kim kazanacak?",
       "poster": "https://image.tmdb.org/t/p/w500/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
       "background": "https://image.tmdb.org/t/p/original/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "releaseInfo": "2022",
-      "imdbRating": "8.3",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Komedi"
-      ],
-      "description": "25 yıl hapis cezasının ardından cezaevinden yeni çıkan, \"General\" olarak bilinen eski New York mafya babası Dwight Manfredi, bağlı olduğu suç lordu tarafından törensiz bir şekilde kovulur. Oklahoma, Tulsa'ya sürgüne gönderilen Dwight, renkli karakterlerle kendi takımını kurmaya karar verir.",
-      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg"
     },
     {
       "id": "tt23112594",

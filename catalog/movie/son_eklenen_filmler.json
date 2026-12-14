@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt23060698",
+      "type": "movie",
+      "name": "Mısır Tarlasındaki Palyaço",
+      "releaseInfo": "2025",
+      "imdbRating": "6.0",
+      "genres": [
+        "Korku",
+        "Gizem",
+        "Gerilim"
+      ],
+      "description": "Quinn ve babası yeni bir başlangıç yapma umuduyla sakin kasaba Kettle Springs’e taşınmışlardır. Ancak Quinn zor zamanlar yaşamış, kırılmış bir topluluk olduklarını anlar. Yerel halk didişip tansiyon yükselirken mısır tarlalarından uğursuz bir figür, kasabayı her seferinde kanlı bir kurbanla yüklerinden kurtarmak için ortaya çıkar. Palyaço Frendo oyun oynamak için gelince asıl eğlence başlar.",
+      "poster": "https://image.tmdb.org/t/p/w500/ombHyZqE3AMkRlCkgWBZUhw1Atk.jpg",
+      "background": "https://image.tmdb.org/t/p/original/gIwG9UWJLsiSBfaG5GJWGj9ghXD.jpg",
+      "runtime": "96 dk"
+    },
+    {
       "id": "tt53364251",
       "type": "movie",
       "name": "Soğuk Cüzdan",
