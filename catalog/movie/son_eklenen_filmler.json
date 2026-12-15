@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt39385923",
+      "type": "movie",
+      "name": "Campioni",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Komedi",
+        "Dram"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg"
+    },
+    {
       "id": "tt23060698",
       "type": "movie",
       "name": "Mısır Tarlasındaki Palyaço",

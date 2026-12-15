@@ -650,5 +650,13 @@
   "series|tulsa king|2022": {
     "id": "tt16358384",
     "tmdb_id": 153312
+  },
+  "movie|campioni|2026": {
+    "id": "tt39385923",
+    "tmdb_id": 1620662
+  },
+  "movie|gerçek şampiyonlar|2026": {
+    "id": "tt39385923",
+    "tmdb_id": 1620662
   }
 }
