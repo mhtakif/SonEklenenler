@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt30515931",
+      "type": "movie",
+      "name": "Ev Ajanı",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Aksiyon",
+        "Komedi"
+      ],
+      "description": "Artık ev erkeği olmuş eski bir ajan, onun geçmişinden habersiz bir dedektif olan eşiyle birlikte tehlikeli bir göreve karışınca evlilikleri büyük bir sınavdan geçer.",
+      "poster": "https://image.tmdb.org/t/p/w500/ocKc9X86iyC475nMNxgqrnZUjNa.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eq24kKsd5S1NCZDrQ2fBkKDkWle.jpg",
+      "runtime": "100 dk"
+    },
+    {
       "id": "tt13930782",
       "type": "movie",
       "name": "Dünya Şampiyonu",
