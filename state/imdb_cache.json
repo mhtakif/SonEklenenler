@@ -658,5 +658,13 @@
   "movie|gerçek şampiyonlar|2026": {
     "id": "tt39385923",
     "tmdb_id": 1620662
+  },
+  "movie|chempion mira|2021": {
+    "id": "tt13930782",
+    "tmdb_id": 589752
+  },
+  "movie|dünya şampiyonu|2021": {
+    "id": "tt13930782",
+    "tmdb_id": 589752
   }
 }

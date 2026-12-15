@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt13930782",
+      "type": "movie",
+      "name": "Dünya Şampiyonu",
+      "releaseInfo": "2021",
+      "imdbRating": "6.1",
+      "genres": [
+        "Dram"
+      ],
+      "description": "1978 yılında, genç ve hırslı Sovyet satranç şampiyonu Anatoli Karpov, unvanını, eski akıl hocası olan ve Batı’ya iltica etmiş Viktor Korçnoy’a karşı korumak zorundadır. İkili arasındaki bu karşılaşma, satranç tarihindeki en dramatik şampiyonluk maçı haline gelir.",
+      "poster": "https://image.tmdb.org/t/p/w500/sNJg8VCcg4WVzVSpGB2rEAW0rGq.jpg",
+      "background": "https://image.tmdb.org/t/p/original/tinzdtP3olS0ZUznIrC25K3UTmP.jpg",
+      "runtime": "145 dk"
+    },
+    {
       "id": "tt39385923",
       "type": "movie",
       "name": "Campioni",
