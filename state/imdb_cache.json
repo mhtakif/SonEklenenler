@@ -674,5 +674,17 @@
   "movie|tatlı bir şeyler|2026": {
     "id": "tt38884617",
     "tmdb_id": 1559982
+  },
+  "movie|a deadly affair the pamela smart story|2026": {
+    "id": "tt51547873",
+    "tmdb_id": 1831555
+  },
+  "movie|ölümcül ilişki pamela smart ın hik yesi|2026": {
+    "id": "tt51547873",
+    "tmdb_id": 1831555
+  },
+  "movie|ölümcül ilişki pamela smart ın hikayesi|2026": {
+    "id": "tt51547873",
+    "tmdb_id": 1831555
   }
 }

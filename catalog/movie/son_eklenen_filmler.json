@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt51547873",
+      "type": "movie",
+      "name": "Ölümcül İlişki: Pamela Smart'ın Hikâyesi",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Belgesel",
+        "Suç"
+      ],
+      "description": "Bu belgeselde, eşi bir cinayete kurban giden Pamela Smart'ın genç bir öğrenciyle yaşadığı ilişki, tüm ülkeyi sarsan davanın odak noktası hâline gelir.",
+      "poster": "https://image.tmdb.org/t/p/w500/w1Gd6hbH3FZ3IdHk0KgTQh5xsfT.jpg",
+      "background": "https://image.tmdb.org/t/p/original/jGXQRHzR5HXL6zcmjTV5S8Y63iI.jpg"
+    },
+    {
       "id": "tt38884617",
       "type": "movie",
       "name": "Tatlı Bir Şeyler",
