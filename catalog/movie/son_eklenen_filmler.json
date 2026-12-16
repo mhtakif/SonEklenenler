@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt38884617",
+      "type": "movie",
+      "name": "Tatlı Bir Şeyler",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Dram"
+      ],
+      "description": "Hayalindeki pastaneyi açmak için her şeyi göze alan Şikagolu bir kadın, bu cesur adımın karşılığını beklenmedik bir karşılaşmayla alır. Lenore Lindsey'nin yaşamından esinlendi.",
+      "poster": "https://image.tmdb.org/t/p/w500/wmnAumKktoW0GFrM1P0ZEWF0OXZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pYTJdpmmRNyLTGRPMNfA2SZIOjj.jpg"
+    },
+    {
       "id": "tt30515931",
       "type": "movie",
       "name": "Ev Ajanı",
