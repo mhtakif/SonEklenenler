@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall - Aramızdaki Dünya",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 3. Sezon 4. Bölüm Türkçe Dublaj · 16.12.2026\n\nRuby istemeden de olsa Maxton Hall özel okulunda sansasyonel bir sırra şahit olur. Kibirli milyoner vâris James Beaufort bu talihsizlik sonucunda, burslu okuyan zeki öğrenciyle yüz yüze gelmek zorunda kalır. Ruby'yi susturmak ister. Ateşli tartışmalarından şaşırtıcı bir kıvılcım doğar...",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27792190_S03E04.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg"
+    },
+    {
+      "id": "tt31710249",
+      "type": "series",
+      "name": "Oyuna Devam",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Komedi",
+        "Dram"
+      ],
+      "description": "🆕 2. Sezon 8. Bölüm Türkçe Dublaj · 16.12.2026\n\nPryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt31710249_S02E08.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg"
+    },
+    {
       "id": "tt11691774",
       "type": "series",
       "name": "Only Murders in the Building",
@@ -158,19 +185,6 @@
       "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
     },
     {
-      "id": "tt27792190",
-      "type": "series",
-      "name": "Maxton Hall - Aramızdaki Dünya",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dram"
-      ],
-      "description": "🆕 3. Sezon 2. Bölüm Türkçe Dublaj · 11.12.2026\n\nRuby istemeden de olsa Maxton Hall özel okulunda sansasyonel bir sırra şahit olur. Kibirli milyoner vâris James Beaufort bu talihsizlik sonucunda, burslu okuyan zeki öğrenciyle yüz yüze gelmek zorunda kalır. Ruby'yi susturmak ister. Ateşli tartışmalarından şaşırtıcı bir kıvılcım doğar...",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27792190_S03E02.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg"
-    },
-    {
       "id": "tt39390491",
       "type": "series",
       "name": "Alicia'nın Kanunları",
@@ -210,20 +224,6 @@
       "description": "🆕 4. Sezon 5. Bölüm Türkçe Dublaj · 11.12.2026\n\nBir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt13875494_S04E05.jpg",
       "background": "https://image.tmdb.org/t/p/original/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg"
-    },
-    {
-      "id": "tt31710249",
-      "type": "series",
-      "name": "Oyuna Devam",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Komedi",
-        "Dram"
-      ],
-      "description": "🆕 2. Sezon 7. Bölüm Türkçe Dublaj · 11.12.2026\n\nPryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt31710249_S02E07.jpg",
-      "background": "https://image.tmdb.org/t/p/original/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg"
     },
     {
       "id": "tt26598805",
