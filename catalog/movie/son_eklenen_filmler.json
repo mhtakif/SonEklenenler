@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Suç",
+        "Gerilim"
+      ],
+      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "background": "https://image.tmdb.org/t/p/original/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "runtime": "112 dk"
+    },
+    {
       "id": "tt51547873",
       "type": "movie",
       "name": "Ölümcül İlişki: Pamela Smart'ın Hikâyesi",
