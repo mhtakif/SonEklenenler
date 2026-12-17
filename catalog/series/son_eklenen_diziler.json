@@ -1,6 +1,63 @@
 {
   "metas": [
     {
+      "id": "tt41743360",
+      "type": "series",
+      "name": "Dokuzdan Altıya",
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 1. Sezon 7. Bölüm Türkçe Dublaj · 17.12.2026\n\nYanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41743360_S01E07.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+    },
+    {
+      "id": "tt26591110",
+      "type": "series",
+      "name": "Elsbeth",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 4. Sezon 5. Bölüm Türkçe Dublaj · 17.12.2026\n\nZeki ama alışılmışın oldukça dışında olan çılgın avukat Elsbeth Tascioni, Chicago'da yükseldiği hukuk kariyerini bırakıp New York'a taşınır.Eşsiz bakış açısıyla New York'un zengin katillerini yakalamak için polis departmanı ile birlikte çalışır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt26591110_S04E05.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg"
+    },
+    {
+      "id": "tt14449470",
+      "type": "series",
+      "name": "FBI: International",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "genres": [
+        "Suç",
+        "Dram"
+      ],
+      "description": "🆕 9. Sezon 7. Bölüm Türkçe Dublaj · 17.12.2026\n\nFBI'ın uluslararası departmanındaki seçkin ajanlarının, dünyanın dört bir yanındaki Amerikalıları korumak için yaptıkları nefes kesici operasyonları konu alıyor.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt14449470_S09E07.jpg",
+      "background": "https://image.tmdb.org/t/p/original/8JtKCIBzf3AYbsxBFSL74NoGH2u.jpg"
+    },
+    {
+      "id": "tt48685065",
+      "type": "series",
+      "name": "Çiçekçi Kız",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 1. Sezon 11. Bölüm Türkçe Dublaj · 17.12.2026\n\nHelin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt48685065_S01E11.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg"
+    },
+    {
       "id": "tt27792190",
       "type": "series",
       "name": "Maxton Hall - Aramızdaki Dünya",
@@ -171,20 +228,6 @@
       "background": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
     },
     {
-      "id": "tt41743360",
-      "type": "series",
-      "name": "Dokuzdan Altıya",
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "description": "🆕 1. Sezon 6. Bölüm Türkçe Dublaj · 11.12.2026\n\nYanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41743360_S01E06.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
-    },
-    {
       "id": "tt39390491",
       "type": "series",
       "name": "Alicia'nın Kanunları",
@@ -196,20 +239,6 @@
       "description": "🆕 1. Sezon 20. Bölüm Türkçe Dublaj · 11.12.2026\n\nİlmek ilmek ördüğü hayatı darmadağın olunca avukatlığa geri dönen Alicia, kariyerini yeniden inşa etmenin aynı zamanda kendini de baştan yaratmak olduğunu keşfeder.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt39390491_S01E20.jpg",
       "background": "https://image.tmdb.org/t/p/original/lLe33xZHo18XofkJqyBtJbsypXO.jpg"
-    },
-    {
-      "id": "tt48685065",
-      "type": "series",
-      "name": "Çiçekçi Kız",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "description": "🆕 1. Sezon 9. Bölüm Türkçe Dublaj · 11.12.2026\n\nHelin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt48685065_S01E09.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg"
     },
     {
       "id": "tt13875494",
@@ -518,21 +547,6 @@
       "description": "🆕 1. Sezon 6. Bölüm Türkçe Dublaj\n\nKız arkadaşı yedi yıl önce kaybolduğundan beri Michael'ın hayatı durmuştur. Ancak eski bir günlükteki mistik bir tarif, hasretini çektiği cevapları vermeyi vaat etmektedir.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt38504111_S01E06.jpg",
       "background": "https://image.tmdb.org/t/p/original/x5OnfR9mcpHvtsrXg1ZxB1Vk6lW.jpg"
-    },
-    {
-      "id": "tt26591110",
-      "type": "series",
-      "name": "Elsbeth",
-      "releaseInfo": "2024",
-      "imdbRating": "6.7",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Komedi"
-      ],
-      "description": "Zeki ama alışılmışın oldukça dışında olan çılgın avukat Elsbeth Tascioni, Chicago'da yükseldiği hukuk kariyerini bırakıp New York'a taşınır.Eşsiz bakış açısıyla New York'un zengin katillerini yakalamak için polis departmanı ile birlikte çalışır.",
-      "poster": "https://image.tmdb.org/t/p/w500/7lnNSbT90qwtrn1h9TvEkVFMz2P.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg"
     },
     {
       "id": "tt37433759",

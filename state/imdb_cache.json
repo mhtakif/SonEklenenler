@@ -698,5 +698,21 @@
   "movie|çal kaç 2|2026": {
     "id": "tt38354266",
     "tmdb_id": 1417487
+  },
+  "series|elsbeth|": {
+    "id": "tt26591110",
+    "tmdb_id": 226285
+  },
+  "series|elsbeth|2024": {
+    "id": "tt26591110",
+    "tmdb_id": 226285
+  },
+  "series|fbı|": {
+    "id": "tt14449470",
+    "tmdb_id": 121658
+  },
+  "series|fbı|2021": {
+    "id": "tt14449470",
+    "tmdb_id": 121658
   }
 }
