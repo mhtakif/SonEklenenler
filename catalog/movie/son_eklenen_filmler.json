@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt21357150",
+      "type": "movie",
+      "name": "Avengers: Doomsday",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Bilim-Kurgu",
+        "Aksiyon",
+        "Macera"
+      ],
+      "description": "Çoklu evrenler arasındaki sınırların giderek zayıflaması ve farklı gerçekliklerin çarpışma tehlikesiyle karşı karşıya kalması, tüm varoluşu tehdit eden büyük bir krize yol açar. Bu kez Avengers ekibi, yalnızca kendi dünyalarını değil, birbirinden farklı evrenleri de yok oluşun eşiğine sürükleyebilecek son derece güçlü bir düşmanla yüzleşmek zorundadır. Doctor Doom'un ortaya çıkmasıyla birlikte kahramanların karşı karşıya olduğu tehlike daha da büyür. Evrenler arasındaki çatışmaların giderek şiddetlendiği bu mücadelede Avengers, Wakandalılar, Fantastik Dörtlü, Yeni Avengers ve orijinal X-Men ekibi şimdiye kadar karşılaştıkları hiçbir şeye benzemeyen bu varoluşsal tehtit karşısında Doctor Doom'un oluşturduğu bu tehdidi durdurmak ve çoklu evrenin geleceğini korumak için Dr. Doom'a karşı birleşirler.",
+      "poster": "https://image.tmdb.org/t/p/w500/6G1pDOTBl1xN9YbYiZ3mlOZrGWQ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "runtime": "150 dk"
+    },
+    {
       "id": "tt38354266",
       "type": "movie",
       "name": "चोर निकल के भागा २",
