@@ -746,5 +746,13 @@
   "movie|ray gunn|2026": {
     "id": "tt18270542",
     "tmdb_id": 940009
+  },
+  "movie|os crentes|2026": {
+    "id": "tt51547785",
+    "tmdb_id": 1760714
+  },
+  "movie|inançlılar|2026": {
+    "id": "tt51547785",
+    "tmdb_id": 1760714
   }
 }

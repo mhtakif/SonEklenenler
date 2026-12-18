@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt51547785",
+      "type": "movie",
+      "name": "İnançlılar",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Komedi"
+      ],
+      "description": "Yeni evlerine taşınmalarını baş başa kutlamak isteyen genç bir Hristiyan çiftin romantik akşamının, kocanın kilise dua grubunu aynı geceye davet ettiğini söylemeyi unutmasıyla kaosa dönüşmesini konu alan bir Brezilya yapımı komedi özel programıdır",
+      "poster": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+      "runtime": "65 dk"
+    },
+    {
       "id": "tt39379537",
       "type": "movie",
       "name": "Felicidades",
