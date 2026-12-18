@@ -734,5 +734,17 @@
   "movie|avengers doomsday|2026": {
     "id": "tt21357150",
     "tmdb_id": 1003596
+  },
+  "movie|felicidades|2026": {
+    "id": "tt39379537",
+    "tmdb_id": 1619544
+  },
+  "movie|berbat bir doğum günü|2026": {
+    "id": "tt39379537",
+    "tmdb_id": 1619544
+  },
+  "movie|ray gunn|2026": {
+    "id": "tt18270542",
+    "tmdb_id": 940009
   }
 }

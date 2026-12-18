@@ -1,6 +1,37 @@
 {
   "metas": [
     {
+      "id": "tt39379537",
+      "type": "movie",
+      "name": "Felicidades",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Komedi"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+      "background": "https://image.tmdb.org/t/p/original/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "runtime": "86 dk"
+    },
+    {
+      "id": "tt18270542",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animasyon",
+        "Bilim-Kurgu",
+        "Suç",
+        "Gizem"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "background": "https://image.tmdb.org/t/p/original/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+      "runtime": "120 dk"
+    },
+    {
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
