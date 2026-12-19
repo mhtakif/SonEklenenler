@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt33253070",
+      "type": "series",
+      "name": "M.I.A.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "description": "🆕 1. Sezon Tüm Bölümler (9 Bölüm) Türkçe Dublaj · 05.12.2026\n\nM.I.A.'da, uyuşturucu ticareti Etta Tiger Jonze için bir aile meselesidir. Ancak ailesi gözlerinin önünde katledildiğinde, Etta sorumlulardan öz ailesinin intikamını almak için yola koyulur. Aynı zamanda, kendi seçtiği ailesini de kurar ve güçsüz bir yetimden Güney Florida'nın en güçlü suç kraliçesine dönüşme yolculuğuna başlar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33253070_S01E09_full.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg"
+    },
+    {
       "id": "tt41743360",
       "type": "series",
       "name": "Dokuzdan Altıya",
@@ -420,20 +434,6 @@
       "description": "🆕 2. Sezon 12. Bölüm Türkçe Dublaj · 02.12.2026\n\nYıl 1986 ve İngiltere hızla gelişiyor. “Rivals” saç modellerinin abartılı, hırsların daha da abartılı olduğu acımasız televizyon dünyasına dalıyor. Anlaşmalar hem toplantı odalarında hem de yatak odalarında yapılıyor. Kimse kimin zirveye tırmanacağını bilemiyor. Jilly Cooper'ın çok satan Rutshire Chronicles romanının merakla beklenen bu uyarlamasında, herkes sadece kendini düşünürken, gerçek aşk filizlenebilecek mi?",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt21906238_S02E12.jpg",
       "background": "https://image.tmdb.org/t/p/original/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg"
-    },
-    {
-      "id": "tt33253070",
-      "type": "series",
-      "name": "M.I.A.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dram",
-        "Suç"
-      ],
-      "description": "🆕 1. Sezon 8. Bölüm Türkçe Dublaj · 28.11.2026\n\nM.I.A.'da, uyuşturucu ticareti Etta Tiger Jonze için bir aile meselesidir. Ancak ailesi gözlerinin önünde katledildiğinde, Etta sorumlulardan öz ailesinin intikamını almak için yola koyulur. Aynı zamanda, kendi seçtiği ailesini de kurar ve güçsüz bir yetimden Güney Florida'nın en güçlü suç kraliçesine dönüşme yolculuğuna başlar.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33253070_S01E08.jpg",
-      "background": "https://image.tmdb.org/t/p/original/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg"
     },
     {
       "id": "tt7631058",
