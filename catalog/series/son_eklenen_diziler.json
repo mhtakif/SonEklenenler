@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dram",
+        "Gizem"
+      ],
+      "description": "🆕 4. Sezon 5. Bölüm Türkçe Dublaj · 19.12.2026\n\nDizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11041332_S04E05.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
+    },
+    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -296,20 +310,6 @@
       "description": "🆕 2. Sezon 6. Bölüm Türkçe Dublaj · 14.12.2026\n\n2000'li yılların başında genç bir uyuşturucu satıcısının hapishaneden çıktıktan sonra City of God’ın yeniden tartışmalı hale gelmesiyle bölge sakinleri kendilerini uyuşturucu kaçakçıları, milisler ve kamu yetkilileri arasında sıkışmış olarak bulurlar. Bu döngüden kurtulmak ve zalimlerle yüzleşmek için toplumun birleşmesi gerekir.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27535062_S02E06.jpg",
       "background": "https://image.tmdb.org/t/p/original/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg"
-    },
-    {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dram",
-        "Gizem"
-      ],
-      "description": "🆕 4. Sezon 4. Bölüm Türkçe Dublaj · 14.12.2026\n\nDizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11041332_S04E04.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
     },
     {
       "id": "tt31614143",
