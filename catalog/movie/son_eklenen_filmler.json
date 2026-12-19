@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt28131433",
+      "type": "movie",
+      "name": "Akbaba Kahramanlar Efsanesi",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Aksiyon",
+        "Dram",
+        "Tarih"
+      ],
+      "description": "Çin’in dövüş sanatları kurgu ustası Louis Cha’nın aynı adlı romanından uyarlanan filmin yönetmeni efsanevi filmci Hark Tsui. Çin’in Güney Song Hanedanı döneminde (1127-1279) geçen film, dövüş sanatları ustası ve ulusal kahraman olan Guo Jing’in hikâyesini anlatırken Çin dövüş sanatlarının eşsiz cazibesini gözler önüne seriyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/tM91pIUxVxhF5Vj7aRwAyhSxo1K.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1DTIRhw4cpLJlHlrPPbKzq6amHc.jpg",
+      "runtime": "147 dk"
+    },
+    {
       "id": "tt31036941",
       "type": "movie",
       "name": "Jurassic World: Yeniden Doğuş",

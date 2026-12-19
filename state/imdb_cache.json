@@ -758,5 +758,9 @@
   "movie|jurassic world yeniden doğuş|2025": {
     "id": "tt31036941",
     "tmdb_id": 1234821
+  },
+  "movie|akbaba kahramanlar efsanesi|2025": {
+    "id": "tt28131433",
+    "tmdb_id": 1185528
   }
 }
