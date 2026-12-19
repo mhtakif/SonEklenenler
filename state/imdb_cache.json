@@ -770,5 +770,13 @@
   "series|beklenen mehdi|2026": {
     "id": "tt38907851",
     "tmdb_id": 346219
+  },
+  "series|frisco king|": {
+    "id": "tt37196475",
+    "tmdb_id": 296244
+  },
+  "series|frisco king|2026": {
+    "id": "tt37196475",
+    "tmdb_id": 296244
   }
 }
