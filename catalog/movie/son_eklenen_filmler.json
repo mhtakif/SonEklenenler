@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt31036941",
+      "type": "movie",
+      "name": "Jurassic World: Yeniden Doğuş",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Bilim-Kurgu",
+        "Macera",
+        "Aksiyon"
+      ],
+      "description": "Jurassic World: Hâkimiyet'te yaşanan olaylarından beş yıl sonrasında geçmektedir. Dünya'nın ekosistemi, dinozorlar için büyük ölçüde elverişsiz hale gelmiş ve hayatta kalanlar, bir zamanlar gelişip büyüdükleri tropikal bölgelere çekilmiştir. Zora Bennett adlı gizli operasyonlar uzmanının, insanlık için mucizevi yararlar sağlayacak bir ilacın geliştirilmesi amacıyla üç büyük dinozordan genetik materyal toplamak üzere bir ekibe liderlik ediyor. Görev sırasında ekibin yolu, bir adada mahsur kalan bir aileyle kesişir ve burada onlarca yıldır dünyadan gizlenen karanlık bir sırrı keşfederler.",
+      "poster": "https://image.tmdb.org/t/p/w500/4P5TT9IXEfhBqzcgmDonrvMgbMv.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zNriRTr0kWwyaXPzdg1EIxf0BWk.jpg",
+      "runtime": "134 dk"
+    },
+    {
       "id": "tt51547785",
       "type": "movie",
       "name": "İnançlılar",
