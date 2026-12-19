@@ -778,5 +778,13 @@
   "series|frisco king|2026": {
     "id": "tt37196475",
     "tmdb_id": 296244
+  },
+  "movie|the social reckoning|2026": {
+    "id": "tt37510326",
+    "tmdb_id": 1281331
+  },
+  "movie|sosyal hesaplaşma|2026": {
+    "id": "tt37510326",
+    "tmdb_id": 1281331
   }
 }

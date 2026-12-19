@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt37510326",
+      "type": "movie",
+      "name": "Sosyal Hesaplaşma",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dram",
+        "Gerilim"
+      ],
+      "description": "Facebook'ta çalışan genç bir mühendis olan Frances Haugen, Wall Street Journal muhabiri Jeff Horwitz'in yardımını alarak sosyal ağın en iyi korunan sırlarını ifşa edecek tehlikeli bir yolculuğa çıkar. (Türkiye gösterimi 9 Ekim 2026 olarak planlanan filmin gösteriminin 10 Eylül 2026 tarihinde iptal edildiği duyurulmuştur.)",
+      "poster": "https://image.tmdb.org/t/p/w500/3Kgw9b8EIexIw11qKiA9XhpfFMa.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+      "runtime": "113 dk"
+    },
+    {
       "id": "tt28131433",
       "type": "movie",
       "name": "Akbaba Kahramanlar Efsanesi",
