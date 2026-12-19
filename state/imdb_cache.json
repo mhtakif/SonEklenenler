@@ -762,5 +762,13 @@
   "movie|akbaba kahramanlar efsanesi|2025": {
     "id": "tt28131433",
     "tmdb_id": 1185528
+  },
+  "series|beklenen mehdi|": {
+    "id": "tt38907851",
+    "tmdb_id": 346219
+  },
+  "series|beklenen mehdi|2026": {
+    "id": "tt38907851",
+    "tmdb_id": 346219
   }
 }

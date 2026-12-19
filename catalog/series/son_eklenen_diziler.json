@@ -1,6 +1,49 @@
 {
   "metas": [
     {
+      "id": "tt35685457",
+      "type": "series",
+      "name": "Tantara",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dram",
+        "Savaş & Politik"
+      ],
+      "description": "🆕 1. Sezon 15. Bölüm Türkçe Dublaj · 19.12.2026\n\nMütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt35685457_S01E15.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg"
+    },
+    {
+      "id": "tt38907851",
+      "type": "series",
+      "name": "Beklenen Mehdi",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Gizem",
+        "Aksiyon & Macera"
+      ],
+      "description": "🆕 1. Sezon Tüm Bölümler (10 Bölüm) Türkçe Dublaj · 19.12.2026\n\nMehdilik iddiasıyla ortaya çıkan bir kişi dünyayı etkisi altına alırken, şüpheci bir istihbarat görevlisi bu hareketin arkasındaki gizli yapılanmanın izini sürer.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt38907851_S01E10_full.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qr1xZaI9yMwZSWDAD9ltNxooCBE.jpg"
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 4. Sezon 10. Bölüm Türkçe Dublaj · 19.12.2026\n\n25 yıl hapis cezasının ardından cezaevinden yeni çıkan, \"General\" olarak bilinen eski New York mafya babası Dwight Manfredi, bağlı olduğu suç lordu tarafından törensiz bir şekilde kovulur. Oklahoma, Tulsa'ya sürgüne gönderilen Dwight, renkli karakterlerle kendi takımını kurmaya karar verir.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt16358384_S04E10.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg"
+    },
+    {
       "id": "tt33253070",
       "type": "series",
       "name": "M.I.A.",
@@ -211,21 +254,6 @@
       "background": "https://image.tmdb.org/t/p/original/37NYkXhZBGgRHCCXLbIQXoJZUYS.jpg"
     },
     {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "releaseInfo": "2022",
-      "imdbRating": "8.3",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Komedi"
-      ],
-      "description": "🆕 4. Sezon 9. Bölüm Türkçe Dublaj · 14.12.2026\n\n25 yıl hapis cezasının ardından cezaevinden yeni çıkan, \"General\" olarak bilinen eski New York mafya babası Dwight Manfredi, bağlı olduğu suç lordu tarafından törensiz bir şekilde kovulur. Oklahoma, Tulsa'ya sürgüne gönderilen Dwight, renkli karakterlerle kendi takımını kurmaya karar verir.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt16358384_S04E09.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg"
-    },
-    {
       "id": "tt27535062",
       "type": "series",
       "name": "City of God: Savaş Devam Ediyor",
@@ -267,20 +295,6 @@
       "description": "🆕 2. Sezon 7. Bölüm Türkçe Dublaj · 13.12.2026\n\nDexter Morgan komadan uyandığında oğlu Harrison'ın iz bırakmadan kaybolduğunu görür. Oğluna yaşattıklarının ağırlığını anlayan Dexter, onu bulmaya ve her şeyi düzeltmeye kararlı bir şekilde New York'a gider. Ancak bunu sağlamak hiç de kolay olmayacaktır. Miami Metro'dan Angel Batista sorularıyla çıkageldiğinde Dexter, geçmişinin hızla peşine düştüğünü fark eder. Baba ve oğul, hiç uyumayan bu şehirde kendi karanlıklarında yol alırken kendilerini hiç beklemedikleri kadar derin bir çıkmazın içinde bulurlar ve bu durumdan kurtulmanın tek yolu birlikte hareket etmektir.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33043892_S02E07.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg"
-    },
-    {
-      "id": "tt35685457",
-      "type": "series",
-      "name": "Tantara",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Dram",
-        "Savaş & Politik"
-      ],
-      "description": "🆕 1. Sezon 8. Bölüm Türkçe Dublaj · 11.12.2026\n\nMütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt35685457_S01E08.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg"
     },
     {
       "id": "tt31614143",
