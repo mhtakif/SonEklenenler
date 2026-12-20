@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt41939482",
+      "type": "series",
+      "name": "Kutsal Mücevher",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Dram",
+        "Aksiyon & Macera"
+      ],
+      "description": "🆕 1. Sezon 4. Bölüm Türkçe Dublaj · 13.12.2026\n\n1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41939482_S01E04.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg"
+    },
+    {
       "id": "tt11041332",
       "type": "series",
       "name": "Yellowjackets",
@@ -381,20 +395,6 @@
       "description": "🆕 1. Sezon Tüm Bölümler (8 Bölüm) Türkçe Dublaj\n\nParasızlıktan ve ailesinin borçlarından bunalan Gabriel, internet dolandırıcılığıyla lüks bir hayat süren tokatçı arkadaşlarına katılmanın cazibesine kapılır.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt52075430_S01E08_full.jpg",
       "background": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
-    },
-    {
-      "id": "tt41939482",
-      "type": "series",
-      "name": "Kutsal Mücevher",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Dram",
-        "Aksiyon & Macera"
-      ],
-      "description": "🆕 1. Sezon 2. Bölüm Türkçe Dublaj · 05.12.2026\n\n1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41939482_S01E02.jpg",
-      "background": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg"
     },
     {
       "id": "tt36849871",
