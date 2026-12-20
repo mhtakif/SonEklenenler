@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt2321555",
+      "type": "movie",
+      "name": "Şapkalı Kedi",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animasyon",
+        "Fantastik",
+        "Macera",
+        "Aile",
+        "Komedi"
+      ],
+      "description": "Yeni taşındıkları kasabada Gabby ve Sebastian adlı iki kardeşi neşelendirmekle görevlendirilen Şapkalı Kedi, işlerin kontrolden çıkmasının ardından sihirli şapkasını kaybetme riskiyle karşı karşıya kalıyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/x2AHMuT66NRSwv1Vr7PKyZNLC51.jpg",
+      "background": "https://image.tmdb.org/t/p/original/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "runtime": "108 dk"
+    },
+    {
       "id": "tt37510326",
       "type": "movie",
       "name": "Sosyal Hesaplaşma",

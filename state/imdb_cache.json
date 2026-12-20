@@ -786,5 +786,13 @@
   "movie|sosyal hesaplaşma|2026": {
     "id": "tt37510326",
     "tmdb_id": 1281331
+  },
+  "movie|the cat in the hat|2026": {
+    "id": "tt2321555",
+    "tmdb_id": 1117898
+  },
+  "movie|şapkalı kedi|2026": {
+    "id": "tt2321555",
+    "tmdb_id": 1117898
   }
 }
