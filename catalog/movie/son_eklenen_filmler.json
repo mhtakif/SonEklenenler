@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt26743210",
+      "type": "movie",
+      "name": "Ejderhanı Nasıl Eğitirsin",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Fantastik",
+        "Aile",
+        "Aksiyon",
+        "Macera"
+      ],
+      "description": "Vikingler ve ejderhaların nesiller boyu amansız düşmanlar olduğu Berk adasında Hıçkıdık farklı bir duruş sergiliyor. Vast Şefi Stoick’in yaratıcı ama göz ardı edilen oğlu Hıçkıdık, korkulan bir Gecenin Öfkesi ejderhası olan Dişsiz ile arkadaş olduğunda yüzyıllardır süregelen geleneklere meydan okur. Aralarındaki alışılmadık bağ, ejderhaların gerçek doğasını ortaya çıkararak Viking toplumunun temellerine karşı gelir. Azimli ve hırslı Astrid ve köyün tuhaf demircisi Gobber ile birlikte Hıçkıdık, korku ve yanlış anlamalarla dolu bir dünyayla yüzleşir. Hem Vikingleri hem de ejderhaları tehlikeye atan kadim bir tehdit ortaya çıkarken, Hıçkıdık’ın Dişsiz ile olan dostluğu yeni bir gelecek kurmanın anahtarı haline gelir. Birlikte, dünyalarının sınırlarının ötesine uçarak ve bir kahraman ve lider olmanın ne anlama geldiğini yeniden tanımlayarak barışa giden hassas yolda ilerlemeleri gerekir.",
+      "poster": "https://image.tmdb.org/t/p/w500/7boG6uqhMHNuAyYIiLCUgxFzZGJ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
+      "runtime": "125 dk"
+    },
+    {
       "id": "tt51227859",
       "type": "movie",
       "name": "Untold: One Giant Upset",
