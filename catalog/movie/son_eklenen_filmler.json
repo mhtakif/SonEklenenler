@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt51227859",
+      "type": "movie",
+      "name": "Untold: One Giant Upset",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Belgesel"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ZjygaxMqgOoev3Y17QDvHbxqAW.jpg",
+      "runtime": "92 dk"
+    },
+    {
+      "id": "tt36631507",
+      "type": "movie",
+      "name": "Ceza",
+      "releaseInfo": "2025",
+      "imdbRating": "5.4",
+      "genres": [
+        "Dram"
+      ],
+      "description": "Mahnaz, 40 yaşında, dul bir hemşiredir. Okuldan uzaklaştırılan asi oğlu Aliyar'la baş etmeye çalışmaktadır. Yeni erkek arkadaşı Hamid'le yapılan nişan töreni sırasında aile içindeki gerilim doruğa ulaşır ve trajik bir kaza yaşanır. Bu olayın ardından Mahnaz, ihanet ve kayıpla yüzleşmek zorunda kalacak ve adalet arayışına çıkacaktır.",
+      "poster": "https://image.tmdb.org/t/p/w500/8PlBZSSmqMWaRKkwuGhMfzxVRMq.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pSvZcHQtgwCmyUrR265AHbmi5x9.jpg",
+      "runtime": "131 dk"
+    },
+    {
       "id": "tt2321555",
       "type": "movie",
       "name": "Şapkalı Kedi",

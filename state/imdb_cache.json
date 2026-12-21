@@ -794,5 +794,21 @@
   "movie|şapkalı kedi|2026": {
     "id": "tt2321555",
     "tmdb_id": 1117898
+  },
+  "movie|untold one giant upset|2026": {
+    "id": "tt51227859",
+    "tmdb_id": 1827575
+  },
+  "movie|perde arkası büyük hezimet|2026": {
+    "id": "tt51227859",
+    "tmdb_id": 1827575
+  },
+  "movie|zan va bache|2025": {
+    "id": "tt36631507",
+    "tmdb_id": 1430386
+  },
+  "movie|ceza|2025": {
+    "id": "tt36631507",
+    "tmdb_id": 1430386
   }
 }
