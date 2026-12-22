@@ -814,5 +814,13 @@
   "movie|ejderhanı nasıl eğitirsin|2025": {
     "id": "tt26743210",
     "tmdb_id": 1087192
+  },
+  "series|doc|": {
+    "id": "tt36992503",
+    "tmdb_id": 314006
+  },
+  "series|doc|2026": {
+    "id": "tt36992503",
+    "tmdb_id": 314006
   }
 }

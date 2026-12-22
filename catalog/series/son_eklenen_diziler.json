@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Komedi",
+        "Gizem",
+        "Suç"
+      ],
+      "description": "🆕 6. Sezon 5. Bölüm Türkçe Dublaj · 22.12.2026\n\nAynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11691774_S06E05.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
+    },
+    {
+      "id": "tt36992503",
+      "type": "series",
+      "name": "DOC",
+      "releaseInfo": "2026",
+      "imdbRating": "9.3",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 3. Sezon 8. Bölüm Türkçe Dublaj · 22.12.2026\n\nBir saldırı sonucu on iki yıllık hafızası silinen dahi bir doktor, geçmişini yeniden inşa etmek, karmaşık aşk ilişkileriyle yüzleşmek ve yeni bir ilaçla ilgili yaklaşan bir skandalı atlatmak zorundadır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt36992503_S03E08.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iY96OP57eKDmsIRkUWwQnPZxLUu.jpg"
+    },
+    {
       "id": "tt4406178",
       "type": "series",
       "name": "The Gilded Age",
@@ -282,21 +310,6 @@
       "description": "🆕 2. Sezon 8. Bölüm Türkçe Dublaj · 16.12.2026\n\nPryce Cahill, golfte büyük bir başarıya ulaşmak üzereyken sahada yaşadığı çöküş, kariyerini rayından çıkarmıştır. Şimdi ayakta kalmak için mücadele etmektedir ve muazzam yeteneğe sahip genç golfçü Santi'ye akıl hocalığı yaparak hem ona hem de kendine yeni bir şans vermeye çalışır.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt31710249_S02E08.jpg",
       "background": "https://image.tmdb.org/t/p/original/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg"
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "releaseInfo": "2021",
-      "imdbRating": "8.4",
-      "genres": [
-        "Komedi",
-        "Gizem",
-        "Suç"
-      ],
-      "description": "🆕 6. Sezon 4. Bölüm Türkçe Dublaj · 15.12.2026\n\nAynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11691774_S06E04.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
     },
     {
       "id": "tt8749198",
