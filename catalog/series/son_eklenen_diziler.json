@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt21299334",
+      "type": "series",
+      "name": "The Old Dog, New Tricks?",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 8. Sezon 18. Bölüm Türkçe Dublaj · 23.12.2026\n\nAni bir şekilde futbolu bırakmak zorunda kalınca yıkılan profesyonel bir futbolcu, bir spor menajerliği şirketinde çalışmaya başlayarak yeni bir kariyere adım atar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt21299334_S08E18.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mobGHp1ikUI6058IZXln5m2igNB.jpg"
+    },
+    {
+      "id": "tt32360916",
+      "type": "series",
+      "name": "Breslau Cinayetleri",
+      "releaseInfo": "2025",
+      "imdbRating": "6.3",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "description": "🆕 1. Sezon Tüm Bölümler (8 Bölüm) Türkçe Dublaj · 23.12.2026",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt32360916_S01E08_full.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qLaT21ydPfLaogaOMOF7Y1P9zhY.jpg"
+    },
+    {
       "id": "tt27792190",
       "type": "series",
       "name": "Maxton Hall - Aramızdaki Dünya",

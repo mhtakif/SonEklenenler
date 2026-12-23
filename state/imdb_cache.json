@@ -854,5 +854,21 @@
   "movie|intikam planı|2026": {
     "id": "tt39384188",
     "tmdb_id": 1620334
+  },
+  "series|the rookie|": {
+    "id": "tt21299334",
+    "tmdb_id": 203935
+  },
+  "series|the rookie|2022": {
+    "id": "tt21299334",
+    "tmdb_id": 203935
+  },
+  "series|breslau cinayetleri|": {
+    "id": "tt32360916",
+    "tmdb_id": 254356
+  },
+  "series|breslau cinayetleri|2025": {
+    "id": "tt32360916",
+    "tmdb_id": 254356
   }
 }
