@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt21991654",
+      "type": "movie",
+      "name": "Şeytana Sempati",
+      "releaseInfo": "2023",
+      "imdbRating": "5.9",
+      "genres": [
+        "Aksiyon",
+        "Korku",
+        "Gerilim",
+        "Suç"
+      ],
+      "description": "Gizemli bir yolcuyu silah zoruyla sürmeye zorlanan bir adam, kendisini yüksek bahisli bir kedi fare oyununun içinde bulur ve her şeyin göründüğü gibi olmadığını anlar.",
+      "poster": "https://image.tmdb.org/t/p/w500/afGdVMa80LMs6ibLP22CwM5uI4e.jpg",
+      "background": "https://image.tmdb.org/t/p/original/g2EUWSPVSLyzIkrKdxuHSF2wGWh.jpg",
+      "runtime": "90 dk"
+    },
+    {
       "id": "tt23049322",
       "type": "movie",
       "name": "Largo Winch : Le Prix de l'argent",

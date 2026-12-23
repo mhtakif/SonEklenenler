@@ -870,5 +870,21 @@
   "series|breslau cinayetleri|2025": {
     "id": "tt32360916",
     "tmdb_id": 254356
+  },
+  "movie|sympathy for the devil|2023": {
+    "id": "tt21991654",
+    "tmdb_id": 1030987
+  },
+  "movie|şeytana sempati|2023": {
+    "id": "tt21991654",
+    "tmdb_id": 1030987
+  },
+  "movie|the price of money a largo winch adventure|2024": {
+    "id": "tt23049322",
+    "tmdb_id": 1000075
+  },
+  "movie|tehlikeli miras 3|2024": {
+    "id": "tt23049322",
+    "tmdb_id": 1000075
   }
 }
