@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "CLIFF BOOTH'UN BAŞINA GELEN DİĞER TALİHSİZLİKLER",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Gerilim",
+        "Komedi",
+        "Dram"
+      ],
+      "description": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında 'sorun çözücü' olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "runtime": "141 dk"
+    },
+    {
       "id": "tt26743210",
       "type": "movie",
       "name": "Ejderhanı Nasıl Eğitirsin",

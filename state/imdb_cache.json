@@ -822,5 +822,13 @@
   "series|doc|2026": {
     "id": "tt36992503",
     "tmdb_id": 314006
+  },
+  "movie|the further mıs adventures of clıff booth|2026": {
+    "id": "tt36408401",
+    "tmdb_id": 1457866
+  },
+  "movie|clıff booth un başına gelen diğer talihsizlikler|2026": {
+    "id": "tt36408401",
+    "tmdb_id": 1457866
   }
 }
