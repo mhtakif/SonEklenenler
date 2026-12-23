@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt23049322",
+      "type": "movie",
+      "name": "Largo Winch : Le Prix de l'argent",
+      "releaseInfo": "2024",
+      "imdbRating": "5.8",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Gerilim"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/9ccXmqC2J8sglLCATVsphxGbwZr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/gqlsgPgxXgWTJsta183hkg3szjW.jpg",
+      "runtime": "100 dk"
+    },
+    {
       "id": "tt39384188",
       "type": "movie",
       "name": "Zemsta",
