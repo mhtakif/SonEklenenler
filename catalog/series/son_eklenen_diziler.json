@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall - Aramızdaki Dünya",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 3. Sezon 6. Bölüm Türkçe Dublaj · 23.12.2026\n\nRuby istemeden de olsa Maxton Hall özel okulunda sansasyonel bir sırra şahit olur. Kibirli milyoner vâris James Beaufort bu talihsizlik sonucunda, burslu okuyan zeki öğrenciyle yüz yüze gelmek zorunda kalır. Ruby'yi susturmak ister. Ateşli tartışmalarından şaşırtıcı bir kıvılcım doğar...",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27792190_S03E06.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg"
+    },
+    {
       "id": "tt31710249",
       "type": "series",
       "name": "Oyuna Devam",
@@ -297,19 +310,6 @@
       "description": "🆕 1. Sezon 11. Bölüm Türkçe Dublaj · 17.12.2026\n\nHelin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt48685065_S01E11.jpg",
       "background": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg"
-    },
-    {
-      "id": "tt27792190",
-      "type": "series",
-      "name": "Maxton Hall - Aramızdaki Dünya",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dram"
-      ],
-      "description": "🆕 3. Sezon 4. Bölüm Türkçe Dublaj · 16.12.2026\n\nRuby istemeden de olsa Maxton Hall özel okulunda sansasyonel bir sırra şahit olur. Kibirli milyoner vâris James Beaufort bu talihsizlik sonucunda, burslu okuyan zeki öğrenciyle yüz yüze gelmek zorunda kalır. Ruby'yi susturmak ister. Ateşli tartışmalarından şaşırtıcı bir kıvılcım doğar...",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27792190_S03E04.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg"
     },
     {
       "id": "tt8749198",
