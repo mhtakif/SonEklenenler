@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt39384188",
+      "type": "movie",
+      "name": "Zemsta",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Komedi",
+        "Gerilim"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/7RnXB04o8NfDJZ2ShyWuncGIpvQ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nTYNC5KMMr1hGjzox9Ihc7zAgQ2.jpg"
+    },
+    {
       "id": "tt36408401",
       "type": "movie",
       "name": "CLIFF BOOTH'UN BAŞINA GELEN DİĞER TALİHSİZLİKLER",
