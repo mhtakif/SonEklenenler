@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt41743360",
+      "type": "series",
+      "name": "Dokuzdan Altıya",
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 1. Sezon 9. Bölüm Türkçe Dublaj · 24.12.2026\n\nYanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41743360_S01E09.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+    },
+    {
+      "id": "tt8014982",
+      "type": "series",
+      "name": "The Body",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Gizem",
+        "Dram"
+      ],
+      "description": "🆕 1. Sezon Tüm Bölümler (8 Bölüm) Türkçe Dublaj\n\nCadılar Bayramı gecesinde bir kabul töreni kâbusa dönünce, kızlardan oluşan bir dans grubu manevi suçluluk duygusunun, şeytani arzuların ve tekinsiz hayallerin içine sürüklenir.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt8014982_S01E08_full.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg"
+    },
+    {
       "id": "tt21299334",
       "type": "series",
       "name": "The Old Dog, New Tricks?",
@@ -209,20 +237,6 @@
       "description": "🆕 1. Sezon Tüm Bölümler (9 Bölüm) Türkçe Dublaj · 05.12.2026\n\nM.I.A.'da, uyuşturucu ticareti Etta Tiger Jonze için bir aile meselesidir. Ancak ailesi gözlerinin önünde katledildiğinde, Etta sorumlulardan öz ailesinin intikamını almak için yola koyulur. Aynı zamanda, kendi seçtiği ailesini de kurar ve güçsüz bir yetimden Güney Florida'nın en güçlü suç kraliçesine dönüşme yolculuğuna başlar.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33253070_S01E09_full.jpg",
       "background": "https://image.tmdb.org/t/p/original/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg"
-    },
-    {
-      "id": "tt41743360",
-      "type": "series",
-      "name": "Dokuzdan Altıya",
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "description": "🆕 1. Sezon 8. Bölüm Türkçe Dublaj · 18.12.2026\n\nYanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41743360_S01E08.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
     },
     {
       "id": "tt30796986",
