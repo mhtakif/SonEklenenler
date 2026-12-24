@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt27706593",
+      "type": "movie",
+      "name": "The Rivals of Amziah King",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+      "runtime": "131 dk"
+    },
+    {
       "id": "tt32267691",
       "type": "movie",
       "name": "Hayatımın Şarkısı",
