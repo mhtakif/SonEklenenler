@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt41743360",
+      "type": "series",
+      "name": "Dokuzdan Altıya",
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 1. Sezon 10. Bölüm Türkçe Dublaj · 24.12.2026\n\nYanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41743360_S01E10.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+    },
+    {
       "id": "tt27497448",
       "type": "series",
       "name": "A Knight of the Seven Kingdoms",
@@ -14,20 +28,6 @@
       "description": "🆕 1. Sezon 6. Bölüm Türkçe Dublaj · 24.12.2026\n\nWesteros dünyasından, beklenmedik ikili şövalye Sör Duncan ve onun yaveri Egg'in maceralarına odaklanan olasılık dışı bir hikâye.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt27497448_S01E06.jpg",
       "background": "https://image.tmdb.org/t/p/original/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg"
-    },
-    {
-      "id": "tt41743360",
-      "type": "series",
-      "name": "Dokuzdan Altıya",
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "description": "🆕 1. Sezon 9. Bölüm Türkçe Dublaj · 24.12.2026\n\nYanan araba için haksızca suçlanan Chronic Motors Müdürü Kang Yi-ji kıdem tenzili alacaktır. Entrikalar arasında aşkı ve mutluluğu bulabilecek midir?",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41743360_S01E09.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
     },
     {
       "id": "tt8014982",
