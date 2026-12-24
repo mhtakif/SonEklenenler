@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt32267691",
+      "type": "movie",
+      "name": "Hayatımın Şarkısı",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedi",
+        "Müzik",
+        "Dram"
+      ],
+      "description": "Eskiden en parlak dönemini yaşayan düğün şarkıcısı Rick, bir konser sırasında gözden düşmüş bir erkek grubu yıldızı olan Danny ile tanışır ve ikili müzik ve gece geç saatlerdeki doğaçlama müzik seansları sayesinde yakınlaşır. Ancak Danny, Rick'in şarkılarından birini kariyerini yeniden canlandıran bir hit haline getirdiğinde, Rick hak ettiğine inandığı tanınırlığı geri kazanmak için yola koyulur. Bu, değer verdiği her şeyi riske atmak anlamına gelse bile.",
+      "poster": "https://image.tmdb.org/t/p/w500/7RvnWaE0XMgKLP4qht11vkEMPTN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/euUEDjof7fVX2t3nYFvLLN9ADK2.jpg",
+      "runtime": "98 dk"
+    },
+    {
+      "id": "tt33342314",
+      "type": "movie",
+      "name": "Ayşe",
+      "releaseInfo": "2024",
+      "imdbRating": "6.0",
+      "genres": [
+        "Dram"
+      ],
+      "description": "Ayşe (47), Down sendromlu kardeşi Ridvan (38) ile birlikte, sürekli büyüyen ve çehresi değişen İstanbul’un dış mahallelerinde yaşamaktadır. Babaları uzun zamandır hastanede ölümünü beklemektedir. Çalıştığı benzin istasyonuna uğrayan bir uluslararası kamyon şoföründen evlenme teklifi aldığında, Ayşe kaderiyle hayalleri arasında bir seçim yapmak zorunda kalır.",
+      "poster": "https://image.tmdb.org/t/p/w500/rQQK9mYJHOmeHoNV2AdlW5YSbRd.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v5x8XBlMuIvmdcw9RCAvQcK8qNG.jpg",
+      "runtime": "75 dk"
+    },
+    {
       "id": "tt21991654",
       "type": "movie",
       "name": "Şeytana Sempati",

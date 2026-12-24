@@ -890,5 +890,17 @@
   "series|the body|2026": {
     "id": "tt8014982",
     "tmdb_id": 291507
+  },
+  "movie|power ballad|2026": {
+    "id": "tt32267691",
+    "tmdb_id": 1284016
+  },
+  "movie|hayatımın şarkısı|2026": {
+    "id": "tt32267691",
+    "tmdb_id": 1284016
+  },
+  "movie|ayşe|2024": {
+    "id": "tt33342314",
+    "tmdb_id": 1368338
   }
 }
