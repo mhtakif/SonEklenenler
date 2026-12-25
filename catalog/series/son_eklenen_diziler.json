@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt48685065",
+      "type": "series",
+      "name": "Çiçekçi Kız",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "🆕 1. Sezon 13. Bölüm Türkçe Dublaj · 25.12.2026\n\nHelin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt48685065_S01E13.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg"
+    },
+    {
       "id": "tt41743360",
       "type": "series",
       "name": "Dokuzdan Altıya",
@@ -352,20 +366,6 @@
       "description": "🆕 9. Sezon 7. Bölüm Türkçe Dublaj · 17.12.2026\n\nFBI'ın uluslararası departmanındaki seçkin ajanlarının, dünyanın dört bir yanındaki Amerikalıları korumak için yaptıkları nefes kesici operasyonları konu alıyor.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt14449470_S09E07.jpg",
       "background": "https://image.tmdb.org/t/p/original/8JtKCIBzf3AYbsxBFSL74NoGH2u.jpg"
-    },
-    {
-      "id": "tt48685065",
-      "type": "series",
-      "name": "Çiçekçi Kız",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "description": "🆕 1. Sezon 11. Bölüm Türkçe Dublaj · 17.12.2026\n\nHelin Kandemir'in Nilüfer'i, Hakan Çelebi'nin ise Faruk'u canlandırdığı «Çiçekçi Kız» dizisi, hayallerini gerçekleştirmek için bir çiçekçi dükkanı açan Nilüfer ile gizli bir görev yürüten polis memuru Faruk'un hikayesini anlatıyor. Yollarının kesişmesi, bir dizi beklenmedik olaya yol açar. Bir dükkanda iki zıt karakteri bir araya getiren dizi, romantik komediyi suç ve detektif unsurlarıyla harmanlıyor.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt48685065_S01E11.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg"
     },
     {
       "id": "tt8749198",
