@@ -918,5 +918,9 @@
   "movie|deep water|2026": {
     "id": "tt2180339",
     "tmdb_id": 619979
+  },
+  "movie|derin kabus|2026": {
+    "id": "tt29516222",
+    "tmdb_id": 1127384
   }
 }

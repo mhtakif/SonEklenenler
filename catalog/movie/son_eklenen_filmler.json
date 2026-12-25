@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt29516222",
+      "type": "movie",
+      "name": "Derin Kabus",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Korku",
+        "Gerilim",
+        "Macera"
+      ],
+      "description": "Los Angeles’tan Şanghay’a giden bir uçak, Pasifik Okyanusu’nda korkunç bir acil iniş yapmak zorunda kalır. Hayatta kalan yolcular, mercan resifine saplanan enkazın etrafını saran ölümcül köpekbalıklarıyla karşı karşıya kalır ve okyanusun ortasında hayatta kalmak için büyük bir mücadele başlar.",
+      "poster": "https://image.tmdb.org/t/p/w500/lbvFuzlgheQmX9aZaVIOwe6SFbt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/szKv713FcUXx6hcfdY369vtkmzr.jpg",
+      "runtime": "107 dk"
+    },
+    {
       "id": "tt2180339",
       "type": "movie",
       "name": "Derin Sular",
