@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt33311244",
+      "type": "movie",
+      "name": "Bizim Hatamız",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Romantik",
+        "Dram"
+      ],
+      "description": "Uzun zaman önce ayrılan Noah ile Nick, Jenna ile Lion'ın düğününde tekrar bir araya gelir. Nick'in Noah'yı affedememesini bir türlü aşamazlar. Büyükbabasının şirketlerinin vârisi olan Nick ve meslek hayatına yeni başlayan Noah, hâlâ sönmemiş bir ateşi harlamaktan imtina ederler. Yolları tekrar kesiştiğine göre, acaba aşk aradaki buzları eritebilecek midir?",
+      "poster": "https://image.tmdb.org/t/p/w500/6kmi6vmp6iOn4KzI7WfnVtAeJhU.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7QirCB1o80NEFpQGlQRZerZbQEp.jpg",
+      "runtime": "110 dk"
+    },
+    {
+      "id": "tt38958590",
+      "type": "movie",
+      "name": "크로스 2",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Aksiyon",
+        "Komedi"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+      "runtime": "113 dk"
+    },
+    {
       "id": "tt29516222",
       "type": "movie",
       "name": "Derin Kabus",

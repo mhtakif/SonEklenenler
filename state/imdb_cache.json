@@ -926,5 +926,21 @@
   "movie|the rivals of amziah king|2025": {
     "id": "tt27706593",
     "tmdb_id": 1124142
+  },
+  "movie|our fault|2025": {
+    "id": "tt33311244",
+    "tmdb_id": 1156594
+  },
+  "movie|culpa nuestra|2025": {
+    "id": "tt33311244",
+    "tmdb_id": 1156594
+  },
+  "movie|mission cross 2|2026": {
+    "id": "tt38958590",
+    "tmdb_id": 1579433
+  },
+  "movie|ev ajanı 2|2026": {
+    "id": "tt38958590",
+    "tmdb_id": 1579433
   }
 }

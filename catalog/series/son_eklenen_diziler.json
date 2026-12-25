@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt35685457",
+      "type": "series",
+      "name": "Tantara",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dram",
+        "Savaş & Politik"
+      ],
+      "description": "🆕 1. Sezon 22. Bölüm Türkçe Dublaj · 25.12.2026\n\nMütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt35685457_S01E22.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg"
+    },
+    {
       "id": "tt32375763",
       "type": "series",
       "name": "12 12 12",
@@ -239,20 +253,6 @@
       "description": "🆕 1. Sezon 2. Bölüm Türkçe Dublaj · 19.12.2026\n\nEski mahkum Russell Lee Washington Jr., hapishanede Dwight ile arkadaş olur. Mafya tarafından Tulsa'da onu öldürmek için gönderilen Washington, bunun yerine Teksas'ın Frisco şehrinde kendi suç imparatorluğunu kurmaya karar verir.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt37196475_S01E02.jpg",
       "background": "https://image.tmdb.org/t/p/original/6MG430e13pF7hGfI2ke0Luw4sP4.jpg"
-    },
-    {
-      "id": "tt35685457",
-      "type": "series",
-      "name": "Tantara",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Dram",
-        "Savaş & Politik"
-      ],
-      "description": "🆕 1. Sezon 15. Bölüm Türkçe Dublaj · 19.12.2026\n\nMütevazı hayatlara sahip iki arkadaş, 1970'lerde Kore'nin ışıltılı gösteri dünyasında şanslarını deneyerek azimlerini zafere dönüştürmek için mücadele eder.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt35685457_S01E15.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg"
     },
     {
       "id": "tt38907851",
