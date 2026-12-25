@@ -942,5 +942,9 @@
   "movie|ev ajanı 2|2026": {
     "id": "tt38958590",
     "tmdb_id": 1579433
+  },
+  "movie|hayatımız roman|2024": {
+    "id": "tt29439922",
+    "tmdb_id": 1246520
   }
 }
