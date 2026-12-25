@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt36732944",
+      "type": "series",
+      "name": "We Are All Trying Here",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dram"
+      ],
+      "description": "🆕 1. Sezon 8. Bölüm Türkçe Dublaj · 25.12.2026\n\nİlk filmini çekmek için 20 yıl uğraşan bir yönetmen adayı en sonunda dibe vurur. Ancak bunalmış bir yapımcıyla tanışınca, onun da desteğiyle öz değerini yeniden keşfedecektir.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt36732944_S01E08.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4ZXZi107TbfBJFGT4cnqbavQIoc.jpg"
+    },
+    {
+      "id": "tt13918446",
+      "type": "series",
+      "name": "Harry Potter ve Felsefe Taşı",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Bilim Kurgu & Fantazi",
+        "Aksiyon & Macera"
+      ],
+      "description": "🆕 1. Sezon 2. Bölüm Türkçe Dublaj\n\nHarry Potter özel biri değil, en azından teyzesi Petunia hep böyle söyler. On birinci doğum gününde Hogwarts Cadılık ve Büyücülük Okulu'na kabul mektubu alan Harry için gizli, eğlenceli, dostane ve sihir dolu bir dünyanın kapıları aralanır. Ancak bu yeni macera büyük bir risk de beraberinde getirir çünkü Harry geçmişinden gelen tehlikeli bir düşmanla yüzleşmek zorunda kalır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt13918446_S01E02.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg"
+    },
+    {
       "id": "tt35685457",
       "type": "series",
       "name": "Tantara",

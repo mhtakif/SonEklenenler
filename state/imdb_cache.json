@@ -946,5 +946,17 @@
   "movie|hayatımız roman|2024": {
     "id": "tt29439922",
     "tmdb_id": 1246520
+  },
+  "series|we are all trying here|": {
+    "id": "tt36732944",
+    "tmdb_id": 289424
+  },
+  "series|we are all trying here|2026": {
+    "id": "tt36732944",
+    "tmdb_id": 289424
+  },
+  "series|harry potter|2026": {
+    "id": "tt13918446",
+    "tmdb_id": 224377
   }
 }
