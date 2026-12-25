@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Aksiyon & Macera",
+        "Suç",
+        "Dram"
+      ],
+      "description": "🆕 1. Sezon 8. Bölüm Türkçe Dublaj · 25.12.2026\n\nBir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt32375763_S01E08.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg"
+    },
+    {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "description": "🆕 1. Sezon 10. Bölüm Türkçe Dublaj · 25.12.2026\n\nNam salmış seri katil Jurek Walter'ın kurbanlarından biri beklenmedik şekilde sağ bulununca, dedektif Jonah Lynn hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer cevaplar almak için gizlice katilin yanına sızar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt26598805_S01E10.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg"
+    },
+    {
       "id": "tt48685065",
       "type": "series",
       "name": "Çiçekçi Kız",
@@ -280,36 +310,6 @@
       "description": "🆕 3. Sezon 6. Bölüm Türkçe Dublaj · 18.12.2026\n\n1991'de, NCIS olaylarından yıllar önce, Leroy Jethro Gibbs, yeni atanmış bir özel ajan olarak NCIS'in yeni kurulan Camp Pendleton ofisinde kariyerine başlar ve burada NCIS efsanesi Mike Franks'in liderliğindeki azimli, düzensiz bir ekipte yerini sağlamlaştırır.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt30796986_S03E06.jpg",
       "background": "https://image.tmdb.org/t/p/original/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Aksiyon & Macera",
-        "Suç",
-        "Dram"
-      ],
-      "description": "🆕 1. Sezon 7. Bölüm Türkçe Dublaj\n\nBir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt32375763_S01E07.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg"
-    },
-    {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Gizem"
-      ],
-      "description": "🆕 1. Sezon 9. Bölüm Türkçe Dublaj\n\nNam salmış seri katil Jurek Walter'ın kurbanlarından biri beklenmedik şekilde sağ bulununca, dedektif Jonah Lynn hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer cevaplar almak için gizlice katilin yanına sızar.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt26598805_S01E09.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg"
     },
     {
       "id": "tt36634761",
