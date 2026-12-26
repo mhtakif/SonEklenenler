@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "description": "🆕 2. Sezon 9. Bölüm Türkçe Dublaj · 27.12.2026\n\nDexter Morgan komadan uyandığında oğlu Harrison'ın iz bırakmadan kaybolduğunu görür. Oğluna yaşattıklarının ağırlığını anlayan Dexter, onu bulmaya ve her şeyi düzeltmeye kararlı bir şekilde New York'a gider. Ancak bunu sağlamak hiç de kolay olmayacaktır. Miami Metro'dan Angel Batista sorularıyla çıkageldiğinde Dexter, geçmişinin hızla peşine düştüğünü fark eder. Baba ve oğul, hiç uyumayan bu şehirde kendi karanlıklarında yol alırken kendilerini hiç beklemedikleri kadar derin bir çıkmazın içinde bulurlar ve bu durumdan kurtulmanın tek yolu birlikte hareket etmektir.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33043892_S02E09.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg"
+    },
+    {
       "id": "tt36732944",
       "type": "series",
       "name": "We Are All Trying Here",
@@ -250,21 +265,6 @@
       "description": "🆕 4. Sezon 5. Bölüm Türkçe Dublaj · 19.12.2026\n\nDizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11041332_S04E05.jpg",
       "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "releaseInfo": "2025",
-      "imdbRating": "8.5",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Gizem"
-      ],
-      "description": "🆕 2. Sezon 8. Bölüm Türkçe Dublaj · 20.12.2026\n\nDexter Morgan komadan uyandığında oğlu Harrison'ın iz bırakmadan kaybolduğunu görür. Oğluna yaşattıklarının ağırlığını anlayan Dexter, onu bulmaya ve her şeyi düzeltmeye kararlı bir şekilde New York'a gider. Ancak bunu sağlamak hiç de kolay olmayacaktır. Miami Metro'dan Angel Batista sorularıyla çıkageldiğinde Dexter, geçmişinin hızla peşine düştüğünü fark eder. Baba ve oğul, hiç uyumayan bu şehirde kendi karanlıklarında yol alırken kendilerini hiç beklemedikleri kadar derin bir çıkmazın içinde bulurlar ve bu durumdan kurtulmanın tek yolu birlikte hareket etmektir.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33043892_S02E08.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg"
     },
     {
       "id": "tt37196475",
