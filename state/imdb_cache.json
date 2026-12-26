@@ -958,5 +958,9 @@
   "series|harry potter|2026": {
     "id": "tt13918446",
     "tmdb_id": 224377
+  },
+  "movie|doğum günü partisi|2026": {
+    "id": "tt33269988",
+    "tmdb_id": 1339175
   }
 }

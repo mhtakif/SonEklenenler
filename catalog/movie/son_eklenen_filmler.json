@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt33269988",
+      "type": "movie",
+      "name": "Doğum Günü Partisi",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "genres": [
+        "Dram"
+      ],
+      "description": "Aristotle Onassis’e benzer bir Yunan milyarder olan Markos Timoleon, kızının 25. doğum gününü özel adasında kutlamaktadır. Ancak görkemli davet, gücünü tehdit eden ve hayatını altüst edecek beklenmedik olaylara sahne olur.",
+      "poster": "https://image.tmdb.org/t/p/w500/hoUko2GkUHxbly9f6rm6jvR1rl4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/VhBMTmRt7lFKddjCqFTe0jRa1E.jpg",
+      "runtime": "103 dk"
+    },
+    {
       "id": "tt29439922",
       "type": "movie",
       "name": "Hayatımız Roman",
