@@ -986,5 +986,13 @@
   "movie|kral vakfı|2026": {
     "id": "tt37379455",
     "tmdb_id": 1843733
+  },
+  "series|the lowdown|": {
+    "id": "tt31289994",
+    "tmdb_id": 273247
+  },
+  "series|the lowdown|2025": {
+    "id": "tt31289994",
+    "tmdb_id": 273247
   }
 }

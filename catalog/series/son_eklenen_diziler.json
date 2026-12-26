@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt31289994",
+      "type": "series",
+      "name": "The Lowdown",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedi",
+        "Suç",
+        "Dram"
+      ],
+      "description": "🆕 2. Sezon 2. Bölüm Türkçe Dublaj · 26.12.2026\n\nGerçeğe olan takıntısı yüzünden sürekli başını belaya sokan, kendini Tulsa'nın “gerçek tarihçisi” ilan eden vatandaş gazeteci Lee Raybon'un cesur maceralarını takip edin.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt31289994_S02E02.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xz9YhlTE5gdr1mrQkY01vDvQF59.jpg"
+    },
+    {
       "id": "tt37196475",
       "type": "series",
       "name": "Frisco King",
