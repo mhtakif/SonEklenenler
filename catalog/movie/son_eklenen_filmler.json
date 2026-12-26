@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt27733119",
+      "type": "movie",
+      "name": "DreamQuil",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Korku",
+        "Gizem",
+        "Bilim-Kurgu",
+        "Gerilim"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
+      "runtime": "89 dk"
+    },
+    {
       "id": "tt33269988",
       "type": "movie",
       "name": "Doğum Günü Partisi",

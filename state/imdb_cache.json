@@ -962,5 +962,21 @@
   "movie|doğum günü partisi|2026": {
     "id": "tt33269988",
     "tmdb_id": 1339175
+  },
+  "movie|dreamquil|2026": {
+    "id": "tt27733119",
+    "tmdb_id": 1125627
+  },
+  "movie|düşler şirketi|2026": {
+    "id": "tt27733119",
+    "tmdb_id": 1125627
+  },
+  "movie|the birthday party|2025": {
+    "id": "tt33269988",
+    "tmdb_id": 1339175
+  },
+  "movie|doğum günü partisi|2025": {
+    "id": "tt33269988",
+    "tmdb_id": 1339175
   }
 }
