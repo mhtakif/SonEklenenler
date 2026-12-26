@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt37379455",
+      "type": "movie",
+      "name": "The Trust",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Belgesel"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aWMl2Rg6CSirhiEHpL4knp6gJAk.jpg",
+      "runtime": "67 dk"
+    },
+    {
       "id": "tt27733119",
       "type": "movie",
       "name": "DreamQuil",

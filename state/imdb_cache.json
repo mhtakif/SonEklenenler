@@ -978,5 +978,13 @@
   "movie|doğum günü partisi|2025": {
     "id": "tt33269988",
     "tmdb_id": 1339175
+  },
+  "movie|the trust|2026": {
+    "id": "tt37379455",
+    "tmdb_id": 1843733
+  },
+  "movie|kral vakfı|2026": {
+    "id": "tt37379455",
+    "tmdb_id": 1843733
   }
 }
