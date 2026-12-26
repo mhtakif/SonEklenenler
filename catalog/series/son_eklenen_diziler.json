@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "tt41939482",
+      "type": "series",
+      "name": "Kutsal Mücevher",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Dram",
+        "Aksiyon & Macera"
+      ],
+      "description": "🆕 1. Sezon 7. Bölüm Türkçe Dublaj · 26.12.2026\n\n1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41939482_S01E07.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dram",
+        "Gizem"
+      ],
+      "description": "🆕 4. Sezon 6. Bölüm Türkçe Dublaj · 26.12.2026\n\nDizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11041332_S04E06.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
+    },
+    {
       "id": "tt31289994",
       "type": "series",
       "name": "The Lowdown",
@@ -267,34 +295,6 @@
       "description": "🆕 4. Sezon 8. Bölüm Türkçe Dublaj · 21.12.2026\n\nYıl 1882. Marian Brook, babasının ölümünden sonra Peggy Scott ile birlikte aristokrat halaları Agnes van Rhijn ve Ada Brook ile birlikte yaşamak için New York'a gider. Bu arada, sosyeteye girmeye kararlı olan acımasız iş adamı George Russell ve hırslı karısı Bertha, ailelerini sokağın karşısındaki lüks bir malikaneye taşır ve ilk partilerini vermeye hazırlanır.",
       "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt4406178_S04E08.jpg",
       "background": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg"
-    },
-    {
-      "id": "tt41939482",
-      "type": "series",
-      "name": "Kutsal Mücevher",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Dram",
-        "Aksiyon & Macera"
-      ],
-      "description": "🆕 1. Sezon 6. Bölüm Türkçe Dublaj · 20.12.2026\n\n1258'de, Moğollara karşı 30 yıllık savaşın ardından Goryeo'nun sonu yaklaşır. İmparator, Avalokitesvara'nın Kutsal Mücevheri'ni bulup getirmeleri için seçkin Yabyeolcho savaşçılarını görevlendirir. Gangdo'dan ayrılan birlik, harap toprakları ve Baekdu-daegan'ı aşarak Moğollardan kaçar. Anakaraya vardıklarında Goryeo'yu yıkılmış bulurlar. Ancak peşlerinde, Moğolların en ölümcül birliği vardır.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt41939482_S01E06.jpg",
-      "background": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg"
-    },
-    {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dram",
-        "Gizem"
-      ],
-      "description": "🆕 4. Sezon 5. Bölüm Türkçe Dublaj · 19.12.2026\n\nDizi, kuzeyin derinliklerinde gerçekleşen bir uçak kazasından kurtulan bir lise kız futbol takımının hikayesini konu ediyor. Lise futbol takımında forma giyen yetenekli oyuncular, korkunç bir uçak kazasından sağ kurtulur. Ancak onlar için yaşam savaşı yeni başlar.",
-      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt11041332_S04E05.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
     },
     {
       "id": "tt38907851",
