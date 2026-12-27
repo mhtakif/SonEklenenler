@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt32357218",
+      "type": "movie",
+      "name": "Sığınak",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Aksiyon",
+        "Suç",
+        "Gerilim"
+      ],
+      "description": "Kendi isteğiyle sürgün yaşamaya çekilmiş bir adam, uzak bir adada şiddetli bir fırtınadan genç bir kızı kurtarır; bu olay, onu geçmişiyle bağlantılı düşmanlardan onu korumak için inzivasından çıkmaya zorlayan bir dizi olayı başlatır.",
+      "poster": "https://image.tmdb.org/t/p/w500/wKCXmkfBuXiO606YXLxU9Qq14RY.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
+      "runtime": "107 dk"
+    },
+    {
       "id": "tt38773219",
       "type": "movie",
       "name": "Ebenezer: Bir Noel Şarkısı",
