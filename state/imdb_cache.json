@@ -1002,5 +1002,13 @@
   "movie|ebenezer bir noel şarkısı|2026": {
     "id": "tt38773219",
     "tmdb_id": 1567605
+  },
+  "series|re cinayetleri|": {
+    "id": "tt23664162",
+    "tmdb_id": 224021
+  },
+  "series|re cinayetleri|2025": {
+    "id": "tt23664162",
+    "tmdb_id": 224021
   }
 }

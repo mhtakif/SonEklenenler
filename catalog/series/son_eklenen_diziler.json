@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt23664162",
+      "type": "series",
+      "name": "Åre Cinayetleri",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dram",
+        "Suç",
+        "Gizem"
+      ],
+      "description": "🆕 2. Sezon Tüm Bölümler (6 Bölüm) Türkçe Dublaj · 27.12.2026\n\nStockholm'de kurum içi soruşturmadan geçen bir dedektif, rahatlamak için bir kayak merkezine gider. Ancak bir genç kızın kaybolmasıyla, işe geri dönmek zorunda kalır.",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt23664162_S02E06_full.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg"
+    },
+    {
       "id": "tt41939482",
       "type": "series",
       "name": "Kutsal Mücevher",
