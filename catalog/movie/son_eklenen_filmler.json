@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt24169886",
+      "type": "movie",
+      "name": "Plansızlar",
+      "releaseInfo": "2024",
+      "imdbRating": "6.1",
+      "genres": [
+        "Suç",
+        "Komedi"
+      ],
+      "description": "Rory ve Cobby beklenmedik ortaklardır: bir soygun için bir araya gelen çaresiz bir baba ve eski bir mahkûm. İşler ters gidince alışılmadık suç ortağıyla, Rory'nin terapistiyle iş birliği yaparak polisi, isteksiz bürokratları ve intikam peşindeki bir suç patronunu atlatmak için birlik olurlar.",
+      "poster": "https://image.tmdb.org/t/p/w500/af1nctdWCqI9qLqMZhtvK7vTnZa.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aA5B2OsN6rccwnhn8TEG4m4V3jI.jpg",
+      "runtime": "102 dk"
+    },
+    {
       "id": "tt12637024",
       "type": "movie",
       "name": "A Cape Cod Christmas",
