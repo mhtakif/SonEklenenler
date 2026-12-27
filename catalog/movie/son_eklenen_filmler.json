@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer: Bir Noel Şarkısı",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Fantastik",
+        "Komedi"
+      ],
+      "description": "Noel’den ve çevresindeki insanlardan uzak duran cimri Ebenezer Scrooge, Noel arifesinde hayatını değiştirecek doğaüstü ziyaretçilerle karşılaşır. Ölen iş ortağı Jacob Marley’nin hayaleti tarafından uyarılan Scrooge’a, geçmişini, bugününü ve kendisini bekleyen geleceği gösterecek üç ruhun geleceği söylenir. Bu sıra dışı gece boyunca yaptığı seçimlerin sonuçlarıyla yüzleşen Scrooge, yaşamını değiştirmek ve kendisine sunulan ikinci şansı değerlendirmek zorunda kalır.",
+      "poster": "https://image.tmdb.org/t/p/w500/vUEIcdHPXJ0JTkKqaxpoHKmx4mI.jpg",
+      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "runtime": "115 dk"
+    },
+    {
       "id": "tt37379455",
       "type": "movie",
       "name": "The Trust",

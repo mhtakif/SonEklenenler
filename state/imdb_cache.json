@@ -994,5 +994,13 @@
   "series|the lowdown|2025": {
     "id": "tt31289994",
     "tmdb_id": 273247
+  },
+  "movie|ebenezer|2026": {
+    "id": "tt38773219",
+    "tmdb_id": 1567605
+  },
+  "movie|ebenezer bir noel şarkısı|2026": {
+    "id": "tt38773219",
+    "tmdb_id": 1567605
   }
 }
