@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt12637024",
+      "type": "movie",
+      "name": "A Cape Cod Christmas",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
+      "genres": [
+        "Romantik",
+        "TV film"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/oLb4gdPVlxKioCbOrecybmy1NPU.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rVJy6xqZs1XLfzwrI5GIb41vmch.jpg",
+      "runtime": "90 dk"
+    },
+    {
       "id": "tt32357218",
       "type": "movie",
       "name": "Sığınak",
