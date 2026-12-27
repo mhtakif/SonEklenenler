@@ -1010,5 +1010,13 @@
   "series|re cinayetleri|2025": {
     "id": "tt23664162",
     "tmdb_id": 224021
+  },
+  "series|tuhaf haylazlar|": {
+    "id": "tt50930548",
+    "tmdb_id": 343816
+  },
+  "series|tuhaf haylazlar|2026": {
+    "id": "tt50930548",
+    "tmdb_id": 343816
   }
 }

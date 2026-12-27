@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt50930548",
+      "type": "series",
+      "name": "Animal Oddballs",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Belgesel"
+      ],
+      "description": "🆕 1. Sezon Tüm Bölümler (3 Bölüm) Türkçe Dublaj · 27.12.2026",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt50930548_S01E03_full.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg"
+    },
+    {
       "id": "tt23664162",
       "type": "series",
       "name": "Åre Cinayetleri",
