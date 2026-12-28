@@ -1034,5 +1034,17 @@
   "movie|the ınstigators|2024": {
     "id": "tt24169886",
     "tmdb_id": 1059064
+  },
+  "movie|digger|2026": {
+    "id": "tt31450459",
+    "tmdb_id": 1248832
+  },
+  "movie|the christmas charade|2024": {
+    "id": "tt33039603",
+    "tmdb_id": 1359867
+  },
+  "movie|noel arifesinde aşk|2024": {
+    "id": "tt33039603",
+    "tmdb_id": 1359867
   }
 }

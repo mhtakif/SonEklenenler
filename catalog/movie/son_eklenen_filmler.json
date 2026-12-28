@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "Dünyanın en güçlü adamı, kendi yol açtığı felaket her şeyi yok etmeden önce, insanlığın kurtarıcısı olduğunu kanıtlamak için hummalı bir mücadeleye girişir.",
+      "poster": "https://image.tmdb.org/t/p/w500/tPvspXZzprJhYu6jGXvX1myfmlj.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "runtime": "129 dk"
+    },
+    {
+      "id": "tt33039603",
+      "type": "movie",
+      "name": "The Christmas Charade",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7",
+      "genres": [
+        "TV film",
+        "Komedi",
+        "Romantik",
+        "Dram"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/1jgFIqG7haKpxXnckzTw9pzlG4v.jpg",
+      "background": "https://image.tmdb.org/t/p/original/i0xXEW49jmEKksCsS18r8H6qfGy.jpg",
+      "runtime": "84 dk"
+    },
+    {
       "id": "tt24169886",
       "type": "movie",
       "name": "Plansızlar",
