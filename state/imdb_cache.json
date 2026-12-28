@@ -1054,5 +1054,13 @@
   "movie|harold fry ın beklenmedik yolculuğu|2024": {
     "id": "tt14097206",
     "tmdb_id": 844409
+  },
+  "series|kod adı paris|": {
+    "id": "tt33184638",
+    "tmdb_id": 232018
+  },
+  "series|kod adı paris|2024": {
+    "id": "tt33184638",
+    "tmdb_id": 232018
   }
 }

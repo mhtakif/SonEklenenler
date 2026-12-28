@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt33184638",
+      "type": "series",
+      "name": "Kod Adı: Paris",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Aksiyon & Macera",
+        "Savaş & Politik"
+      ],
+      "description": "🆕 2. Sezon 8. Bölüm Türkçe Dublaj · 28.12.2026\n\nKötü Jacob Pearce liderliğindeki bir terörist grup, Fransız Savunma Bakanı'nı hedef alarak yüksek profilli bir etkinliğe saldırdığında, koruma görevlisi Vincent Taleb kendini günü kurtarmak için sokak zekası olan MI6 ajanı Zara Taylor ile birlikte çalışırken bulur. Ancak olaylar karanlık bir hal aldığında, Vincent ve Zara kısa sürede planın sadece bir politikacının ötesine uzandığını fark ederler. Güvenlik servislerindeki meslektaşlarından birinin Jacob'a bilgi verdiğinden şüphelendiklerinde, Vincent ve Zara kendilerini sadece birbirlerine güvenmek zorunda bulurlar. Giderek daha da izole olan ve Jacob'ın her zaman bir adım önde olduğu bu beklenmedik ikili, Paris'in intikam peşinde koşan bir adamın eline düşmesini engelleyebilecek midir?",
+      "poster": "https://mhtakif.github.io/SonEklenenler/posters/tt33184638_S02E08.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3yoTM5JtkxnPZvVzQOrL0c2ILVM.jpg"
+    },
+    {
       "id": "tt41939482",
       "type": "series",
       "name": "Kutsal Mücevher",
