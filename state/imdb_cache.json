@@ -1062,5 +1062,13 @@
   "series|kod adı paris|2024": {
     "id": "tt33184638",
     "tmdb_id": 232018
+  },
+  "movie|the fall of sir douglas weatherford|2026": {
+    "id": "tt32293052",
+    "tmdb_id": 1471672
+  },
+  "movie|sir douglas weatherford un azalarak bitmesi|2026": {
+    "id": "tt32293052",
+    "tmdb_id": 1471672
   }
 }

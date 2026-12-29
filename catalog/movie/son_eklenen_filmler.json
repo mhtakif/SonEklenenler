@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt32293052",
+      "type": "movie",
+      "name": "Sir Douglas Weatherford'un Azalarak Bitmesi",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "description": "Kenneth, atası olduğunu iddia ettiği, kasabanın en ünlü tarihi figürü Sir Douglas Weatherford kılığına girerek turist rehberliği yapar. Köy büyük bütçeli bir fantastik dizinin çekim üssüne dönüşünce, başrol oyuncusuna duyduğu saplantı Kenneth’i trajik bir çöküşe sürükler.",
+      "poster": "https://image.tmdb.org/t/p/w500/umKvuPWAXEUz9Mz8f23x5fHlW18.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kGtHd8UnIaaIQk5ZiTnvdTlgaNq.jpg",
+      "runtime": "95 dk"
+    },
+    {
       "id": "tt14097206",
       "type": "movie",
       "name": "Harold Fry'ın Beklenmedik Yolculuğu",
