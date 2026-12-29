@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt26735127",
+      "type": "movie",
+      "name": "Jumanji: Büyük Kaçış",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Macera",
+        "Komedi",
+        "Fantastik",
+        "Aksiyon"
+      ],
+      "description": "Oyuncular Jumanji'nin tehlikeli ormanlarından daha önce çıkmayı başarmış olsalar da, bu kez oynun kendisi dışarı salınır. Gerçek dünyaya taşınan bu açık dünya kaosunda; Smolder Bravestone, Sheldon Oberon, Franklin Finbar ve Ruby Roundhouse gibi ikonik video oyunu avatarları ile gerçek dünyadaki oyuncular yeniden bir araya gelir. Ekip, kendi şehirlerine yayılmaya başlayan Jumanji yaratıklarını ve vahşi doğa tehditlerini durdurmak, oyunu tamamen kapatıp dünyayı kurtarmak için son bir maceraya atılmak zorundadır.",
+      "poster": "https://image.tmdb.org/t/p/w500/6DDWUcisWZbweLFRbELZB5Lhb5b.jpg",
+      "background": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "runtime": "121 dk"
+    },
+    {
       "id": "tt32293052",
       "type": "movie",
       "name": "Sir Douglas Weatherford'un Azalarak Bitmesi",
