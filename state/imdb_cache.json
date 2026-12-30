@@ -1074,5 +1074,13 @@
   "movie|jumanji büyük kaçış|2026": {
     "id": "tt26735127",
     "tmdb_id": 1260649
+  },
+  "movie|perfectly ımperfect|2026": {
+    "id": "tt33035778",
+    "tmdb_id": 1337055
+  },
+  "movie|kusursuz biçimde kusurlu|2026": {
+    "id": "tt33035778",
+    "tmdb_id": 1337055
   }
 }

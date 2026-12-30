@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt33035778",
+      "type": "movie",
+      "name": "Perfectly Imperfect",
+      "releaseInfo": "2026",
+      "imdbRating": "0.0",
+      "genres": [
+        "Komedi",
+        "Romantik"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/qo3KUNbQGhXr1JVyFFNkINy5mGt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eNdXEzKkAxVFFLsW2GQgNPjyW3w.jpg"
+    },
+    {
       "id": "tt26735127",
       "type": "movie",
       "name": "Jumanji: Büyük Kaçış",
