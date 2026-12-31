@@ -1082,5 +1082,9 @@
   "movie|kusursuz biçimde kusurlu|2026": {
     "id": "tt33035778",
     "tmdb_id": 1337055
+  },
+  "movie|waves|2024": {
+    "id": "tt28466689",
+    "tmdb_id": 1146910
   }
 }
