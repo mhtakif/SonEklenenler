@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt27587485",
+      "type": "movie",
+      "name": "Vlny",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Gerilim",
+        "Dram",
+        "Tarih"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/by8522UxsaqhM09QmlcmTObygAw.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6p0ZlZW4wp7nUOGEZgO6lxyswdi.jpg",
+      "runtime": "132 dk"
+    },
+    {
       "id": "tt28466689",
       "type": "movie",
       "name": "Making Waves",

@@ -1086,5 +1086,13 @@
   "movie|waves|2024": {
     "id": "tt28466689",
     "tmdb_id": 1146910
+  },
+  "movie|vlny|2024": {
+    "id": "tt27587485",
+    "tmdb_id": 1251621
+  },
+  "movie|dalgalar|2024": {
+    "id": "tt27587485",
+    "tmdb_id": 1251621
   }
 }
