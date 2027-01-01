@@ -1,0 +1,1102 @@
+{
+  "metas": [
+    {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "Geride Kalanlar",
+      "imdbRating": "7.7",
+      "releaseInfo": "2023 • 4K Remux",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt14849194_t6.jpg",
+      "description": "4K Remux"
+    },
+    {
+      "id": "tt10365998",
+      "type": "movie",
+      "name": "Sonsuzluk Havuzu",
+      "imdbRating": "6.0",
+      "releaseInfo": "2023 • 4K Remux",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt10365998_t6.jpg",
+      "description": "4K Remux"
+    },
+    {
+      "id": "tt10366206",
+      "type": "movie",
+      "name": "John Wick: Bölüm 4",
+      "imdbRating": "7.7",
+      "releaseInfo": "2023 • 4K Remux",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt10366206_t6.jpg",
+      "description": "4K Remux"
+    },
+    {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Örümcek-Adam: Yepyeni Bir Gün",
+      "imdbRating": "8.4",
+      "releaseInfo": "2026 • 4K Remux",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt22084616_t6.jpg",
+      "description": "4K Remux"
+    },
+    {
+      "id": "tt27906298",
+      "type": "movie",
+      "name": "Eldorado: Everything the Nazis Hate",
+      "imdbRating": "7.1",
+      "releaseInfo": "2023 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27906298_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt23049270",
+      "type": "movie",
+      "name": "Do Not Disturb",
+      "imdbRating": "6.2",
+      "releaseInfo": "2023 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt23049270_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt27055390",
+      "type": "movie",
+      "name": "Caught Out: Crime. Corruption. Cricket.",
+      "imdbRating": "5.8",
+      "releaseInfo": "2023 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27055390_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt29102426",
+      "type": "movie",
+      "name": "Cesaret Kampı",
+      "imdbRating": "7.1",
+      "releaseInfo": "2023 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt29102426_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt26258204",
+      "type": "movie",
+      "name": "Believer 2",
+      "imdbRating": "6.7",
+      "releaseInfo": "2023 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt26258204_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt28865980",
+      "type": "movie",
+      "name": "American Symphony",
+      "imdbRating": "6.5",
+      "releaseInfo": "2023 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28865980_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt33038082",
+      "type": "movie",
+      "name": "Perde Arkası: Air McNair Cinayeti",
+      "imdbRating": "5.7",
+      "releaseInfo": "2024 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33038082_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt16968450",
+      "type": "movie",
+      "name": "Şeker Henry'nin İnanılmaz Öyküsü",
+      "imdbRating": "7.3",
+      "releaseInfo": "2023 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt16968450_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt33043060",
+      "type": "movie",
+      "name": "Perde Arkası: Hope Solo'nun Futbol Kariyeri",
+      "imdbRating": "6.5",
+      "releaseInfo": "2024 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33043060_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt30321114",
+      "type": "movie",
+      "name": "Polis Gücü",
+      "imdbRating": "7.0",
+      "releaseInfo": "2024 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt30321114_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt20918352",
+      "type": "movie",
+      "name": "Outstanding: A Comedy Revolution",
+      "imdbRating": "6.0",
+      "releaseInfo": "2024 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt20918352_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt36586020",
+      "type": "movie",
+      "name": "Diğer Anne",
+      "imdbRating": "6.6",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt36586020_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt10720352",
+      "type": "movie",
+      "name": "Arthur the King",
+      "imdbRating": "7.5",
+      "releaseInfo": "2024 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt10720352_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Zor Baba 4",
+      "imdbRating": "6.7",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt34966140_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer: Bir Noel Şarkısı",
+      "imdbRating": "7.5",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt38773219_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "Açlık Oyunları: Hasatta Gündoğumu",
+      "imdbRating": "7.6",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt32558705_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt38686316",
+      "type": "movie",
+      "name": "Hayalet Asker",
+      "imdbRating": "7.6",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt38686316_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "imdbRating": "7.4",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt31450459_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "Cliff Booth'un Başına Gelen Diğer Talihsizlikler",
+      "imdbRating": "7.3",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt36408401_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt35410859",
+      "type": "movie",
+      "name": "Fjord",
+      "imdbRating": "7.3",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt35410859_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt13609648",
+      "type": "movie",
+      "name": "Aşk ve Yaşam",
+      "imdbRating": "7.2",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt13609648_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt11995650",
+      "type": "movie",
+      "name": "Ben, Rocky",
+      "imdbRating": "8.2",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt11995650_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "imdbRating": "7.5",
+      "releaseInfo": "2026 • 4K HDR / DV",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt35538033_t5.jpg",
+      "description": "4K HDR / DV"
+    },
+    {
+      "id": "tt28634523",
+      "type": "movie",
+      "name": "What If?",
+      "imdbRating": "6.2",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28634523_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt27987046",
+      "type": "movie",
+      "name": "Uprising",
+      "imdbRating": "7.1",
+      "releaseInfo": "2024 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27987046_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt33043064",
+      "type": "movie",
+      "name": "Perde Arkası: İşaret Hırsızı",
+      "imdbRating": "7.1",
+      "releaseInfo": "2024 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33043064_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt21805952",
+      "type": "movie",
+      "name": "Perde Arkası: Sorunlu Çocuk Jake Paul",
+      "imdbRating": "5.8",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt21805952_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt21805968",
+      "type": "movie",
+      "name": "Perde Arkası: Utanç Tablosu",
+      "imdbRating": "6.6",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt21805968_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt27542448",
+      "type": "movie",
+      "name": "Maya'ya İyi Bakın",
+      "imdbRating": "7.6",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27542448_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt33484071",
+      "type": "movie",
+      "name": "Catfishing Kâbusu",
+      "imdbRating": "6.8",
+      "releaseInfo": "2024 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33484071_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt28494851",
+      "type": "movie",
+      "name": "Stolen",
+      "imdbRating": "7.1",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28494851_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt28022861",
+      "type": "movie",
+      "name": "Mevsimler",
+      "imdbRating": "6.8",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28022861_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt32441255",
+      "type": "movie",
+      "name": "Rafa Márquez: El capitán",
+      "imdbRating": "7.2",
+      "releaseInfo": "2024 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt32441255_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt15832148",
+      "type": "movie",
+      "name": "Afwaah",
+      "imdbRating": "5.9",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt15832148_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt27717667",
+      "type": "movie",
+      "name": "Pedro Páramo",
+      "imdbRating": "6.9",
+      "releaseInfo": "2024 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27717667_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt28508739",
+      "type": "movie",
+      "name": "Love, Sex and 30 Candles",
+      "imdbRating": "6.8",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28508739_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt38953026",
+      "type": "movie",
+      "name": "Lion Fist",
+      "imdbRating": "7.1",
+      "releaseInfo": "2026 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt38953026_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt29567915",
+      "type": "movie",
+      "name": "Nürnberg",
+      "imdbRating": "7.6",
+      "releaseInfo": "2025 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt29567915_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt34139335",
+      "type": "movie",
+      "name": "Kralın Dönüşü: Elvis Presley'nin Düşüşü ve Yükselişi",
+      "imdbRating": "7.5",
+      "releaseInfo": "2024 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt34139335_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt3359350",
+      "type": "movie",
+      "name": "Bar Fedaisi",
+      "imdbRating": "6.9",
+      "releaseInfo": "2024 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt3359350_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt8337264",
+      "type": "movie",
+      "name": "Tavuklar Firarda: Kurtarma Operasyonu",
+      "imdbRating": "6.9",
+      "releaseInfo": "2023 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt8337264_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "imdbRating": "8.2",
+      "releaseInfo": "2026 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt17055444_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt40564737",
+      "type": "movie",
+      "name": "George Michael: The Faith Tour",
+      "imdbRating": "8.5",
+      "releaseInfo": "2026 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt40564737_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt51456225",
+      "type": "movie",
+      "name": "Jingle Bells, Wedding Bells",
+      "imdbRating": "6.0",
+      "releaseInfo": "2026 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt51456225_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt38907741",
+      "type": "movie",
+      "name": "Confinement",
+      "imdbRating": "6.2",
+      "releaseInfo": "2026 • 4K WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt38907741_t4.jpg",
+      "description": "4K WEB-DL"
+    },
+    {
+      "id": "tt27369017",
+      "type": "movie",
+      "name": "Hope",
+      "imdbRating": "7.1",
+      "releaseInfo": "2026 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27369017_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt36955518",
+      "type": "movie",
+      "name": "Jim Queen à la recherche de la Chloroqueer",
+      "imdbRating": "7.8",
+      "releaseInfo": "2026 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt36955518_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt14935892",
+      "type": "movie",
+      "name": "maboroshi",
+      "imdbRating": "7.2",
+      "releaseInfo": "2023 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt14935892_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt35566934",
+      "type": "movie",
+      "name": "One Last Deal",
+      "imdbRating": "6.8",
+      "releaseInfo": "2026 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt35566934_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt28224861",
+      "type": "movie",
+      "name": "Knightfall",
+      "imdbRating": "4.4",
+      "releaseInfo": "2025 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28224861_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "imdbRating": "7.2",
+      "releaseInfo": "2026 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33095251_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt28637027",
+      "type": "movie",
+      "name": "Into the Deep",
+      "imdbRating": "5.8",
+      "releaseInfo": "2025 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28637027_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt32123395",
+      "type": "movie",
+      "name": "Altered",
+      "imdbRating": "5.5",
+      "releaseInfo": "2025 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt32123395_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt27911420",
+      "type": "movie",
+      "name": "Manas",
+      "imdbRating": "8.1",
+      "releaseInfo": "2025 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27911420_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt6906106",
+      "type": "movie",
+      "name": "Unit 234",
+      "imdbRating": "6.0",
+      "releaseInfo": "2024 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt6906106_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt21967916",
+      "type": "movie",
+      "name": "The Dead Thing",
+      "imdbRating": "5.8",
+      "releaseInfo": "2025 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt21967916_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt21335356",
+      "type": "movie",
+      "name": "Please Don't Destroy: The Treasure of Foggy Mountain",
+      "imdbRating": "6.1",
+      "releaseInfo": "2023 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt21335356_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt12844910",
+      "type": "movie",
+      "name": "Pathaan",
+      "imdbRating": "6.3",
+      "releaseInfo": "2023 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt12844910_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt15670222",
+      "type": "movie",
+      "name": "Timsahlar Cehennemi",
+      "imdbRating": "6.0",
+      "releaseInfo": "2023 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt15670222_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt15398776",
+      "type": "movie",
+      "name": "Oppenheimer",
+      "imdbRating": "8.0",
+      "releaseInfo": "2023 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt15398776_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt30801551",
+      "type": "movie",
+      "name": "Crass: The Sound of Free Speech (The Story of Reality Asylum)",
+      "imdbRating": "9.0",
+      "releaseInfo": "2023 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt30801551_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt24132144",
+      "type": "movie",
+      "name": "Kim's Video",
+      "imdbRating": "6.9",
+      "releaseInfo": "2023 • 1080p BluRay",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt24132144_t3.jpg",
+      "description": "1080p BluRay"
+    },
+    {
+      "id": "tt37676022",
+      "type": "movie",
+      "name": "Arriba Tutto",
+      "imdbRating": "7.5",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt37676022_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt39045046",
+      "type": "movie",
+      "name": "Election Day",
+      "imdbRating": "5.1",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt39045046_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt14865406",
+      "type": "movie",
+      "name": "Dehşete Dalış",
+      "imdbRating": "5.2",
+      "releaseInfo": "2023 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt14865406_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt44112032",
+      "type": "movie",
+      "name": "Always Yours, Never Mine",
+      "imdbRating": "3.5",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt44112032_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt41265990",
+      "type": "movie",
+      "name": "Wen er maar aan",
+      "imdbRating": "6.2",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt41265990_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt9601292",
+      "type": "movie",
+      "name": "The Fix",
+      "imdbRating": "5.9",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt9601292_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt52718868",
+      "type": "movie",
+      "name": "Dolphins: My Close Encounters",
+      "imdbRating": "7.5",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt52718868_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt33499146",
+      "type": "movie",
+      "name": "The Dink",
+      "imdbRating": "6.3",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33499146_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt30057115",
+      "type": "movie",
+      "name": "Killing Castro",
+      "imdbRating": "5.8",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt30057115_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt34542628",
+      "type": "movie",
+      "name": "Monk in Pieces",
+      "imdbRating": "8.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt34542628_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt11445200",
+      "type": "movie",
+      "name": "Onwards and Sideways",
+      "imdbRating": "8.4",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt11445200_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt36622192",
+      "type": "movie",
+      "name": "Sister!",
+      "imdbRating": "6.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt36622192_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt36103784",
+      "type": "movie",
+      "name": "Kung Fu Soccer",
+      "imdbRating": "5.8",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt36103784_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt38568255",
+      "type": "movie",
+      "name": "Someone's Daughter",
+      "imdbRating": "6.0",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt38568255_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt38983842",
+      "type": "movie",
+      "name": "One in a Million",
+      "imdbRating": "7.7",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt38983842_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt50969289",
+      "type": "movie",
+      "name": "Russell Brand: Apaçık Bir Sır",
+      "imdbRating": "5.4",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt50969289_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt43704183",
+      "type": "movie",
+      "name": "They're Here",
+      "imdbRating": "8.2",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt43704183_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt35820335",
+      "type": "movie",
+      "name": "Departures",
+      "imdbRating": "6.1",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt35820335_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt37813097",
+      "type": "movie",
+      "name": "La hija cóndor",
+      "imdbRating": "6.7",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt37813097_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt36510056",
+      "type": "movie",
+      "name": "Drunken Noodles",
+      "imdbRating": "6.2",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt36510056_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt33029587",
+      "type": "movie",
+      "name": "My Mother the Madam",
+      "imdbRating": "5.5",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33029587_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt28638229",
+      "type": "movie",
+      "name": "Hotel Amor",
+      "imdbRating": "6.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28638229_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt29365002",
+      "type": "movie",
+      "name": "Westgate",
+      "imdbRating": "9.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt29365002_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt27725750",
+      "type": "movie",
+      "name": "Eternal Return",
+      "imdbRating": "8.1",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27725750_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt37670940",
+      "type": "movie",
+      "name": "Memory of Princess Mumbi",
+      "imdbRating": "7.0",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt37670940_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt34492720",
+      "type": "movie",
+      "name": "Fantasmagoría",
+      "imdbRating": "3.3",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt34492720_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt35544282",
+      "type": "movie",
+      "name": "Blindly in Love",
+      "imdbRating": "10.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt35544282_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt28696867",
+      "type": "movie",
+      "name": "Le Lac",
+      "imdbRating": "5.5",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28696867_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt40204609",
+      "type": "movie",
+      "name": "Free at Heart",
+      "imdbRating": "8.0",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt40204609_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt37529076",
+      "type": "movie",
+      "name": "The Girl That Got Glue Stuck in Her Hair",
+      "imdbRating": "4.5",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt37529076_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt38871399",
+      "type": "movie",
+      "name": "Risa y la cabina del viento",
+      "imdbRating": "8.3",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt38871399_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt19357492",
+      "type": "movie",
+      "name": "Thy Will Be Done",
+      "imdbRating": "4.5",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt19357492_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt32767134",
+      "type": "movie",
+      "name": "The Restoration at Grayson Manor",
+      "imdbRating": "6.0",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt32767134_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt30582271",
+      "type": "movie",
+      "name": "Love Kills",
+      "imdbRating": "5.8",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt30582271_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt4558024",
+      "type": "movie",
+      "name": "American Criminals",
+      "imdbRating": "7.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt4558024_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt30332691",
+      "type": "movie",
+      "name": "Islas",
+      "imdbRating": "7.8",
+      "releaseInfo": "2026 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt30332691_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt29669887",
+      "type": "movie",
+      "name": "Fresh Meat",
+      "imdbRating": "7.5",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt29669887_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt33505982",
+      "type": "movie",
+      "name": "Lispectorante",
+      "imdbRating": "6.8",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33505982_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt23134380",
+      "type": "movie",
+      "name": "Any Day Now",
+      "imdbRating": "5.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt23134380_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt32378287",
+      "type": "movie",
+      "name": "Hunter of the Night",
+      "imdbRating": "10.0",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt32378287_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt23843756",
+      "type": "movie",
+      "name": "The Haunting of Cottonwood",
+      "imdbRating": "6.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt23843756_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt22475596",
+      "type": "movie",
+      "name": "The French Italian",
+      "imdbRating": "10.0",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt22475596_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt34588604",
+      "type": "movie",
+      "name": "Our Happy Place",
+      "imdbRating": "10.0",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt34588604_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt29439922",
+      "type": "movie",
+      "name": "Hayatımız Roman",
+      "imdbRating": "5.5",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt29439922_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt14948432",
+      "type": "movie",
+      "name": "Kod Adı: Kırmızı",
+      "imdbRating": "6.9",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt14948432_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt27381447",
+      "type": "movie",
+      "name": "Another Day in America",
+      "imdbRating": "6.0",
+      "releaseInfo": "2025 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27381447_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt15314262",
+      "type": "movie",
+      "name": "Arıcı: Ölüm Kovanı",
+      "imdbRating": "7.3",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt15314262_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt13186482",
+      "type": "movie",
+      "name": "Mufasa: Aslan Kral",
+      "imdbRating": "7.3",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt13186482_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt33085019",
+      "type": "movie",
+      "name": "Itch!",
+      "imdbRating": "5.0",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt33085019_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt24177962",
+      "type": "movie",
+      "name": "Natatorium",
+      "imdbRating": "5.0",
+      "releaseInfo": "2024 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt24177962_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "imdbRating": "6.9",
+      "releaseInfo": "2023 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt1517268_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt27164503",
+      "type": "movie",
+      "name": "Bang Bang Betty: Valerie's Revenge",
+      "imdbRating": "7.0",
+      "releaseInfo": "2023 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt27164503_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt16195918",
+      "type": "movie",
+      "name": "Baby Steps",
+      "imdbRating": "4.0",
+      "releaseInfo": "2023 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt16195918_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt24822574",
+      "type": "movie",
+      "name": "A Biltmore Christmas",
+      "imdbRating": "6.9",
+      "releaseInfo": "2023 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt24822574_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt21373908",
+      "type": "movie",
+      "name": "Christmas in Big Sky Country",
+      "imdbRating": "5.8",
+      "releaseInfo": "2023 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt21373908_t2.jpg",
+      "description": "1080p WEB-DL"
+    },
+    {
+      "id": "tt28346692",
+      "type": "movie",
+      "name": "Transmission",
+      "imdbRating": "4.1",
+      "releaseInfo": "2023 • 1080p WEB-DL",
+      "poster": "https://raw.githubusercontent.com/mhtakif/SonEklenenler/main/posters/tt28346692_t2.jpg",
+      "description": "1080p WEB-DL"
+    }
+  ]
+}

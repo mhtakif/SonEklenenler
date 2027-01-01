@@ -3,8 +3,13 @@
   "version": "1.0.0",
   "name": "Son Eklenenler (Türkçe Dublaj)",
   "description": "2021+ en yeni Türkçe dublaj filmler ve diziler",
-  "resources": ["catalog"],
-  "types": ["movie", "series"],
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
   "catalogs": [
     {
       "type": "movie",
@@ -15,7 +20,14 @@
       "type": "series",
       "id": "son_eklenen_diziler",
       "name": "Son Eklenen Dizi Bölümleri (Türkçe Dublaj)"
+    },
+    {
+      "type": "movie",
+      "id": "yeni_kalite_2023",
+      "name": "Kalitesi Yükselenler (2023+)"
     }
   ],
-  "idPrefixes": ["tt"]
+  "idPrefixes": [
+    "tt"
+  ]
 }
