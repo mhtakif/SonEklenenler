@@ -1098,5 +1098,13 @@
   "movie|elif ana|2022": {
     "id": "tt23142610",
     "tmdb_id": 1050164
+  },
+  "movie|lilo scratch|2026": {
+    "id": "tt43621069",
+    "tmdb_id": 1720486
+  },
+  "movie|melt my heart this christmas|2026": {
+    "id": "tt37333639",
+    "tmdb_id": 1547917
   }
 }

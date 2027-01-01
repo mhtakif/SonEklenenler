@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "tt43621069",
+      "type": "movie",
+      "name": "Lilo & Scratch",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animasyon",
+        "Komedi",
+        "Aile",
+        "Bilim-Kurgu"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/5s1QbCZF1W8B2sWTC3MLUwfkK2x.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+      "runtime": "6 dk"
+    },
+    {
+      "id": "tt37333639",
+      "type": "movie",
+      "name": "Melt My Heart This Christmas",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Romantik",
+        "TV film",
+        "Komedi"
+      ],
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/10RrWFTCWL01PG2cDOQBEY0GojR.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3JfxTr2JW8UOaTHXsyUGKItpt92.jpg",
+      "runtime": "84 dk"
+    },
+    {
       "id": "tt23142610",
       "type": "movie",
       "name": "Elif Ana",
