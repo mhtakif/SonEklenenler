@@ -245,5 +245,9 @@ def cleanup_unused_posters(active_poster_urls: set[str], posters_dir: str = POST
     if not os.path.isdir(posters_dir):
         return
     for name in os.listdir(posters_dir):
+        # Kalitesi Yükselenler (yeni_kalite_2023) posterleri (tt..._tN.jpg) private
+        # repodaki sistem tarafından yönetilir; burada silinmemeli.
+        if re.fullmatch(r"tt\d+_t[1-6]\.jpg", name):
+            continue
         if name.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) and name not in active_files:
             os.remove(os.path.join(posters_dir, name))
