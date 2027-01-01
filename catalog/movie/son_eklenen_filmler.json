@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt23142610",
+      "type": "movie",
+      "name": "Elif Ana",
+      "releaseInfo": "2022",
+      "imdbRating": "5.5",
+      "genres": [
+        "Dram"
+      ],
+      "description": "Elif Ana keramet sahibi, geleceği önceden sezen ermiş bir kadındır. Daha çocukken bile evden kaçar, günlerce dağlarda, mağaralarda yaşarmış. Alevilikte “analık-dedelik” kan bağı ile aktarılır ama Elif Ana o soy ağacından olmamasına rağmen “analık” ünvanını almış birisidir. Ömrü boyunca herkese iyilik yapan biridir. Öyle ki çevresinde iyilik meleği olarak isimlendirilir. Darda olan, hastalığı olan, iç sıkıntısı olan, çocuğu olmayan Elif Ana’nın yanına koşar. Elif Ana da onlara şifa olur. Ne var ki herkese iyilik yapan bu kadın ömrünün sonunda dünyanın en büyük kötülüğünü görür.",
+      "poster": "https://image.tmdb.org/t/p/w500/imjiKefOPzr7HcoQKjA3eEPXXv0.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xpwM9Y5KnVTqQuZHIOEXVjAuVzp.jpg",
+      "runtime": "123 dk"
+    },
+    {
       "id": "tt27587485",
       "type": "movie",
       "name": "Vlny",
