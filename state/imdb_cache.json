@@ -1106,5 +1106,13 @@
   "movie|melt my heart this christmas|2026": {
     "id": "tt37333639",
     "tmdb_id": 1547917
+  },
+  "movie|the santa class|2024": {
+    "id": "tt32684804",
+    "tmdb_id": 1361225
+  },
+  "movie|noel baba okulu|2024": {
+    "id": "tt32684804",
+    "tmdb_id": 1361225
   }
 }

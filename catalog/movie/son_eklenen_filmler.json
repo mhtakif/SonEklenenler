@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt32684804",
+      "type": "movie",
+      "name": "The Santa Class",
+      "releaseInfo": "2024",
+      "imdbRating": "6.6",
+      "genres": [
+        "TV film",
+        "Komedi",
+        "Romantik"
+      ],
+      "description": "Babasının zor durumdaki Noel Baba okulunu devralmak zorunda kalan Kate ve okul eğitmeni Dan’in hikayesini anlatır. İkili, hafızasını kaybetmiş gerçek bir Noel Baba keşfeder ve Noel'i kurtarmak için onun anılarını geri kazanmasına yardım etmeye çalışır.",
+      "poster": "https://image.tmdb.org/t/p/w500/gxgpLCC1TJIwLauSJo4hTokAJD5.jpg",
+      "background": "https://image.tmdb.org/t/p/original/tRkZRTqZ5kznXPZUCkwTLNJ3uyR.jpg",
+      "runtime": "84 dk"
+    },
+    {
       "id": "tt43621069",
       "type": "movie",
       "name": "Lilo & Scratch",
